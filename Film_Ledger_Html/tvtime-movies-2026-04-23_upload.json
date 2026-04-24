@@ -1,0 +1,4914 @@
+[
+  {
+    "id": {
+      "tvdb": 223488,
+      "imdb": "tt14993250"
+    },
+    "uuid": "ffd8f6c2-ca9a-443e-ac15-5d92e2c0a757",
+    "created_at": "2024-11-17T08:08:22Z",
+    "title": "Rocky Aur Rani Kii Prem Kahaani",
+    "year": 2023,
+    "watched_at": "2024-11-17T08:10:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 20660,
+      "imdb": "tt3554418"
+    },
+    "uuid": "fefb036e-03c1-4f70-9da7-b38d680300fe",
+    "created_at": "2020-08-25T06:30:00Z",
+    "title": "Khoobsurat",
+    "year": 2014,
+    "watched_at": "2020-08-25T06:30:03Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 157193,
+      "imdb": "tt10098288"
+    },
+    "uuid": "fd860c16-7c1f-4574-bf7a-085149c2707e",
+    "created_at": "2025-07-07T18:44:05Z",
+    "title": "Roohi",
+    "year": 2021,
+    "watched_at": "2025-07-07T18:44:05Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1656,
+      "imdb": "tt1386588"
+    },
+    "uuid": "fc322fe8-6328-48aa-ba22-23629660a9e9",
+    "created_at": "2025-04-26T16:07:35Z",
+    "title": "The Other Guys",
+    "year": 2010,
+    "watched_at": "2025-04-26T16:07:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 153,
+      "imdb": "tt0330373"
+    },
+    "uuid": "fba77bbb-092b-4d99-a68a-af6a70f284e8",
+    "created_at": "2021-07-25T16:08:13Z",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "watched_at": "2021-07-25T16:08:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 542,
+      "imdb": "tt1951264"
+    },
+    "uuid": "f8bdc653-9ab8-4fa5-a02c-5623f5166485",
+    "created_at": "2020-08-25T07:06:31Z",
+    "title": "The Hunger Games: Catching Fire",
+    "year": 2013,
+    "watched_at": "2020-08-25T07:06:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 134366,
+      "imdb": "tt10676048"
+    },
+    "uuid": "f865f8bd-661f-4b22-b342-5a81474f1dd9",
+    "created_at": "2025-07-19T05:39:21Z",
+    "title": "The Marvels",
+    "year": 2023,
+    "watched_at": "2025-07-19T05:39:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 62,
+      "imdb": "tt3501632"
+    },
+    "uuid": "f812aad9-24b9-42cf-8f31-2e5bd2f7a0f9",
+    "created_at": "2020-08-23T14:44:19Z",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "watched_at": "2020-08-23T14:44:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 40231,
+      "imdb": "tt0995035"
+    },
+    "uuid": "f8047e7f-9802-4e39-93ab-d29255c93ce4",
+    "created_at": "2024-04-20T16:26:44Z",
+    "title": "Dhol",
+    "year": 2007,
+    "watched_at": "2024-04-20T16:26:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 208761,
+      "imdb": "tt4922810"
+    },
+    "uuid": "f7275605-a44c-48a9-8222-1ad75d99c810",
+    "created_at": "2025-08-08T17:23:17Z",
+    "title": "Deool Band",
+    "year": 2015,
+    "watched_at": "2025-08-08T17:23:17Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1155,
+      "imdb": "tt0974661"
+    },
+    "uuid": "f4ffba41-7a6e-429d-ac88-d6639c96a5d4",
+    "created_at": "2020-08-25T07:26:43Z",
+    "title": "17 Again",
+    "year": 2009,
+    "watched_at": "2020-08-25T07:26:49Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 72106,
+      "imdb": "tt0290334"
+    },
+    "uuid": "f4de6517-da04-4977-a80d-778ec335c088",
+    "created_at": "2020-08-25T06:37:32Z",
+    "title": "X2",
+    "year": 2003,
+    "watched_at": "2020-08-25T06:37:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1889,
+      "imdb": "tt0125439"
+    },
+    "uuid": "f2e30b1d-6110-4198-b1e8-5b966f43ead1",
+    "created_at": "2025-04-24T17:31:44Z",
+    "title": "Notting Hill",
+    "year": 1999,
+    "watched_at": "2024-12-20T14:45:13Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 58253,
+      "imdb": "tt7991608"
+    },
+    "uuid": "f1b9e2f2-25d9-4f48-a8e7-2643b14ab9ab",
+    "created_at": "2021-11-20T16:56:26Z",
+    "title": "Red Notice",
+    "year": 2021,
+    "watched_at": "2022-01-01T15:21:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 342213,
+      "imdb": "tt23557940"
+    },
+    "uuid": "f17c7571-b884-4efe-91f3-997e62599211",
+    "created_at": "2025-04-24T17:20:44Z",
+    "title": "DSP",
+    "year": 2022,
+    "watched_at": "2025-04-24T17:20:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 33890,
+      "imdb": "tt1291465"
+    },
+    "uuid": "f02af9ab-6eda-45df-8e52-2b22325c9028",
+    "created_at": "2024-03-09T09:58:14Z",
+    "title": "Raajneeti",
+    "year": 2010,
+    "watched_at": "2024-03-09T09:58:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 201,
+      "imdb": "tt0926084"
+    },
+    "uuid": "f00f5dda-cebe-496e-b43b-3dbcb2953dee",
+    "created_at": "2020-08-23T14:34:59Z",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "watched_at": "2020-08-23T14:35:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 41146,
+      "imdb": "tt0232500"
+    },
+    "uuid": "ef913269-e63e-4569-a68e-4edc68b1da2b",
+    "created_at": "2020-08-24T03:56:38Z",
+    "title": "The Fast and the Furious",
+    "year": 2001,
+    "watched_at": "2020-08-24T03:57:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1011,
+      "imdb": "tt0240772"
+    },
+    "uuid": "edfbff9f-4b84-4817-a6d5-a7df845a122d",
+    "created_at": "2020-08-25T14:25:15Z",
+    "title": "Ocean's Eleven",
+    "year": 2002,
+    "watched_at": "2020-08-25T14:25:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 354178,
+      "imdb": "tt20198716"
+    },
+    "uuid": "ed1ea12b-fc3a-4794-930c-93368ca04f7c",
+    "created_at": "2025-10-21T18:18:01Z",
+    "title": "Love, Divided",
+    "year": 2024,
+    "watched_at": "2025-10-21T18:18:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 132202,
+      "imdb": "tt10954600"
+    },
+    "uuid": "ecb0109c-f53c-4d94-95fe-910ef8dda64a",
+    "created_at": "2025-07-18T15:18:13Z",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "watched_at": "2025-07-18T15:18:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 57613,
+      "imdb": "tt1950186"
+    },
+    "uuid": "ec7e56de-b756-4691-908c-e5f994ec6a8b",
+    "created_at": "2021-02-14T06:15:32Z",
+    "title": "Ford v Ferrari",
+    "year": 2019,
+    "watched_at": "2021-07-25T16:26:55Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 28214,
+      "imdb": "tt3173910"
+    },
+    "uuid": "eac106ed-93c5-479d-83cd-4e49ffe61fba",
+    "created_at": "2020-11-20T12:21:44Z",
+    "title": "Hasee Toh Phasee",
+    "year": 2014,
+    "watched_at": "2020-11-20T12:21:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 4137,
+      "imdb": "tt6320628"
+    },
+    "uuid": "ea2c6fa3-053f-4cc3-b34c-9bcf519b695f",
+    "created_at": "2021-12-29T06:39:36Z",
+    "title": "Spider-Man: Far From Home",
+    "year": 2019,
+    "watched_at": "2021-12-29T06:39:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 15747,
+      "imdb": "tt1230448"
+    },
+    "uuid": "e9daf318-4a3b-4940-95c1-29d6d3c91109",
+    "created_at": "2025-07-18T15:17:11Z",
+    "title": "Billu",
+    "year": 2009,
+    "watched_at": "2025-07-18T15:17:11Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 163,
+      "imdb": "tt0478970"
+    },
+    "uuid": "e9c52bae-c6e7-44ff-8041-0710df97fec3",
+    "created_at": "2020-08-24T06:26:46Z",
+    "title": "Ant-Man",
+    "year": 2015,
+    "watched_at": "2020-08-24T06:26:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 58831,
+      "imdb": "tt0800956"
+    },
+    "uuid": "e916e6f7-1467-41af-9d57-0d02f3e7c533",
+    "created_at": "2025-08-24T09:58:05Z",
+    "title": "Life in a... Metro",
+    "year": 2007,
+    "watched_at": "2025-08-24T09:58:05Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 16004,
+      "imdb": "tt0995031"
+    },
+    "uuid": "e8c644b4-0dca-4d2e-bcb1-df2741e886e9",
+    "created_at": "2024-02-20T17:17:42Z",
+    "title": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "watched_at": "2024-04-20T16:29:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 49,
+      "imdb": "tt3606756"
+    },
+    "uuid": "e86ad74f-3e3d-45cf-8c55-c5a5f8938748",
+    "created_at": "2020-08-25T12:29:38Z",
+    "title": "Incredibles 2",
+    "year": 2018,
+    "watched_at": "2020-08-25T12:29:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1806,
+      "imdb": "tt1645170"
+    },
+    "uuid": "e602ecbf-bd13-48f7-9759-712bfb7eef71",
+    "created_at": "2026-03-14T20:43:57Z",
+    "title": "The Dictator",
+    "year": 2012,
+    "watched_at": "2026-03-14T20:43:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1731,
+      "imdb": "tt0409459"
+    },
+    "uuid": "e5c6f7fc-d9c3-4545-a781-8b1a2e33b34a",
+    "created_at": "2020-12-26T07:37:29Z",
+    "title": "Watchmen",
+    "year": 2009,
+    "watched_at": "2021-07-25T16:26:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1368,
+      "imdb": "tt0252866"
+    },
+    "uuid": "e5a83156-862b-45e0-8ad7-7b79aef378c9",
+    "created_at": "2020-08-28T16:36:59Z",
+    "title": "American Pie 2",
+    "year": 2001,
+    "watched_at": "2020-08-28T16:39:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 19330,
+      "imdb": ""
+    },
+    "uuid": "e3f974df-71dd-4f89-b596-59c436aeb5c6",
+    "created_at": "2023-12-10T05:46:00Z",
+    "title": "Gangs of Wasseypur - Part 2",
+    "year": 2012,
+    "watched_at": "2023-12-10T05:46:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 337753,
+      "imdb": "tt14961624"
+    },
+    "uuid": "e06f8236-cedc-47d4-a99f-56467b02ca13",
+    "created_at": "2025-07-07T15:26:25Z",
+    "title": "The Old Guard 2",
+    "year": 2025,
+    "watched_at": "2025-07-07T15:26:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 154,
+      "imdb": "tt0304141"
+    },
+    "uuid": "dfe92d1c-0125-4f6d-a9d3-35443b5a9aac",
+    "created_at": "2020-08-23T14:34:51Z",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "watched_at": "2020-08-23T14:35:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 187,
+      "imdb": "tt1228705"
+    },
+    "uuid": "df9d8522-d060-4277-b7c2-addceadf8fe3",
+    "created_at": "2020-08-23T14:42:14Z",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "watched_at": "2020-08-23T14:42:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 359242,
+      "imdb": "tt21626774"
+    },
+    "uuid": "df80904b-de62-4dac-a256-8f852f5452bc",
+    "created_at": "2024-10-19T19:29:44Z",
+    "title": "Sector 36",
+    "year": 2024,
+    "watched_at": "2024-10-19T19:29:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 263,
+      "imdb": "tt0317705"
+    },
+    "uuid": "de9f4f37-5794-434e-88db-f4ac6508ff01",
+    "created_at": "2020-08-25T12:29:28Z",
+    "title": "The Incredibles",
+    "year": 2004,
+    "watched_at": "2020-08-25T12:29:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 301,
+      "imdb": "tt0145487"
+    },
+    "uuid": "de398a3d-5f4d-4121-85a8-047242dd846e",
+    "created_at": "2021-12-29T06:38:43Z",
+    "title": "Spider-Man",
+    "year": 2002,
+    "watched_at": "2021-12-29T06:39:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 299,
+      "imdb": "tt0088763"
+    },
+    "uuid": "ddff5475-56cd-444b-98e3-f4652038b273",
+    "created_at": "2020-08-25T14:27:13Z",
+    "title": "Back to the Future",
+    "year": 1985,
+    "watched_at": "2021-12-24T16:38:31Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 146508,
+      "imdb": "tt6265050"
+    },
+    "uuid": "dda310f0-063e-4d5e-bc1a-c82787114284",
+    "created_at": "2022-09-03T05:20:43Z",
+    "title": "Shabaash Mithu",
+    "year": 2022,
+    "watched_at": "2022-09-03T05:20:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9819,
+      "imdb": "tt4535650"
+    },
+    "uuid": "dc4fcd8d-19c9-417b-9fd0-ebdd66efe460",
+    "created_at": "2020-08-25T06:33:05Z",
+    "title": "Dilwale",
+    "year": 2015,
+    "watched_at": "2020-08-25T06:33:10Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9474,
+      "imdb": "tt7838252"
+    },
+    "uuid": "dc247658-40e7-4519-9216-2bbab219b5dd",
+    "created_at": "2022-05-02T06:34:12Z",
+    "title": "K.G.F: Chapter 1",
+    "year": 2018,
+    "watched_at": "2022-05-02T06:34:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 340086,
+      "imdb": "tt15238986"
+    },
+    "uuid": "dbbf2660-05b6-46e0-8339-4d8c58e9374c",
+    "created_at": "2022-10-09T14:26:45Z",
+    "title": "Plan A Plan B",
+    "year": 2022,
+    "watched_at": "2022-10-09T14:26:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 14987,
+      "imdb": "tt8108202"
+    },
+    "uuid": "db78bc92-c150-414c-98ab-dbcf44781243",
+    "created_at": "2020-08-24T15:41:06Z",
+    "title": "Stree",
+    "year": 2018,
+    "watched_at": "2020-08-24T15:41:10Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 43546,
+      "imdb": "tt2357489"
+    },
+    "uuid": "db47a0c3-04ff-4b07-88a6-d2b523017528",
+    "created_at": "2021-11-20T16:57:01Z",
+    "title": "Zanjeer",
+    "year": 2013,
+    "watched_at": "2021-11-20T16:57:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 11290,
+      "imdb": "tt7853242"
+    },
+    "uuid": "da155430-4902-49e2-a70e-06d2881b315f",
+    "created_at": "2022-02-05T14:57:55Z",
+    "title": "Love per Square Foot",
+    "year": 2018,
+    "watched_at": "2022-02-05T14:57:55Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 2883,
+      "imdb": "tt0172684"
+    },
+    "uuid": "d9e9c695-f578-48db-a1b1-f0ffd2a041da",
+    "created_at": "2022-09-10T05:20:56Z",
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "watched_at": "2022-09-10T05:21:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131905,
+      "imdb": "tt10060094"
+    },
+    "uuid": "d87bee8e-bac6-438b-9238-0a36034b831a",
+    "created_at": "2020-08-25T12:24:10Z",
+    "title": "The Knight Before Christmas",
+    "year": 2019,
+    "watched_at": "2020-08-25T12:24:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 34255,
+      "imdb": "tt7469726"
+    },
+    "uuid": "d84800fb-7949-4126-b4a8-0d13385ccf15",
+    "created_at": "2020-08-25T06:27:13Z",
+    "title": "Shaadi Mein Zaroor Aana",
+    "year": 2017,
+    "watched_at": "2020-08-25T06:27:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 434,
+      "imdb": "tt0209144"
+    },
+    "uuid": "d7d086cc-73e0-4bad-a7ab-5b073cb2c107",
+    "created_at": "2020-08-26T12:02:53Z",
+    "title": "Memento",
+    "year": 2001,
+    "watched_at": "2020-08-26T12:02:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 99,
+      "imdb": "tt2527336"
+    },
+    "uuid": "d6423a20-d8dd-4521-8fd4-050713a7e9a3",
+    "created_at": "2020-08-24T06:12:04Z",
+    "title": "Star Wars: The Last Jedi",
+    "year": 2017,
+    "watched_at": "2020-10-09T11:54:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 830,
+      "imdb": "tt1723121"
+    },
+    "uuid": "d5aed3af-8c4d-4e72-9e4e-5062feecfc95",
+    "created_at": "2020-08-25T14:22:52Z",
+    "title": "We're the Millers",
+    "year": 2013,
+    "watched_at": "2020-08-25T14:22:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 698,
+      "imdb": "tt0086190"
+    },
+    "uuid": "d55e956e-20f4-4d9f-9bb2-186d2e999cd2",
+    "created_at": "2020-08-24T06:12:38Z",
+    "title": "Return of the Jedi",
+    "year": 2021,
+    "watched_at": "2020-08-24T06:14:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 180,
+      "imdb": "tt0458339"
+    },
+    "uuid": "d42b395b-4bba-4046-a682-d1c6a69fe663",
+    "created_at": "2020-08-23T14:43:41Z",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "watched_at": "2020-08-23T14:43:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 131300,
+      "imdb": "tt9252508"
+    },
+    "uuid": "d4238f49-a485-410d-829d-6c3d905efd76",
+    "created_at": "2020-08-28T16:12:28Z",
+    "title": "Tall Girl",
+    "year": 2019,
+    "watched_at": "2020-08-28T16:12:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 68,
+      "imdb": "tt2250912"
+    },
+    "uuid": "d3ff6d88-18ba-4c55-9d6e-e00b4d3f956e",
+    "created_at": "2020-08-24T06:48:28Z",
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "watched_at": "2020-08-24T06:48:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 213,
+      "imdb": "tt2488496"
+    },
+    "uuid": "d356ed86-effc-4d59-a145-727ae1b23546",
+    "created_at": "2020-08-24T06:12:05Z",
+    "title": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "watched_at": "2020-10-09T11:54:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1057,
+      "imdb": "tt0274166"
+    },
+    "uuid": "d2dc6eb4-3bbf-4f77-8eb8-55d066692b23",
+    "created_at": "2020-12-07T09:12:18Z",
+    "title": "Johnny English",
+    "year": 2003,
+    "watched_at": "2020-12-07T09:12:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 351422,
+      "imdb": "tt23790418"
+    },
+    "uuid": "d28cdd76-7fe6-4232-b49b-4efbdd401012",
+    "created_at": "2024-01-02T17:12:56Z",
+    "title": "Christmas As Usual",
+    "year": 2023,
+    "watched_at": "2024-01-02T17:12:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 284,
+      "imdb": "tt0117060"
+    },
+    "uuid": "d230afda-20d5-411b-9785-d0c9435dc9b2",
+    "created_at": "2020-08-24T06:38:21Z",
+    "title": "Mission: Impossible",
+    "year": 1996,
+    "watched_at": "2020-08-24T06:38:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 137,
+      "imdb": "tt3104988"
+    },
+    "uuid": "d2122b04-b6af-4a2e-8f06-012fffe069ad",
+    "created_at": "2020-08-25T14:23:27Z",
+    "title": "Crazy Rich Asians",
+    "year": 2018,
+    "watched_at": "2020-08-25T14:23:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 222,
+      "imdb": "tt1345836"
+    },
+    "uuid": "d1bcb2ec-7a87-4686-9af1-44f4510fe80f",
+    "created_at": "2020-08-25T06:15:09Z",
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "watched_at": "2020-08-25T06:15:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 951,
+      "imdb": "tt0212346"
+    },
+    "uuid": "d04cbfa5-3e05-46b0-9bcd-37667e831bff",
+    "created_at": "2020-08-25T14:22:04Z",
+    "title": "Miss Congeniality",
+    "year": 2000,
+    "watched_at": "2020-08-25T14:22:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131678,
+      "imdb": "tt7846844"
+    },
+    "uuid": "cf2b9c19-59d2-47bf-9b98-91eadbe62e56",
+    "created_at": "2022-01-11T07:54:48Z",
+    "title": "Enola Holmes",
+    "year": 2020,
+    "watched_at": "2022-01-11T07:54:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 247,
+      "imdb": "tt0137523"
+    },
+    "uuid": "ce626032-5db2-4570-919d-6b6aeaa95f8c",
+    "created_at": "2021-09-04T15:55:28Z",
+    "title": "Fight Club",
+    "year": 1999,
+    "watched_at": "2021-09-04T15:55:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131146,
+      "imdb": "tt9376612"
+    },
+    "uuid": "cd4489c7-5da3-4fd7-b8a1-47ee17bf7fc7",
+    "created_at": "2021-09-04T15:55:11Z",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "watched_at": "2021-12-24T16:39:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 336660,
+      "imdb": "tt6455162"
+    },
+    "uuid": "c9b6f06e-563d-4096-a024-2b0a3dad3f31",
+    "created_at": "2022-06-20T17:37:58Z",
+    "title": "Bhool Bhulaiyaa 2",
+    "year": 2022,
+    "watched_at": "2022-06-20T17:38:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 3744,
+      "imdb": "tt2883512"
+    },
+    "uuid": "c93d598c-efca-49bd-87d7-451c476e30fa",
+    "created_at": "2021-06-20T06:40:50Z",
+    "title": "Chef",
+    "year": 2014,
+    "watched_at": "2021-07-25T16:40:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 17394,
+      "imdb": "tt1610452"
+    },
+    "uuid": "c6953138-302f-4daa-99e6-0cbe38bee80d",
+    "created_at": "2025-12-19T13:11:09Z",
+    "title": "Band Baaja Baaraat",
+    "year": 2010,
+    "watched_at": "2025-12-19T13:11:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2117,
+      "imdb": "tt5462602"
+    },
+    "uuid": "c67e0de4-e774-4c4a-b5d0-04cac8247d95",
+    "created_at": "2021-02-14T16:21:55Z",
+    "title": "The Big Sick",
+    "year": 2017,
+    "watched_at": "2021-07-25T16:27:07Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 223855,
+      "imdb": "tt14152140"
+    },
+    "uuid": "c608a8e3-b926-40a9-ac39-b99d30033014",
+    "created_at": "2022-08-12T06:48:40Z",
+    "title": "Darlings",
+    "year": 2022,
+    "watched_at": "2022-08-12T06:48:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 35214,
+      "imdb": "tt8946378"
+    },
+    "uuid": "c5278a9a-77c8-483f-9806-93559e3902e7",
+    "created_at": "2025-11-01T21:03:33Z",
+    "title": "Knives Out",
+    "year": 2019,
+    "watched_at": "2025-11-01T21:03:35Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 62760,
+      "imdb": "tt7399470"
+    },
+    "uuid": "c21bb2ce-eb82-4a92-9601-fa478dfd4372",
+    "created_at": "2025-07-18T15:16:50Z",
+    "title": "Qarib Qarib Singlle",
+    "year": 2017,
+    "watched_at": "2025-07-18T15:16:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12521,
+      "imdb": "tt2172071"
+    },
+    "uuid": "c152a1e4-f3d5-41f3-962e-c2ce028f9395",
+    "created_at": "2024-02-20T16:47:11Z",
+    "title": "Student of the Year",
+    "year": 2012,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 20249,
+      "imdb": "tt0464160"
+    },
+    "uuid": "c01a57ff-4129-46cd-82b6-fbde48e76231",
+    "created_at": "2024-02-20T17:27:44Z",
+    "title": "Chup Chup Ke",
+    "year": 2006,
+    "watched_at": "2024-03-13T17:16:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 359276,
+      "imdb": "tt28102562"
+    },
+    "uuid": "bfae97c0-c0dc-41ac-81e5-beff98ede825",
+    "created_at": "2025-11-10T15:01:51Z",
+    "title": "Thamma",
+    "year": 2025,
+    "watched_at": "2025-11-10T15:01:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 28368,
+      "imdb": "tt1618434"
+    },
+    "uuid": "bfad58e1-b783-48cc-8ba4-c2cc00d29a1f",
+    "created_at": "2020-08-24T08:11:39Z",
+    "title": "Murder Mystery",
+    "year": 2019,
+    "watched_at": "2020-08-24T08:11:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 8,
+      "imdb": "tt4154756"
+    },
+    "uuid": "bf63e3d9-ee2d-4b7d-8a33-bde06f364456",
+    "created_at": "2020-08-23T14:41:06Z",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "watched_at": "2020-08-23T14:41:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2700,
+      "imdb": "tt2397535"
+    },
+    "uuid": "bf4968d7-4c48-4759-b0db-0eda33119ed0",
+    "created_at": "2021-09-10T06:25:46Z",
+    "title": "Predestination",
+    "year": 2014,
+    "watched_at": "2021-09-10T06:25:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13212,
+      "imdb": "tt4110568"
+    },
+    "uuid": "bea1cbb7-7237-4e4b-a56d-56be4a021aeb",
+    "created_at": "2021-06-06T15:21:18Z",
+    "title": "Dil Dhadakne Do",
+    "year": 2015,
+    "watched_at": "2021-07-25T16:39:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 257,
+      "imdb": "tt1951266"
+    },
+    "uuid": "be9788f3-e713-4c67-a528-6bb578bd011e",
+    "created_at": "2020-08-25T06:18:33Z",
+    "title": "The Hunger Games: Mockingjay - Part 2",
+    "year": 2015,
+    "watched_at": "2020-08-25T06:18:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 17262,
+      "imdb": "tt0109117"
+    },
+    "uuid": "bdfb1c0d-d17a-45c4-a710-805817e5417f",
+    "created_at": "2024-02-20T16:21:41Z",
+    "title": "Andaz Apna Apna",
+    "year": 1994,
+    "watched_at": "2024-03-02T09:53:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 293,
+      "imdb": "tt0372784"
+    },
+    "uuid": "bd2e6693-3d05-44eb-b8a8-68ff96b636cd",
+    "created_at": "2020-08-24T06:21:06Z",
+    "title": "Batman Begins",
+    "year": 2005,
+    "watched_at": "2020-08-24T06:21:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 165,
+      "imdb": "tt0499549"
+    },
+    "uuid": "bc5eb84f-6e5d-45b0-97c1-96bf401dd59f",
+    "created_at": "2020-08-23T14:16:25Z",
+    "title": "Avatar",
+    "year": 2009,
+    "watched_at": "2020-08-23T14:17:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 14648,
+      "imdb": "tt0418279"
+    },
+    "uuid": "bc180014-4bd3-40a1-bd0f-01fb8fa79dc0",
+    "created_at": "2020-08-25T08:28:52Z",
+    "title": "Transformers",
+    "year": 2007,
+    "watched_at": "2020-08-25T08:28:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131079,
+      "imdb": "tt0816692"
+    },
+    "uuid": "bc1542c4-e72f-4dd4-bb80-2d89bd6c6199",
+    "created_at": "2020-08-23T14:16:24Z",
+    "title": "Interstellar",
+    "year": 2014,
+    "watched_at": "2020-08-23T14:17:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10367,
+      "imdb": "tt2178470"
+    },
+    "uuid": "bbfa4d7a-b31c-44bc-8ed0-88f28e60ec99",
+    "created_at": "2024-02-20T17:17:13Z",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "watched_at": "2024-04-20T16:29:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 20800,
+      "imdb": "tt0322259"
+    },
+    "uuid": "bb4d8f9c-3c10-4798-92b2-48d242630470",
+    "created_at": "2020-08-24T03:59:51Z",
+    "title": "2 Fast 2 Furious",
+    "year": 2003,
+    "watched_at": "2020-08-24T03:59:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 5798,
+      "imdb": "tt5692390"
+    },
+    "uuid": "ba5ff9dc-382d-4448-84d9-c1702c507a3c",
+    "created_at": "2020-08-24T15:53:49Z",
+    "title": "Status Update",
+    "year": 2018,
+    "watched_at": "2020-08-24T15:53:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1363,
+      "imdb": "tt0443706"
+    },
+    "uuid": "ba29aa63-6b30-41c0-88b4-aeccbf5a5a0c",
+    "created_at": "2022-05-11T14:43:13Z",
+    "title": "Zodiac",
+    "year": 2007,
+    "watched_at": "2022-05-11T14:43:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3075,
+      "imdb": "tt8108198"
+    },
+    "uuid": "b9c71d4f-1a86-466f-909b-0cbddb5cd172",
+    "created_at": "2020-08-25T06:31:42Z",
+    "title": "Andhadhun",
+    "year": 2019,
+    "watched_at": "2020-08-25T06:31:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 29044,
+      "imdb": "tt1954598"
+    },
+    "uuid": "b9c21e84-1fec-435a-a597-537cdb316c80",
+    "created_at": "2023-08-26T06:47:05Z",
+    "title": "Ladies vs Ricky Bahl",
+    "year": 2011,
+    "watched_at": "2023-08-26T06:47:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1301,
+      "imdb": "tt1634122"
+    },
+    "uuid": "b83c3ced-7395-40dd-87fc-b2390bb0f779",
+    "created_at": "2020-08-25T08:22:36Z",
+    "title": "Johnny English Reborn",
+    "year": 2011,
+    "watched_at": "2021-07-25T16:26:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9001,
+      "imdb": "tt2112124"
+    },
+    "uuid": "b8221f64-2c05-4ceb-b16a-18389afc08c5",
+    "created_at": "2024-02-20T17:35:15Z",
+    "title": "Chennai Express",
+    "year": 2013,
+    "watched_at": "2025-07-18T15:21:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 10466,
+      "imdb": "tt1055369"
+    },
+    "uuid": "b7fa700c-f101-48fd-b890-9e3ebf0ecf00",
+    "created_at": "2020-08-25T08:29:00Z",
+    "title": "Transformers: Revenge of the Fallen",
+    "year": 2009,
+    "watched_at": "2020-08-25T08:30:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 26617,
+      "imdb": "tt6484982"
+    },
+    "uuid": "b7eee4da-bf77-415d-9e3d-ec6ee93e0411",
+    "created_at": "2020-09-04T20:43:38Z",
+    "title": "Newton",
+    "year": 2017,
+    "watched_at": "2020-09-04T20:43:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 49196,
+      "imdb": "tt6263850"
+    },
+    "uuid": "b7c658cc-d561-4129-9b68-ddddc50547c7",
+    "created_at": "2024-08-17T17:12:57Z",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "watched_at": "2024-08-17T17:13:02Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 26328,
+      "imdb": "tt0463985"
+    },
+    "uuid": "b7c2098d-e182-4ffb-942c-8a81b1c2bf0b",
+    "created_at": "2020-08-24T03:56:43Z",
+    "title": "The Fast and the Furious: Tokyo Drift",
+    "year": 2006,
+    "watched_at": "2020-08-24T03:57:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 118,
+      "imdb": "tt3498820"
+    },
+    "uuid": "b76dd8fe-8dfd-4a6a-b296-402dc39f077a",
+    "created_at": "2020-08-23T14:43:40Z",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "watched_at": "2020-08-23T14:43:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1129,
+      "imdb": "tt0112471"
+    },
+    "uuid": "b7535b82-3374-4814-849d-980d079acc94",
+    "created_at": "2020-08-25T14:46:24Z",
+    "title": "Before Sunrise",
+    "year": 1995,
+    "watched_at": "2020-08-25T14:46:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 149,
+      "imdb": "tt1646971"
+    },
+    "uuid": "b73936fb-4e59-4e5c-8a2c-abf301376ed8",
+    "created_at": "2020-10-15T14:07:37Z",
+    "title": "How to Train Your Dragon 2",
+    "year": 2014,
+    "watched_at": "2020-10-15T18:01:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 321,
+      "imdb": "tt2380307"
+    },
+    "uuid": "b708d326-c009-43ca-b630-4743e033717b",
+    "created_at": "2020-08-23T14:14:56Z",
+    "title": "Coco",
+    "year": 2018,
+    "watched_at": "2021-07-25T16:15:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 116,
+      "imdb": "tt0468569"
+    },
+    "uuid": "b6e6e8d7-15f5-419e-8f5d-8c9d33c8320f",
+    "created_at": "2020-08-25T06:14:34Z",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "watched_at": "2020-08-25T06:14:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 157,
+      "imdb": "tt0167261"
+    },
+    "uuid": "b6480723-c7ce-4cd7-b889-5b21d0dfe741",
+    "created_at": "2020-08-24T06:02:57Z",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "watched_at": "2020-08-24T06:03:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 106529,
+      "imdb": "tt0267277"
+    },
+    "uuid": "b4a8718e-8606-4061-a2ee-e53a0f5edb14",
+    "created_at": "2024-03-09T10:02:20Z",
+    "title": "Ashi Hi Banwa Banwi",
+    "year": 1988,
+    "watched_at": "2024-03-09T10:02:20Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 79,
+      "imdb": "tt1877832"
+    },
+    "uuid": "b3f57d1d-2a69-440e-8259-c869e072ed0f",
+    "created_at": "2020-08-25T06:40:13Z",
+    "title": "X-Men: Days of Future Past",
+    "year": 2014,
+    "watched_at": "2020-08-25T06:40:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1233,
+      "imdb": "tt0974959"
+    },
+    "uuid": "b3a9e44b-70b6-4754-929e-d1affdfbdca1",
+    "created_at": "2020-08-28T16:38:33Z",
+    "title": "American Pie Presents: Beta House",
+    "year": 2008,
+    "watched_at": "2020-08-28T16:38:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 331908,
+      "imdb": "tt14592064"
+    },
+    "uuid": "b33c5d1d-fbe3-43f4-ac2a-d0df9f34119e",
+    "created_at": "2022-02-01T19:31:39Z",
+    "title": "Home Team",
+    "year": 2022,
+    "watched_at": "2022-02-01T19:31:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12217,
+      "imdb": "tt1399103"
+    },
+    "uuid": "b32c8392-93c0-4306-90c1-0c36f554fdc0",
+    "created_at": "2020-08-25T08:29:12Z",
+    "title": "Transformers: Dark of the Moon",
+    "year": 2011,
+    "watched_at": "2020-08-25T08:30:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2805,
+      "imdb": "tt4225622"
+    },
+    "uuid": "b20244d3-c51a-4634-9e59-a026117a2339",
+    "created_at": "2020-08-27T10:59:21Z",
+    "title": "The Babysitter",
+    "year": 2017,
+    "watched_at": "2020-08-27T10:59:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12208,
+      "imdb": "tt7510798"
+    },
+    "uuid": "b1b98105-d55f-49c7-afb2-4d57da6c174f",
+    "created_at": "2020-11-25T13:22:10Z",
+    "title": "Maari 2",
+    "year": 2018,
+    "watched_at": "2021-07-25T16:24:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131125,
+      "imdb": "tt4180560"
+    },
+    "uuid": "af85939d-765a-4919-b983-a0fd91cbe324",
+    "created_at": "2020-08-28T16:14:19Z",
+    "title": "Otherhood",
+    "year": 2019,
+    "watched_at": "2020-08-28T16:14:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 4227,
+      "imdb": "tt7074092"
+    },
+    "uuid": "af852e25-6ad4-4488-a7e3-40d731c8fe1f",
+    "created_at": "2020-08-24T04:47:56Z",
+    "title": "Christmas Wedding Planner",
+    "year": 2023,
+    "watched_at": "2020-08-24T04:48:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 43390,
+      "imdb": "tt7713068"
+    },
+    "uuid": "aefb2fc2-75b2-4c73-8eaa-5729b794b025",
+    "created_at": "2020-08-23T14:31:39Z",
+    "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+    "year": 2020,
+    "watched_at": "2020-09-01T15:15:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1461,
+      "imdb": "tt0349903"
+    },
+    "uuid": "ae7e147b-abc1-4285-9181-3f8fbb1c030b",
+    "created_at": "2020-08-25T14:25:23Z",
+    "title": "Ocean's Twelve",
+    "year": 2004,
+    "watched_at": "2020-08-25T14:25:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6494,
+      "imdb": "tt6146586"
+    },
+    "uuid": "ac2f2b25-caec-49be-aff6-e5d0baca3d50",
+    "created_at": "2021-07-25T16:25:05Z",
+    "title": "John Wick: Chapter 3 - Parabellum",
+    "year": 2019,
+    "watched_at": "2021-07-25T16:25:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1273,
+      "imdb": "tt1041829"
+    },
+    "uuid": "abce8275-53cf-4572-88e5-a931d47c8246",
+    "created_at": "2020-08-24T04:47:24Z",
+    "title": "The Proposal",
+    "year": 2009,
+    "watched_at": "2020-08-24T04:47:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 342946,
+      "imdb": "tt14364480"
+    },
+    "uuid": "ab60854c-c078-444c-a69e-e92d98b495a1",
+    "created_at": "2026-02-12T13:54:03Z",
+    "title": "Wake Up Dead Man: A Knives Out Mystery",
+    "year": 2025,
+    "watched_at": "2026-02-12T13:54:03Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9583,
+      "imdb": "tt2597760"
+    },
+    "uuid": "aabf8114-4721-4b19-8b9b-2c061e68551e",
+    "created_at": "2020-08-28T16:43:37Z",
+    "title": "The Outcasts",
+    "year": 2017,
+    "watched_at": "2020-08-28T16:43:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1605,
+      "imdb": "tt0096874"
+    },
+    "uuid": "aaafe3da-d446-4677-afb2-09c81f31f505",
+    "created_at": "2021-12-25T08:49:02Z",
+    "title": "Back to the Future Part II",
+    "year": 1989,
+    "watched_at": "2021-12-25T08:49:09Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 336798,
+      "imdb": "tt12299608"
+    },
+    "uuid": "a86a35fc-6c9e-459b-b54b-6160b0c9cb9c",
+    "created_at": "2025-03-09T16:07:44Z",
+    "title": "Mickey 17",
+    "year": 2025,
+    "watched_at": "2025-03-09T16:07:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 48,
+      "imdb": "tt1825683"
+    },
+    "uuid": "a3f59c5f-15ff-4990-804a-3a3d98c8d609",
+    "created_at": "2020-08-24T06:25:09Z",
+    "title": "Black Panther",
+    "year": 2018,
+    "watched_at": "2020-08-24T06:25:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 875,
+      "imdb": "tt0121766"
+    },
+    "uuid": "a3eb5217-89a9-4a5c-b699-7aadbae1865c",
+    "created_at": "2020-08-24T06:12:34Z",
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "year": 2005,
+    "watched_at": "2020-08-24T06:13:20Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 136991,
+      "imdb": "tt10276470"
+    },
+    "uuid": "a25c2f2e-03f1-4054-a38c-cc2775fb411d",
+    "created_at": "2020-08-23T14:08:15Z",
+    "title": "Work It",
+    "year": 2020,
+    "watched_at": "2020-08-28T16:44:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 856,
+      "imdb": "tt2788710"
+    },
+    "uuid": "a222df0b-1bec-4345-90bd-53a92cc88580",
+    "created_at": "2020-08-25T08:07:43Z",
+    "title": "The Interview",
+    "year": 2014,
+    "watched_at": "2020-08-25T08:08:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 11306,
+      "imdb": "tt1093370"
+    },
+    "uuid": "a16efd36-b5a1-4924-9f40-7eb5220acd68",
+    "created_at": "2021-07-25T16:29:27Z",
+    "title": "Jab We Met",
+    "year": 2007,
+    "watched_at": "2021-07-25T16:39:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 318270,
+      "imdb": "tt12861850"
+    },
+    "uuid": "a14a6d73-43ab-4df5-91cb-70e688d8ce29",
+    "created_at": "2024-02-20T16:44:38Z",
+    "title": "Chandigarh Kare Aashiqui",
+    "year": 2021,
+    "watched_at": "2022-02-13T15:21:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 201239,
+      "imdb": "tt10895576"
+    },
+    "uuid": "a13a91ac-46e4-4926-a8ce-ea7dfba5ec87",
+    "created_at": "2022-01-07T17:46:27Z",
+    "title": "Mimi",
+    "year": 2021,
+    "watched_at": "2022-01-07T17:46:27Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 25413,
+      "imdb": "tt6728390"
+    },
+    "uuid": "9fd0d9d8-e76c-49ce-b4b9-44bbabdad1d4",
+    "created_at": "2020-08-24T08:16:21Z",
+    "title": "Kuroko's Basketball the Movie: Last Game",
+    "year": 2017,
+    "watched_at": "2020-08-24T08:16:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 353710,
+      "imdb": "tt27028399"
+    },
+    "uuid": "9de6efbb-130e-4c35-a3bc-9cb1638dad2c",
+    "created_at": "2025-07-07T15:38:50Z",
+    "title": "Murder Mubarak",
+    "year": 2024,
+    "watched_at": "2025-07-07T15:38:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 160768,
+      "imdb": "tt14513804"
+    },
+    "uuid": "9d6cd3ef-452c-4f98-b7fe-29eaa2d64e47",
+    "created_at": "2025-08-08T17:25:22Z",
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "watched_at": "2025-08-08T17:25:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13681,
+      "imdb": "tt2283748"
+    },
+    "uuid": "9cf3a4da-12c1-4373-a9f4-aa19ac9c8bae",
+    "created_at": "2024-04-20T16:28:57Z",
+    "title": "OMG: Oh My God!",
+    "year": 2012,
+    "watched_at": "2024-04-20T16:28:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 362658,
+      "imdb": "tt34388152"
+    },
+    "uuid": "9bca1c63-4397-4831-8d2f-fad7fadc53e9",
+    "created_at": "2025-07-27T08:59:08Z",
+    "title": "Officer on Duty",
+    "year": 2025,
+    "watched_at": "2025-07-27T08:59:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 14321,
+      "imdb": "tt7919680"
+    },
+    "uuid": "9b376d47-727a-4cf3-ba1f-ebe05a47c690",
+    "created_at": "2021-07-25T16:30:15Z",
+    "title": "Karwaan",
+    "year": 2018,
+    "watched_at": "2021-07-25T16:39:45Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 287533,
+      "imdb": "tt15398776"
+    },
+    "uuid": "9adb5ec5-a5c7-4cc8-8b10-b69f8944bfbf",
+    "created_at": "2023-08-01T14:24:34Z",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "watched_at": "2023-08-01T14:24:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13103,
+      "imdb": "tt0113526"
+    },
+    "uuid": "9a2d933d-eaef-45b4-bec1-bb5c18a2455f",
+    "created_at": "2025-04-24T17:25:08Z",
+    "title": "Karan Arjun",
+    "year": 1995,
+    "watched_at": "2025-04-24T17:25:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12441,
+      "imdb": "tt0473367"
+    },
+    "uuid": "99bc51d0-d608-4280-8aea-a61ad53de286",
+    "created_at": "2020-08-25T06:30:34Z",
+    "title": "Jaane Tu... Ya Jaane Na",
+    "year": 2008,
+    "watched_at": "2020-08-25T06:30:36Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 145,
+      "imdb": "tt1211837"
+    },
+    "uuid": "98cc1928-fa5e-4c00-a0e7-762d1f73a1fc",
+    "created_at": "2020-08-23T14:43:05Z",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "watched_at": "2020-08-23T14:43:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12879,
+      "imdb": "tt2527338"
+    },
+    "uuid": "985b2cb5-c42c-410b-a762-c56df299710a",
+    "created_at": "2020-08-23T14:14:53Z",
+    "title": "Star Wars: The Rise of Skywalker",
+    "year": 2019,
+    "watched_at": "2020-10-09T11:56:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 169,
+      "imdb": "tt0133093"
+    },
+    "uuid": "978899c4-5194-4568-b922-0bd2874c4c1a",
+    "created_at": "2020-08-25T14:24:55Z",
+    "title": "The Matrix",
+    "year": 1999,
+    "watched_at": "2020-08-25T14:24:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 34580,
+      "imdb": "tt0419058"
+    },
+    "uuid": "977609e6-b293-486e-a61a-95f57e2886c7",
+    "created_at": "2024-02-20T17:27:32Z",
+    "title": "Phir Hera Pheri",
+    "year": 2006,
+    "watched_at": "2024-04-20T16:25:36Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 312,
+      "imdb": "tt0264464"
+    },
+    "uuid": "975aca7a-33e3-4817-8822-6f66761229bb",
+    "created_at": "2022-01-14T12:03:36Z",
+    "title": "Catch Me If You Can",
+    "year": 2002,
+    "watched_at": "2022-01-14T12:03:41Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 134451,
+      "imdb": "tt13079150"
+    },
+    "uuid": "974fcd5c-26fd-4068-bbbd-437317265f58",
+    "created_at": "2025-09-05T18:40:03Z",
+    "title": "Spoiled Brats",
+    "year": 2022,
+    "watched_at": "2025-09-05T18:40:03Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 41517,
+      "imdb": "tt6751668"
+    },
+    "uuid": "96e53d6d-0f77-452b-ad3b-cd321143a34d",
+    "created_at": "2020-08-24T08:05:24Z",
+    "title": "Parasite",
+    "year": 2019,
+    "watched_at": "2020-08-24T08:05:24Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 33331,
+      "imdb": "tt8908002"
+    },
+    "uuid": "967d1c9e-b546-4dbe-8cb7-43bc20092fb3",
+    "created_at": "2020-08-27T10:58:44Z",
+    "title": "Luka Chuppi",
+    "year": 2019,
+    "watched_at": "2020-08-27T10:58:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 553,
+      "imdb": "tt0234215"
+    },
+    "uuid": "95bc823e-4707-445a-8cdb-fffc7c113977",
+    "created_at": "2020-08-26T05:40:31Z",
+    "title": "The Matrix Reloaded",
+    "year": 2003,
+    "watched_at": "2020-08-26T05:40:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 34907,
+      "imdb": "tt0845448"
+    },
+    "uuid": "95a7769e-b057-4ff7-b89e-3673e32aa947",
+    "created_at": "2024-04-20T16:27:05Z",
+    "title": "Dhamaal",
+    "year": 2007,
+    "watched_at": "2024-04-20T16:27:05Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 342465,
+      "imdb": "tt8672856"
+    },
+    "uuid": "955cb83b-64d6-4639-9f01-ddcb3dd5b7dc",
+    "created_at": "2023-05-14T15:04:14Z",
+    "title": "Tu Jhoothi Main Makkaar",
+    "year": 2023,
+    "watched_at": "2023-05-14T15:04:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1661,
+      "imdb": "tt0425061"
+    },
+    "uuid": "94cc3461-2c28-4215-81b6-1f9667e8b4fc",
+    "created_at": "2020-09-01T17:46:21Z",
+    "title": "Get Smart",
+    "year": 2008,
+    "watched_at": "2020-09-01T17:46:21Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 145649,
+      "imdb": "tt7268738"
+    },
+    "uuid": "948379c1-6b92-4ada-92d1-12cc3fd77867",
+    "created_at": "2022-01-03T10:16:31Z",
+    "title": "Minnal Murali",
+    "year": 2021,
+    "watched_at": "2022-01-03T10:16:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 71,
+      "imdb": "tt0076759"
+    },
+    "uuid": "9329597a-693d-4df9-8855-f524e347fd92",
+    "created_at": "2020-08-24T06:12:37Z",
+    "title": "Star Wars",
+    "year": 2022,
+    "watched_at": "2020-08-24T06:50:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 2143,
+      "imdb": "tt0119008"
+    },
+    "uuid": "924676e2-345c-4d87-b3e7-854258d0c348",
+    "created_at": "2020-11-30T10:53:00Z",
+    "title": "Donnie Brasco",
+    "year": 1997,
+    "watched_at": "2021-07-25T16:25:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 363698,
+      "imdb": "tt21194868"
+    },
+    "uuid": "919b3b54-3236-446c-b9df-f0265f8f3909",
+    "created_at": "2025-07-04T15:06:08Z",
+    "title": "Dhoom Dhaam",
+    "year": 2025,
+    "watched_at": "2025-07-04T15:06:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 178,
+      "imdb": "tt1981115"
+    },
+    "uuid": "9095e0da-6662-4820-a3a1-4e1fe52638f4",
+    "created_at": "2020-08-23T14:44:20Z",
+    "title": "Thor: The Dark World",
+    "year": 2013,
+    "watched_at": "2020-08-23T14:44:39Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 500,
+      "imdb": "tt0121765"
+    },
+    "uuid": "8fc65596-1cfd-4fe1-a263-370f2c426f81",
+    "created_at": "2020-08-24T06:12:36Z",
+    "title": "Star Wars: Episode II – Attack of the Clones",
+    "year": 2002,
+    "watched_at": "2020-08-24T06:13:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 141678,
+      "imdb": "tt7518786"
+    },
+    "uuid": "8ef1f7d3-bc6a-4f65-ab2f-63e3db8c4366",
+    "created_at": "2022-03-27T14:40:07Z",
+    "title": "83",
+    "year": 2021,
+    "watched_at": "2022-03-27T14:40:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6187,
+      "imdb": "tt1160419"
+    },
+    "uuid": "8ef12c09-c030-4ccf-ba3e-ed313393a427",
+    "created_at": "2024-02-22T09:11:13Z",
+    "title": "Dune: Part One",
+    "year": 2021,
+    "watched_at": "2024-02-22T09:11:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3208,
+      "imdb": "tt2209418"
+    },
+    "uuid": "8c70bfee-a3a6-43f3-8a0e-00687524e537",
+    "created_at": "2020-08-25T14:46:59Z",
+    "title": "Before Midnight",
+    "year": 2013,
+    "watched_at": "2020-08-25T14:46:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 444,
+      "imdb": "tt3799232"
+    },
+    "uuid": "8bcd83b4-2692-4fd6-83dc-0135b507fba7",
+    "created_at": "2020-08-23T14:37:05Z",
+    "title": "The Kissing Booth",
+    "year": 2018,
+    "watched_at": "2020-08-23T14:39:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 177,
+      "imdb": "tt0383574"
+    },
+    "uuid": "8b9f98b4-5ad6-4aed-b2d5-82f478dcd822",
+    "created_at": "2020-08-23T14:15:57Z",
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": 2006,
+    "watched_at": "2020-08-23T14:26:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 114,
+      "imdb": "tt0974015"
+    },
+    "uuid": "8b24570f-e6b1-4271-9f74-f6ea0bedb1eb",
+    "created_at": "2020-08-23T14:33:42Z",
+    "title": "Justice League",
+    "year": 2017,
+    "watched_at": "2020-08-24T06:50:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 128,
+      "imdb": "tt0373889"
+    },
+    "uuid": "8acdf7f7-88d1-4e10-92d5-296f7b64c50e",
+    "created_at": "2020-08-23T14:34:57Z",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "watched_at": "2020-08-23T14:35:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 223160,
+      "imdb": "tt12735488"
+    },
+    "uuid": "8aa3edf8-35a9-47a2-a132-0682fcf5f2e7",
+    "created_at": "2024-10-06T08:34:53Z",
+    "title": "Kalki 2898 AD",
+    "year": 2024,
+    "watched_at": "2024-10-06T08:34:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 350799,
+      "imdb": "tt26903104"
+    },
+    "uuid": "8a0a707f-690b-4dd2-b120-ce9a5a54f680",
+    "created_at": "2025-08-08T17:22:49Z",
+    "title": "Saripodhaa Sanivaram",
+    "year": 2024,
+    "watched_at": "2025-08-08T17:22:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 349118,
+      "imdb": "tt12132908"
+    },
+    "uuid": "89428eb1-497f-4433-b33a-78ac0ee71b81",
+    "created_at": "2023-11-06T16:10:55Z",
+    "title": "Chandramukhi 2",
+    "year": 2023,
+    "watched_at": "2023-11-06T16:10:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1100,
+      "imdb": "tt1632708"
+    },
+    "uuid": "88802e69-1264-4e0a-b29a-20ebde310d0f",
+    "created_at": "2020-08-24T06:28:44Z",
+    "title": "Friends with Benefits",
+    "year": 2011,
+    "watched_at": "2020-08-24T06:28:44Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 18763,
+      "imdb": "tt7126948"
+    },
+    "uuid": "87a5124e-3eca-43fe-8667-7bcab6ada01e",
+    "created_at": "2024-02-20T14:56:11Z",
+    "title": "Wonder Woman 1984",
+    "year": 2020,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 334,
+      "imdb": "tt0120915"
+    },
+    "uuid": "8727b86b-59cd-437b-89a7-40d2003155df",
+    "created_at": "2020-08-24T06:12:33Z",
+    "title": "Star Wars: Episode I – The Phantom Menace",
+    "year": 1999,
+    "watched_at": "2020-08-24T06:13:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 121670,
+      "imdb": "tt9784456"
+    },
+    "uuid": "86dca86b-b9b9-460f-91cd-48d8513fd064",
+    "created_at": "2020-08-23T14:13:40Z",
+    "title": "The Kissing Booth 2",
+    "year": 2020,
+    "watched_at": "2021-07-25T16:19:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 343306,
+      "imdb": "tt24059780"
+    },
+    "uuid": "85cb5237-40f4-4fa9-913c-9d6eded35db1",
+    "created_at": "2023-05-25T15:50:10Z",
+    "title": "Virupaksha",
+    "year": 2023,
+    "watched_at": "2023-05-25T15:50:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 7497,
+      "imdb": "tt1562872"
+    },
+    "uuid": "847c3d29-4f3a-496e-bc17-58524c74d85b",
+    "created_at": "2020-08-25T06:33:23Z",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "watched_at": "2020-08-25T06:33:26Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 1989,
+      "imdb": "tt0808146"
+    },
+    "uuid": "82de17ed-77f3-4a22-8914-7c9a2aab0662",
+    "created_at": "2020-08-28T16:38:34Z",
+    "title": "American Pie Presents: The Naked Mile",
+    "year": 2006,
+    "watched_at": "2020-08-28T16:38:49Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 363182,
+      "imdb": "tt33014583"
+    },
+    "uuid": "80ab0e9b-e4e4-4daa-9095-af16828b7c98",
+    "created_at": "2025-12-23T18:25:17Z",
+    "title": "Dhurandhar",
+    "year": 2025,
+    "watched_at": "2025-12-23T18:25:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 8765,
+      "imdb": "tt0405508"
+    },
+    "uuid": "80046deb-52c5-4d4f-9c8f-cd09d23ff31d",
+    "created_at": "2022-05-11T14:44:53Z",
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "watched_at": "2022-05-11T14:44:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 335,
+      "imdb": "tt2084970"
+    },
+    "uuid": "7e43368d-eb1c-4e03-8ecf-86c598245419",
+    "created_at": "2021-07-25T15:38:02Z",
+    "title": "The Imitation Game",
+    "year": 2015,
+    "watched_at": "2021-07-25T16:40:41Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 18107,
+      "imdb": "tt5982852"
+    },
+    "uuid": "7b696e23-9e51-460f-aa4f-f4513c7fa86a",
+    "created_at": "2025-12-23T18:23:32Z",
+    "title": "Jolly LL.B 2",
+    "year": 2017,
+    "watched_at": "2025-12-23T18:24:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3053,
+      "imdb": "tt1210166"
+    },
+    "uuid": "78dbfee8-7090-441d-aa95-fe3b3257e593",
+    "created_at": "2022-03-16T16:57:16Z",
+    "title": "Moneyball",
+    "year": 2011,
+    "watched_at": "2022-03-16T16:57:25Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 318436,
+      "imdb": "tt15433956"
+    },
+    "uuid": "78c27d1a-dea2-45b2-be8f-5dfabea9b846",
+    "created_at": "2024-01-22T16:32:32Z",
+    "title": "Hanu-Man",
+    "year": 2024,
+    "watched_at": "2024-01-22T16:32:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 345,
+      "imdb": "tt8954732"
+    },
+    "uuid": "78b828be-c6a0-486e-91aa-3abeb299c9de",
+    "created_at": "2020-08-25T07:23:13Z",
+    "title": "The Princess Switch",
+    "year": 2018,
+    "watched_at": "2020-08-25T16:11:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 134521,
+      "imdb": "tt10676012"
+    },
+    "uuid": "78a8bbfe-2ed8-4c2e-890e-e4d2d87716c5",
+    "created_at": "2021-02-14T06:16:05Z",
+    "title": "To All the Boys: Always and Forever",
+    "year": 2021,
+    "watched_at": "2021-07-25T16:39:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 7644,
+      "imdb": "tt7286456"
+    },
+    "uuid": "78a0d677-5e7e-423d-a0ab-b669754885f1",
+    "created_at": "2020-08-23T14:08:16Z",
+    "title": "Joker",
+    "year": 2019,
+    "watched_at": "2020-08-28T16:43:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 332640,
+      "imdb": "tt15255288"
+    },
+    "uuid": "77d5a3cf-a9cf-4b6e-85b5-c4cecc4e4c68",
+    "created_at": "2023-04-14T12:15:46Z",
+    "title": "Murder Mystery 2",
+    "year": 2023,
+    "watched_at": "2023-04-14T12:15:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3849,
+      "imdb": "tt1187043"
+    },
+    "uuid": "778b789e-6e80-4c03-8588-e2c633b72a12",
+    "created_at": "2024-04-20T16:26:50Z",
+    "title": "3 Idiots",
+    "year": 2009,
+    "watched_at": "2024-04-20T16:26:55Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 359802,
+      "imdb": "tt30742355"
+    },
+    "uuid": "7729c8d5-288f-4ab2-aea2-315e8327d16b",
+    "created_at": "2026-02-12T13:58:37Z",
+    "title": "Sunny Sanskari Ki Tulsi Kumari",
+    "year": 2025,
+    "watched_at": "2026-02-12T13:58:40Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 132448,
+      "imdb": "tt10872600"
+    },
+    "uuid": "758d716d-5a34-4c48-8a79-4fa2416e2a91",
+    "created_at": "2021-12-17T07:52:52Z",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "watched_at": "2021-12-29T06:40:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 60871,
+      "imdb": "tt0120903"
+    },
+    "uuid": "7509b172-6138-4aec-bdd8-b3e081cc310a",
+    "created_at": "2020-08-25T06:34:50Z",
+    "title": "X-Men",
+    "year": 2000,
+    "watched_at": "2020-08-25T06:34:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 42403,
+      "imdb": "tt0458525"
+    },
+    "uuid": "74f75ba9-560c-417e-8be2-a375a051cb4c",
+    "created_at": "2020-08-25T06:38:24Z",
+    "title": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "watched_at": "2020-08-25T06:38:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 687,
+      "imdb": "tt0242653"
+    },
+    "uuid": "735bce3b-0e4f-4cc6-a691-98a2354925cc",
+    "created_at": "2020-08-26T05:40:35Z",
+    "title": "The Matrix Revolutions",
+    "year": 2003,
+    "watched_at": "2020-08-26T05:40:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1544,
+      "imdb": "tt1605630"
+    },
+    "uuid": "731287e3-af26-4f0f-aa34-89c2fe3da7cf",
+    "created_at": "2020-08-28T16:38:25Z",
+    "title": "American Reunion",
+    "year": 2012,
+    "watched_at": "2020-08-28T16:40:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2114,
+      "imdb": "tt0496806"
+    },
+    "uuid": "7273b5c9-2833-4296-b4f8-04ff734a1b12",
+    "created_at": "2020-08-25T14:25:30Z",
+    "title": "Ocean's Thirteen",
+    "year": 2007,
+    "watched_at": "2020-08-25T14:25:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 26,
+      "imdb": "tt2015381"
+    },
+    "uuid": "717a64a7-8040-4c6b-88e2-3552e890fb54",
+    "created_at": "2020-08-25T14:44:06Z",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "watched_at": "2020-08-25T14:44:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 746,
+      "imdb": "tt1386697"
+    },
+    "uuid": "70896469-17b7-4ec0-bbb5-2c4c03dd561b",
+    "created_at": "2020-08-23T14:32:12Z",
+    "title": "Suicide Squad",
+    "year": 2016,
+    "watched_at": "2020-08-24T06:51:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 1238,
+      "imdb": "tt1596363"
+    },
+    "uuid": "700cd366-7816-498e-8279-f6a2af48e601",
+    "created_at": "2025-05-31T07:57:58Z",
+    "title": "The Big Short",
+    "year": 2016,
+    "watched_at": "2025-05-31T07:58:06Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1140,
+      "imdb": "tt0425123"
+    },
+    "uuid": "6d8b72ac-892c-4aad-a0e4-1fb2896ad888",
+    "created_at": "2025-06-06T16:12:35Z",
+    "title": "Just Like Heaven",
+    "year": 2005,
+    "watched_at": "2025-06-27T15:13:29Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 949,
+      "imdb": "tt0119217"
+    },
+    "uuid": "6d46fe13-36f4-4b60-86ce-40c909ba59f8",
+    "created_at": "2026-02-12T13:58:16Z",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "watched_at": "2026-02-12T13:58:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 139521,
+      "imdb": "tt11385128"
+    },
+    "uuid": "6b9fab63-683b-410b-a773-17cc39368bb5",
+    "created_at": "2021-05-11T08:49:12Z",
+    "title": "V",
+    "year": 2020,
+    "watched_at": "2021-07-25T16:39:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 181304,
+      "imdb": "tt10083640"
+    },
+    "uuid": "6af489cd-a0c6-4a79-ad76-5b0c2aede3b0",
+    "created_at": "2021-10-08T16:07:10Z",
+    "title": "Bhoot Police",
+    "year": 2021,
+    "watched_at": "2021-10-08T16:07:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 157266,
+      "imdb": "tt9320226"
+    },
+    "uuid": "6a31346c-a1fc-478c-a511-61bbe7e56386",
+    "created_at": "2021-11-03T05:26:23Z",
+    "title": "Yuvarathnaa",
+    "year": 2021,
+    "watched_at": "2021-11-03T05:26:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2487,
+      "imdb": "tt0448115"
+    },
+    "uuid": "69d81cdc-d04a-4eaa-8cd8-fdaae4954260",
+    "created_at": "2020-08-23T14:32:05Z",
+    "title": "Shazam!",
+    "year": 2019,
+    "watched_at": "2020-08-31T13:19:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131615,
+      "imdb": "tt9052870"
+    },
+    "uuid": "69646a61-4b72-4d2c-b8f9-8bcd30490294",
+    "created_at": "2020-08-25T06:28:31Z",
+    "title": "Chhichhore",
+    "year": 2019,
+    "watched_at": "2020-08-25T06:28:34Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131270,
+      "imdb": "tt9860728"
+    },
+    "uuid": "6959f14e-2fb1-4a9d-884b-f5dc7a0d6116",
+    "created_at": "2020-08-24T15:54:56Z",
+    "title": "Falling Inn Love",
+    "year": 2019,
+    "watched_at": "2020-08-24T15:55:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1832,
+      "imdb": "tt1024255"
+    },
+    "uuid": "67ddf373-4df3-40af-8f16-65428a901ed5",
+    "created_at": "2020-08-24T06:33:41Z",
+    "title": "Wild Child",
+    "year": 2008,
+    "watched_at": "2021-07-25T16:18:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 357199,
+      "imdb": "tt27995594"
+    },
+    "uuid": "64b482af-1fdf-4d0f-91ce-fb93d630b043",
+    "created_at": "2025-04-24T17:38:08Z",
+    "title": "Munjya",
+    "year": 2024,
+    "watched_at": "2025-04-24T17:38:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 33190,
+      "imdb": "tt6443346"
+    },
+    "uuid": "64107725-a8e3-40e2-8dde-6f71bd2d8498",
+    "created_at": "2024-10-06T08:38:39Z",
+    "title": "Black Adam",
+    "year": 2022,
+    "watched_at": "2024-10-06T08:38:40Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6389,
+      "imdb": "tt0316654"
+    },
+    "uuid": "63bcc9d5-b150-456e-96e6-6ea9ab042bcc",
+    "created_at": "2021-12-29T06:38:44Z",
+    "title": "Spider-Man 2",
+    "year": 2004,
+    "watched_at": "2021-12-29T06:39:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2340,
+      "imdb": "tt1666801"
+    },
+    "uuid": "62ef0655-f373-4ceb-91b2-84442bb31009",
+    "created_at": "2021-07-01T04:54:45Z",
+    "title": "The DUFF",
+    "year": 2015,
+    "watched_at": "2021-07-25T16:40:31Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 558,
+      "imdb": "tt1130884"
+    },
+    "uuid": "622dc8a7-48fb-444b-98ed-6c7c831dbe6c",
+    "created_at": "2020-08-26T05:33:33Z",
+    "title": "Shutter Island",
+    "year": 2010,
+    "watched_at": "2020-08-26T05:33:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 146737,
+      "imdb": "tt11080108"
+    },
+    "uuid": "61de1523-485d-4d41-869e-c0985757fe8e",
+    "created_at": "2021-07-25T16:40:10Z",
+    "title": "The Map of Tiny Perfect Things",
+    "year": 2021,
+    "watched_at": "2021-07-25T16:40:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 652,
+      "imdb": "tt0770828"
+    },
+    "uuid": "61a18174-11ff-453c-ae53-5beefa08be03",
+    "created_at": "2020-08-23T14:31:57Z",
+    "title": "Man of Steel",
+    "year": 2013,
+    "watched_at": "2020-08-24T06:50:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 2252,
+      "imdb": "tt8291224"
+    },
+    "uuid": "608d135e-95da-4ac7-8608-f067a12e592a",
+    "created_at": "2020-08-25T07:05:34Z",
+    "title": "Uri: The Surgical Strike",
+    "year": 2019,
+    "watched_at": "2020-08-25T07:05:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 69081,
+      "imdb": "tt1270798"
+    },
+    "uuid": "608aed57-d635-459e-b194-c35e5ebeba73",
+    "created_at": "2020-08-25T06:39:10Z",
+    "title": "X-Men: First Class",
+    "year": 2011,
+    "watched_at": "2020-08-25T06:39:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1211,
+      "imdb": "tt1392170"
+    },
+    "uuid": "6039b24b-786f-4682-a4f9-4cb1f685b466",
+    "created_at": "2020-08-25T06:24:36Z",
+    "title": "The Hunger Games",
+    "year": 2012,
+    "watched_at": "2020-08-25T06:24:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 338172,
+      "imdb": "tt14099334"
+    },
+    "uuid": "5fb520fe-0f39-45fa-bb69-f893dda40b97",
+    "created_at": "2023-07-07T10:59:38Z",
+    "title": "Bhediya",
+    "year": 2022,
+    "watched_at": "2023-07-07T10:59:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131227,
+      "imdb": "tt9354842"
+    },
+    "uuid": "5eab7483-1e11-480e-8593-84a3926180c5",
+    "created_at": "2020-08-24T04:48:27Z",
+    "title": "To All the Boys: P.S. I Still Love You",
+    "year": 2020,
+    "watched_at": "2020-08-24T04:48:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 196,
+      "imdb": "tt0449088"
+    },
+    "uuid": "5e836eeb-9254-4a3b-addd-71bc366669e4",
+    "created_at": "2020-08-24T04:54:32Z",
+    "title": "Pirates of the Caribbean: At World's End",
+    "year": 2007,
+    "watched_at": "2020-08-24T04:54:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 27759,
+      "imdb": "tt3480822"
+    },
+    "uuid": "5e14cbcf-c9b3-4f82-b6df-9f68cdc0beb6",
+    "created_at": "2022-06-04T16:30:48Z",
+    "title": "Black Widow",
+    "year": 2021,
+    "watched_at": "2022-06-04T16:30:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 141291,
+      "imdb": "tt8178634"
+    },
+    "uuid": "5b655302-b0e4-413a-aa2e-3496056678e5",
+    "created_at": "2022-05-28T08:55:12Z",
+    "title": "RRR",
+    "year": 2022,
+    "watched_at": "2022-05-28T08:55:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 338332,
+      "imdb": "tt11426572"
+    },
+    "uuid": "5a4698db-09ad-4cf3-a759-9e12e12b24e4",
+    "created_at": "2022-10-31T09:23:01Z",
+    "title": "Wedding Season",
+    "year": 2022,
+    "watched_at": "2022-10-31T09:23:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 63,
+      "imdb": "tt0295297"
+    },
+    "uuid": "5a432bdc-e493-410b-bee8-af93095c6fcf",
+    "created_at": "2020-08-23T14:15:31Z",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "watched_at": "2020-08-23T14:15:40Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 362396,
+      "imdb": "tt32223398"
+    },
+    "uuid": "59fd566b-508a-47ac-915d-82446e5ee07c",
+    "created_at": "2025-07-07T15:29:50Z",
+    "title": "Jaat",
+    "year": 2025,
+    "watched_at": "2025-07-07T15:29:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 995,
+      "imdb": "tt1077368"
+    },
+    "uuid": "5936b9cc-214d-46c9-85c7-df168742a364",
+    "created_at": "2020-08-25T07:17:58Z",
+    "title": "Dark Shadows",
+    "year": 2012,
+    "watched_at": "2020-08-29T05:10:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 640,
+      "imdb": "tt2283362"
+    },
+    "uuid": "578c78b0-6510-46ec-b741-3f685d4f53d8",
+    "created_at": "2020-08-23T14:37:25Z",
+    "title": "Jumanji: Welcome to the Jungle",
+    "year": 2017,
+    "watched_at": "2020-08-23T14:37:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 211,
+      "imdb": "tt1298650"
+    },
+    "uuid": "5473ee4e-f9e9-4fd0-bfb4-05f463451ef9",
+    "created_at": "2020-08-24T04:54:33Z",
+    "title": "Pirates of the Caribbean: On Stranger Tides",
+    "year": 2011,
+    "watched_at": "2020-08-24T04:54:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 365527,
+      "imdb": "tt32058735"
+    },
+    "uuid": "543d372c-b035-4e9b-8d8c-bcf1f12baf3f",
+    "created_at": "2025-06-27T15:12:40Z",
+    "title": "Bhool Chuk Maaf",
+    "year": 2025,
+    "watched_at": "2025-06-27T15:12:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 352,
+      "imdb": "tt0163651"
+    },
+    "uuid": "542b708e-be1e-47f1-b485-5db3b8244b1a",
+    "created_at": "2020-08-28T16:36:58Z",
+    "title": "American Pie",
+    "year": 2000,
+    "watched_at": "2020-08-28T16:39:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 75608,
+      "imdb": "tt0376994"
+    },
+    "uuid": "53e652f0-5260-4e87-ba0b-51d2e6c7fc51",
+    "created_at": "2020-08-25T06:37:57Z",
+    "title": "X-Men: The Last Stand",
+    "year": 2006,
+    "watched_at": "2020-08-25T06:37:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 148238,
+      "imdb": "tt13989030"
+    },
+    "uuid": "53c454c7-7f92-4451-b194-d08f7ecd3ba7",
+    "created_at": "2022-02-03T16:40:07Z",
+    "title": "The Royal Treatment",
+    "year": 2022,
+    "watched_at": "2022-02-03T16:40:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 139178,
+      "imdb": "tt10698680"
+    },
+    "uuid": "539f3286-7666-42ef-816a-f6e69b37647b",
+    "created_at": "2022-06-04T16:33:28Z",
+    "title": "K.G.F: Chapter 2",
+    "year": 2022,
+    "watched_at": "2022-06-04T16:33:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 827,
+      "imdb": "tt0317919"
+    },
+    "uuid": "527adc31-6d16-4526-b122-50257353867a",
+    "created_at": "2020-08-24T06:37:59Z",
+    "title": "Mission: Impossible III",
+    "year": 2006,
+    "watched_at": "2020-08-24T06:39:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 4315,
+      "imdb": "tt2357129"
+    },
+    "uuid": "5259e72a-10b4-4f7d-b44a-ba7d8aab7fb6",
+    "created_at": "2025-06-06T16:11:52Z",
+    "title": "Jobs",
+    "year": 2013,
+    "watched_at": "2025-06-06T16:11:52Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 88361,
+      "imdb": "tt7556122"
+    },
+    "uuid": "521c984c-7666-4cb3-a3f7-a782f1db30cd",
+    "created_at": "2025-07-07T15:26:23Z",
+    "title": "The Old Guard",
+    "year": 2020,
+    "watched_at": "2025-07-07T15:26:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 466,
+      "imdb": "tt0080684"
+    },
+    "uuid": "5170f78f-b0df-487e-9402-e2ce9dce04ca",
+    "created_at": "2020-08-24T06:12:37Z",
+    "title": "The Empire Strikes Back",
+    "year": 2021,
+    "watched_at": "2020-08-24T06:50:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 490,
+      "imdb": "tt3402236"
+    },
+    "uuid": "4f878d32-be02-436c-8a65-bb7c748449fd",
+    "created_at": "2020-08-23T14:15:28Z",
+    "title": "Murder on the Orient Express",
+    "year": 2017,
+    "watched_at": "2021-07-25T16:15:07Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 358944,
+      "imdb": "tt22740896"
+    },
+    "uuid": "4eb1eac0-4e3f-4f09-9407-7fdfe40db47d",
+    "created_at": "2026-01-13T17:12:29Z",
+    "title": "People We Meet on Vacation",
+    "year": 2026,
+    "watched_at": "2026-01-13T17:12:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2276,
+      "imdb": "tt1872194"
+    },
+    "uuid": "4de1d9fb-ea32-4cd0-80f2-06ebcd6f5373",
+    "created_at": "2021-03-13T15:45:41Z",
+    "title": "The Judge",
+    "year": 2014,
+    "watched_at": "2021-07-25T16:27:20Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 141655,
+      "imdb": "tt9531772"
+    },
+    "uuid": "4d5840e5-3d60-46ff-b9c9-d66a259d008e",
+    "created_at": "2021-12-09T17:19:27Z",
+    "title": "Sooryavanshi",
+    "year": 2021,
+    "watched_at": "2021-12-09T17:19:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 34948,
+      "imdb": "tt0805184"
+    },
+    "uuid": "4d308c5f-8e6a-4892-8a43-deb6c14dfd95",
+    "created_at": "2024-02-20T17:34:56Z",
+    "title": "Bhagam Bhag",
+    "year": 2006,
+    "watched_at": "2025-07-18T15:22:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 34,
+      "imdb": "tt2386490"
+    },
+    "uuid": "4cfff357-1a0c-4224-b974-70ea245b4bd1",
+    "created_at": "2020-10-15T14:07:54Z",
+    "title": "How to Train Your Dragon: The Hidden World",
+    "year": 2019,
+    "watched_at": "2020-10-15T18:03:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 39,
+      "imdb": "tt1477834"
+    },
+    "uuid": "4c1a81fe-0aa6-4f55-9744-07221938275b",
+    "created_at": "2020-08-23T14:31:03Z",
+    "title": "Aquaman",
+    "year": 2018,
+    "watched_at": "2020-08-24T06:49:05Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 138116,
+      "imdb": "tt12593682"
+    },
+    "uuid": "4aabf649-673d-4453-a6bb-73ad212e8037",
+    "created_at": "2026-03-01T16:30:50Z",
+    "title": "Bullet Train",
+    "year": 2022,
+    "watched_at": "2026-03-01T16:30:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 484,
+      "imdb": "tt2381249"
+    },
+    "uuid": "4929b925-6c6d-4bad-979a-b53e4ecfa486",
+    "created_at": "2020-08-24T06:38:19Z",
+    "title": "Mission: Impossible – Rogue Nation",
+    "year": 2015,
+    "watched_at": "2020-08-24T06:39:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 155,
+      "imdb": "tt2911666"
+    },
+    "uuid": "48bf77c3-9ecb-4c12-acaf-7d1830b116a6",
+    "created_at": "2021-07-25T16:25:03Z",
+    "title": "John Wick",
+    "year": 2014,
+    "watched_at": "2021-07-25T16:25:10Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 27010,
+      "imdb": "tt0488798"
+    },
+    "uuid": "48a8940e-89b4-4895-bc67-b38a77c4c35e",
+    "created_at": "2024-04-20T16:26:19Z",
+    "title": "Welcome",
+    "year": 2007,
+    "watched_at": "2024-04-20T16:26:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 728,
+      "imdb": "tt0097165"
+    },
+    "uuid": "484ed7c2-b6cd-48e8-a65b-1fb8d8ad8792",
+    "created_at": "2020-08-28T16:48:38Z",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "watched_at": "2020-08-28T16:48:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 59,
+      "imdb": "tt2395427"
+    },
+    "uuid": "480032ef-e2f2-4d4a-804b-edb08e08ff79",
+    "created_at": "2020-08-23T14:41:07Z",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "watched_at": "2020-08-23T14:41:37Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 150,
+      "imdb": "tt3846674"
+    },
+    "uuid": "451497a1-3596-4cec-8fe1-ce457ec98946",
+    "created_at": "2020-08-24T04:48:24Z",
+    "title": "To All the Boys I've Loved Before",
+    "year": 2018,
+    "watched_at": "2020-08-24T04:48:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1149,
+      "imdb": "tt0328828"
+    },
+    "uuid": "45092a82-4f87-4a1c-a6a7-a55ae3b781d5",
+    "created_at": "2020-08-28T16:38:14Z",
+    "title": "American Wedding",
+    "year": 2003,
+    "watched_at": "2020-08-28T16:38:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 160446,
+      "imdb": "tt8706884"
+    },
+    "uuid": "4437a973-7e87-47d6-8fff-dffc80666e36",
+    "created_at": "2021-05-17T15:59:22Z",
+    "title": "Prassthanam",
+    "year": 2019,
+    "watched_at": "2021-07-25T16:38:54Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 141495,
+      "imdb": "tt11286314"
+    },
+    "uuid": "43a49c9f-9bc5-4e18-98b5-a93b8dca2d3f",
+    "created_at": "2021-12-25T08:51:25Z",
+    "title": "Don't Look Up",
+    "year": 2021,
+    "watched_at": "2022-01-02T14:04:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 153732,
+      "imdb": "tt13751694"
+    },
+    "uuid": "4146ef56-e632-412a-a26d-214df7e44fb3",
+    "created_at": "2023-12-10T05:40:20Z",
+    "title": "Animal",
+    "year": 2023,
+    "watched_at": "2023-12-10T05:40:20Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3894,
+      "imdb": ""
+    },
+    "uuid": "40d1c6cb-a2eb-4a98-937e-18bb9bcc321d",
+    "created_at": "2020-08-26T05:35:41Z",
+    "title": "Sherlock: The Abominable Bride",
+    "year": 2016,
+    "watched_at": "2020-08-26T05:35:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10971,
+      "imdb": "tt8108164"
+    },
+    "uuid": "3f3c122b-7951-4259-aeaa-7800d5be1000",
+    "created_at": "2020-08-25T08:32:00Z",
+    "title": "Ek Ladki Ko Dekha Toh Aisa Laga",
+    "year": 2019,
+    "watched_at": "2020-08-25T08:34:25Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 384,
+      "imdb": "tt1229238"
+    },
+    "uuid": "3f3601ce-80dc-4569-80b3-16027a061c4b",
+    "created_at": "2020-08-24T06:38:20Z",
+    "title": "Mission: Impossible – Ghost Protocol",
+    "year": 2012,
+    "watched_at": "2020-08-24T06:39:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6255,
+      "imdb": "tt3717532"
+    },
+    "uuid": "3f0c0923-30b6-4d07-b371-12642a2d0da1",
+    "created_at": "2020-08-25T14:18:44Z",
+    "title": "The Last: Naruto the Movie",
+    "year": 2024,
+    "watched_at": "2020-08-25T14:18:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 123,
+      "imdb": "tt0800369"
+    },
+    "uuid": "3e9efaa3-41f7-4380-9ed5-9541537b63aa",
+    "created_at": "2020-08-23T14:44:19Z",
+    "title": "Thor",
+    "year": 2011,
+    "watched_at": "2020-08-23T14:44:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 157282,
+      "imdb": "tt12361974"
+    },
+    "uuid": "3d9af89d-c6bf-4f3a-b91e-e5587302b6ef",
+    "created_at": "2021-04-06T09:49:56Z",
+    "title": "Zack Snyder's Justice League",
+    "year": 2021,
+    "watched_at": "2021-07-25T16:27:36Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 158,
+      "imdb": "tt2975590"
+    },
+    "uuid": "3d914e7d-1718-45c3-ad42-689573bc0d38",
+    "created_at": "2020-08-23T14:31:17Z",
+    "title": "Batman v Superman: Dawn of Justice",
+    "year": 2016,
+    "watched_at": "2020-08-24T06:49:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 351888,
+      "imdb": "tt15434074"
+    },
+    "uuid": "3c56a643-c1b8-433f-840f-b7598f5e20eb",
+    "created_at": "2025-07-07T15:38:34Z",
+    "title": "Kho Gaye Hum Kahan",
+    "year": 2023,
+    "watched_at": "2025-07-07T15:38:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 7170,
+      "imdb": "tt1598828"
+    },
+    "uuid": "3c47bd10-a022-4831-852a-3bd9cacd5f52",
+    "created_at": "2020-08-25T07:15:28Z",
+    "title": "One for the Money",
+    "year": 2012,
+    "watched_at": "2020-09-04T19:37:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 353384,
+      "imdb": "tt30970235"
+    },
+    "uuid": "3c33c23f-74a7-4c63-ad72-66b433029138",
+    "created_at": "2024-05-01T08:54:42Z",
+    "title": "Article 370",
+    "year": 2024,
+    "watched_at": "2024-05-01T08:54:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1995,
+      "imdb": "tt0112697"
+    },
+    "uuid": "3b21582d-39de-40a7-ac57-d72a5178f46f",
+    "created_at": "2020-08-24T06:31:56Z",
+    "title": "Clueless",
+    "year": 1995,
+    "watched_at": "2020-08-24T06:32:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 107,
+      "imdb": "tt0120737"
+    },
+    "uuid": "398a37af-09b6-4abb-8901-6279ece8e66e",
+    "created_at": "2020-08-24T06:02:56Z",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "watched_at": "2020-08-24T06:03:01Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 4078,
+      "imdb": "tt0248126"
+    },
+    "uuid": "38dbb85c-10a1-44d1-a244-26abd9c7dc5a",
+    "created_at": "2024-04-20T16:29:29Z",
+    "title": "Kabhi Khushi Kabhie Gham...",
+    "year": 2001,
+    "watched_at": "2024-04-20T16:29:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 20145,
+      "imdb": "tt1430132"
+    },
+    "uuid": "385e8413-a9b8-4438-930c-a9a0c7794f67",
+    "created_at": "2020-08-25T06:39:39Z",
+    "title": "The Wolverine",
+    "year": 2013,
+    "watched_at": "2020-08-25T06:39:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 287555,
+      "imdb": "tt11816092"
+    },
+    "uuid": "381679b4-d115-4a89-b634-8627c02a9bf9",
+    "created_at": "2022-01-31T09:27:06Z",
+    "title": "Hum Do Hamare Do",
+    "year": 2021,
+    "watched_at": "2022-01-31T09:27:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 109,
+      "imdb": "tt0451279"
+    },
+    "uuid": "377b5958-f7f1-4436-bfb6-c5ac0d3900c4",
+    "created_at": "2020-08-23T14:32:19Z",
+    "title": "Wonder Woman",
+    "year": 2017,
+    "watched_at": "2020-08-24T06:49:27Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 9201,
+      "imdb": "tt1954470"
+    },
+    "uuid": "374d1536-7456-4d59-b4f2-2eb114202b87",
+    "created_at": "2020-08-25T15:24:57Z",
+    "title": "Gangs of Wasseypur - Part 1",
+    "year": 2012,
+    "watched_at": "2020-08-25T15:25:00Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 22,
+      "imdb": "tt4912910"
+    },
+    "uuid": "36fe4361-a182-4992-a439-5bfa03124ddc",
+    "created_at": "2020-08-24T06:38:20Z",
+    "title": "Mission: Impossible – Fallout",
+    "year": 2018,
+    "watched_at": "2020-08-24T06:40:05Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131147,
+      "imdb": "tt9032400"
+    },
+    "uuid": "367e1269-4e8e-4e79-80a0-5246091803cf",
+    "created_at": "2021-11-04T17:15:30Z",
+    "title": "Eternals",
+    "year": 2021,
+    "watched_at": "2022-01-16T14:08:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1255,
+      "imdb": "tt0790736"
+    },
+    "uuid": "363056ae-6a5d-4be6-a044-2dc4b3b8561a",
+    "created_at": "2022-05-11T14:43:43Z",
+    "title": "R.I.P.D.",
+    "year": 2013,
+    "watched_at": "2022-05-11T14:44:32Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131344,
+      "imdb": "tt10324144"
+    },
+    "uuid": "3618edc8-9076-479b-a54d-2ff4bccb68b4",
+    "created_at": "2020-08-25T06:30:17Z",
+    "title": "Article 15",
+    "year": 2019,
+    "watched_at": "2020-08-25T06:30:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 965,
+      "imdb": "tt1843866"
+    },
+    "uuid": "3577ca1c-ee06-4e71-b380-5b98697c50cb",
+    "created_at": "2020-08-23T14:43:40Z",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "watched_at": "2020-08-23T14:43:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 363354,
+      "imdb": "tt27996020"
+    },
+    "uuid": "34184aa1-09b8-43e8-aa90-42769675e980",
+    "created_at": "2025-12-23T18:23:34Z",
+    "title": "Jolly LLB 3",
+    "year": 2025,
+    "watched_at": "2026-02-09T15:03:17Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 739,
+      "imdb": "tt1289401"
+    },
+    "uuid": "33ae19ea-67f3-4956-80bc-41ec7f647555",
+    "created_at": "2020-08-26T16:23:50Z",
+    "title": "Ghostbusters",
+    "year": 2016,
+    "watched_at": "2020-08-26T16:23:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 80,
+      "imdb": "tt3183660"
+    },
+    "uuid": "3399b307-eb8c-4f55-a47b-2c87c429542e",
+    "created_at": "2020-08-23T14:34:39Z",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "year": 2016,
+    "watched_at": "2020-08-24T06:49:58Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 354638,
+      "imdb": "tt26745657"
+    },
+    "uuid": "338a063e-b366-4dbf-be18-83aa579f064d",
+    "created_at": "2026-03-01T16:12:57Z",
+    "title": "Madgaon Express",
+    "year": 2024,
+    "watched_at": "2026-03-01T16:12:57Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 352558,
+      "imdb": "tt23804378"
+    },
+    "uuid": "334fe87e-d90c-4d54-a2dc-0e51a57850a0",
+    "created_at": "2026-03-01T16:35:14Z",
+    "title": "Three Of Us",
+    "year": 2023,
+    "watched_at": "2026-03-01T16:35:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1923,
+      "imdb": "tt0313737"
+    },
+    "uuid": "32d270dc-d888-42b7-8598-691d9f69c203",
+    "created_at": "2020-08-24T15:54:33Z",
+    "title": "Two Weeks Notice",
+    "year": 2002,
+    "watched_at": "2020-08-24T15:54:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 855,
+      "imdb": "tt0360486"
+    },
+    "uuid": "32c33d19-2236-47be-81ae-33d8d0f62bbb",
+    "created_at": "2022-01-03T16:04:35Z",
+    "title": "Constantine",
+    "year": 2005,
+    "watched_at": "2022-01-03T16:04:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 159117,
+      "imdb": "tt13314558"
+    },
+    "uuid": "3272c42d-5df6-4b5a-b902-6b5e13660495",
+    "created_at": "2023-06-01T17:00:37Z",
+    "title": "Day Shift",
+    "year": 2022,
+    "watched_at": "2023-06-01T17:00:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2232,
+      "imdb": "tt5074352"
+    },
+    "uuid": "3191c53d-8276-4a3a-8200-7b282f8c2af8",
+    "created_at": "2020-08-26T05:31:49Z",
+    "title": "Dangal",
+    "year": 2016,
+    "watched_at": "2020-08-26T05:31:49Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 138453,
+      "imdb": "tt10230422"
+    },
+    "uuid": "312e7663-630a-4390-bc3a-eafa541bb888",
+    "created_at": "2020-08-23T14:08:18Z",
+    "title": "Class of '83",
+    "year": 2020,
+    "watched_at": "2020-08-28T16:44:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 122,
+      "imdb": "tt1099212"
+    },
+    "uuid": "30ecc384-0bd3-48bd-8f95-07d661ce6c38",
+    "created_at": "2022-08-10T16:56:21Z",
+    "title": "Twilight",
+    "year": 2008,
+    "watched_at": "2022-08-10T16:56:28Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 115,
+      "imdb": "tt1431045"
+    },
+    "uuid": "3067f4f8-c34d-4a10-a869-6c08557e869c",
+    "created_at": "2024-08-17T17:12:50Z",
+    "title": "Deadpool",
+    "year": 2016,
+    "watched_at": "2020-08-25T06:40:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 3
+  },
+  {
+    "id": {
+      "tvdb": 84439,
+      "imdb": "tt3885714"
+    },
+    "uuid": "2eb0dfb5-af8c-4b20-bd0d-4cb868151ac5",
+    "created_at": "2024-07-21T06:26:40Z",
+    "title": "Karthikeya",
+    "year": 2014,
+    "watched_at": "2024-07-21T06:26:59Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2508,
+      "imdb": "tt0436058"
+    },
+    "uuid": "2e737e74-71fe-432e-92e3-4ad067c891c8",
+    "created_at": "2020-08-28T16:38:32Z",
+    "title": "American Pie Presents: Band Camp",
+    "year": 2005,
+    "watched_at": "2020-08-28T16:38:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 142,
+      "imdb": "tt1201607"
+    },
+    "uuid": "2c41a188-b550-44be-bb6b-c0d1c9604744",
+    "created_at": "2020-08-23T14:34:59Z",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "watched_at": "2020-08-23T14:35:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 511,
+      "imdb": "tt4425200"
+    },
+    "uuid": "2b5e8976-9b03-4294-9583-1d5ef72452fc",
+    "created_at": "2021-07-25T16:25:06Z",
+    "title": "John Wick: Chapter 2",
+    "year": 2017,
+    "watched_at": "2021-07-25T16:25:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 347384,
+      "imdb": "tt27989067"
+    },
+    "uuid": "2a960614-b23f-429a-b2f6-1967ccce5ec8",
+    "created_at": "2023-07-07T11:02:14Z",
+    "title": "Lust Stories 2",
+    "year": 2023,
+    "watched_at": "2023-07-07T11:02:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 689,
+      "imdb": "tt0414387"
+    },
+    "uuid": "2a266221-5fd8-469d-9bd9-e980f4028abc",
+    "created_at": "2024-02-20T14:01:01Z",
+    "title": "Pride & Prejudice",
+    "year": 2005,
+    "watched_at": null,
+    "is_watched": false,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3130,
+      "imdb": "tt5884052"
+    },
+    "uuid": "29f4e554-11c9-457a-8466-b2cd957d7e9a",
+    "created_at": "2020-08-25T19:51:53Z",
+    "title": "Pokémon Detective Pikachu",
+    "year": 2019,
+    "watched_at": "2020-08-25T19:52:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 987,
+      "imdb": "tt1411238"
+    },
+    "uuid": "28606409-f08c-4c8c-b29b-c27f65ea14be",
+    "created_at": "2020-08-24T06:28:16Z",
+    "title": "No Strings Attached",
+    "year": 2011,
+    "watched_at": "2020-08-24T06:28:18Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 571,
+      "imdb": "tt2820852"
+    },
+    "uuid": "27fa3d0c-a2cb-47f7-b23e-dda689eaeca5",
+    "created_at": "2020-08-24T03:58:57Z",
+    "title": "Furious 7",
+    "year": 2015,
+    "watched_at": "2020-08-24T03:58:57Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131107,
+      "imdb": "tt8201170"
+    },
+    "uuid": "262784d6-cb45-4413-98a1-04161ce2b0e7",
+    "created_at": "2020-08-24T06:29:22Z",
+    "title": "The Perfect Date",
+    "year": 2019,
+    "watched_at": "2020-08-24T06:29:23Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 1251,
+      "imdb": "tt1563738"
+    },
+    "uuid": "23cbb3d9-91e5-4f0c-9d23-db249edc7ba3",
+    "created_at": "2020-08-25T05:48:23Z",
+    "title": "One Day",
+    "year": 2011,
+    "watched_at": "2020-08-25T05:48:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 287,
+      "imdb": "tt1790809"
+    },
+    "uuid": "22e5ea55-f522-415a-a870-66b3b4d3c4ae",
+    "created_at": "2020-08-24T04:54:37Z",
+    "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+    "year": 2017,
+    "watched_at": "2020-08-24T04:55:06Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9283,
+      "imdb": "tt4463894"
+    },
+    "uuid": "22888672-e486-4473-b8f5-1d5669129bf5",
+    "created_at": "2020-08-23T14:18:42Z",
+    "title": "Shaft",
+    "year": 2019,
+    "watched_at": "2021-07-25T16:16:40Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2109,
+      "imdb": "tt3079380"
+    },
+    "uuid": "21ed5b4d-c852-472b-8754-d72cfbf4f91e",
+    "created_at": "2020-09-07T06:22:08Z",
+    "title": "Spy",
+    "year": 2015,
+    "watched_at": "2020-09-07T06:22:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 9891,
+      "imdb": "tt0292490"
+    },
+    "uuid": "205d1feb-4b9b-4777-b5d1-6bd8445154f2",
+    "created_at": "2021-05-30T15:08:12Z",
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "watched_at": "2021-07-25T16:39:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 170,
+      "imdb": "tt0892769"
+    },
+    "uuid": "1f0f3d13-b7e2-4842-b079-76d83b7e22d0",
+    "created_at": "2020-10-15T14:07:35Z",
+    "title": "How to Train Your Dragon",
+    "year": 2010,
+    "watched_at": "2020-10-15T17:59:53Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 346090,
+      "imdb": "tt18413766"
+    },
+    "uuid": "1f074ca7-084b-4cfa-8550-176dd4668274",
+    "created_at": "2025-07-07T15:45:16Z",
+    "title": "Kathal - A Jackfruit Mystery",
+    "year": 2023,
+    "watched_at": "2025-07-07T15:45:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 12910,
+      "imdb": "tt5814534"
+    },
+    "uuid": "1ebec9df-d05b-4bdf-88f9-d2cc257acd98",
+    "created_at": "2020-08-25T08:25:05Z",
+    "title": "Spies in Disguise",
+    "year": 2019,
+    "watched_at": "2020-08-28T16:46:16Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 64,
+      "imdb": "tt0325980"
+    },
+    "uuid": "1dea4512-dc40-478f-967e-4268b9cd150e",
+    "created_at": "2020-08-24T04:54:36Z",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "watched_at": "2020-08-24T04:54:56Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 188,
+      "imdb": "tt1300854"
+    },
+    "uuid": "1d3702a3-2863-408a-bfd8-5c8d15b5e623",
+    "created_at": "2020-08-23T14:42:15Z",
+    "title": "Iron Man 3",
+    "year": 2013,
+    "watched_at": "2020-08-23T14:42:25Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1390,
+      "imdb": "tt0343660"
+    },
+    "uuid": "1ce36979-7044-447c-894d-bbc2bad766fa",
+    "created_at": "2025-09-23T16:42:18Z",
+    "title": "50 First Dates",
+    "year": 2004,
+    "watched_at": "2025-09-23T16:42:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 389,
+      "imdb": "tt0993846"
+    },
+    "uuid": "1cc095b8-64b8-4709-9122-512d5e65ecb6",
+    "created_at": "2020-08-26T05:34:33Z",
+    "title": "The Wolf of Wall Street",
+    "year": 2014,
+    "watched_at": "2020-08-26T05:34:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 4448,
+      "imdb": "tt1038919"
+    },
+    "uuid": "1c01e072-71ac-4f26-853e-7c52b6634674",
+    "created_at": "2020-09-01T17:43:12Z",
+    "title": "The Bounty Hunter",
+    "year": 2010,
+    "watched_at": "2020-09-01T17:43:12Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 113,
+      "imdb": "tt1375666"
+    },
+    "uuid": "1be8d227-5d39-4561-8dfa-7520b8c51d0f",
+    "created_at": "2020-08-23T14:14:42Z",
+    "title": "Inception",
+    "year": 2010,
+    "watched_at": "2020-08-23T14:28:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 631,
+      "imdb": "tt2109248"
+    },
+    "uuid": "1b797503-88d1-49f0-825a-70915c42cf5e",
+    "created_at": "2020-08-25T08:29:21Z",
+    "title": "Transformers: Age of Extinction",
+    "year": 2014,
+    "watched_at": "2020-08-25T08:30:14Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 32308,
+      "imdb": "tt1596343"
+    },
+    "uuid": "1b521cc2-2d48-46c9-871d-ddfc99545504",
+    "created_at": "2020-08-23T14:18:32Z",
+    "title": "Fast Five",
+    "year": 2011,
+    "watched_at": "2020-08-23T14:18:33Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 108,
+      "imdb": "tt0371746"
+    },
+    "uuid": "19715abe-817e-424f-8caa-2d6f13165f2d",
+    "created_at": "2020-08-23T14:42:13Z",
+    "title": "Iron Man",
+    "year": 2008,
+    "watched_at": "2020-08-23T14:42:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13372,
+      "imdb": "tt8202612"
+    },
+    "uuid": "195c53f3-f8ea-415b-b024-1acc3754d5b3",
+    "created_at": "2021-11-29T15:07:38Z",
+    "title": "Satyameva Jayate",
+    "year": 2018,
+    "watched_at": "2021-11-29T15:07:38Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 32426,
+      "imdb": "tt9419884"
+    },
+    "uuid": "1854e2b9-2c28-4999-aedc-4cb212c700f7",
+    "created_at": "2025-07-12T19:01:26Z",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "watched_at": "2025-07-12T19:01:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 59218,
+      "imdb": "tt4859246"
+    },
+    "uuid": "151911dc-6f0e-4ba3-85e8-6f45f540c63e",
+    "created_at": "2020-11-25T13:22:04Z",
+    "title": "Maari",
+    "year": 2015,
+    "watched_at": "2021-07-25T16:24:52Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 66,
+      "imdb": "tt0241527"
+    },
+    "uuid": "14f33354-bc8d-498c-88c7-942e6d0bddee",
+    "created_at": "2020-08-23T14:18:23Z",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "watched_at": "2020-08-23T14:18:24Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 678,
+      "imdb": "tt1190080"
+    },
+    "uuid": "14c59b32-6c90-4617-b940-617358c6b6d6",
+    "created_at": "2020-08-26T05:34:25Z",
+    "title": "2012",
+    "year": 2009,
+    "watched_at": "2020-08-26T05:34:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 894,
+      "imdb": "tt5323662"
+    },
+    "uuid": "1283ca83-4771-4355-9491-91553fe475cd",
+    "created_at": "2020-08-23T14:17:20Z",
+    "title": "A Silent Voice",
+    "year": 2017,
+    "watched_at": "2020-08-23T14:17:20Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 543,
+      "imdb": "tt2802144"
+    },
+    "uuid": "124adee5-7ef6-4cf5-b5ef-108bcba3cc86",
+    "created_at": "2020-08-25T08:23:29Z",
+    "title": "Kingsman: The Secret Service",
+    "year": 2015,
+    "watched_at": "2020-08-25T08:23:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 31,
+      "imdb": "tt0848228"
+    },
+    "uuid": "1242f357-989f-47ed-8a3d-bb1c8b6aaf33",
+    "created_at": "2020-08-23T14:41:05Z",
+    "title": "The Avengers",
+    "year": 2012,
+    "watched_at": "2020-08-23T14:41:09Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 33,
+      "imdb": "tt4633694"
+    },
+    "uuid": "11bf414d-8d46-4ac0-81ff-06fb65451823",
+    "created_at": "2020-08-23T14:14:40Z",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "watched_at": "2021-07-25T16:23:26Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 10,
+      "imdb": "tt4154664"
+    },
+    "uuid": "11992369-0507-45bb-8d41-2ad22e2604b7",
+    "created_at": "2020-08-23T14:17:10Z",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "watched_at": "2020-08-23T14:17:11Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 197,
+      "imdb": "tt5311514"
+    },
+    "uuid": "11446b3a-e487-4e9f-8000-a9bed7a7aaac",
+    "created_at": "2020-08-23T14:14:13Z",
+    "title": "your name.",
+    "year": 2016,
+    "watched_at": "2020-08-24T06:51:49Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1607,
+      "imdb": "tt5304992"
+    },
+    "uuid": "1036214f-7a4e-4a1e-a751-188727a43370",
+    "created_at": "2020-11-06T09:12:29Z",
+    "title": "Set It Up",
+    "year": 2018,
+    "watched_at": "2020-11-06T09:12:30Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2640,
+      "imdb": "tt1800246"
+    },
+    "uuid": "0f45ca54-dc4f-42d5-a1cb-f98449a9d33d",
+    "created_at": "2020-08-24T15:55:52Z",
+    "title": "That Awkward Moment",
+    "year": 2014,
+    "watched_at": "2020-08-24T15:56:13Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 156,
+      "imdb": "tt7040874"
+    },
+    "uuid": "0d60c737-7e36-4f17-97f0-84d8fcaea78a",
+    "created_at": "2022-04-04T06:33:34Z",
+    "title": "A Simple Favor",
+    "year": 2018,
+    "watched_at": "2022-04-04T06:33:34Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 133961,
+      "imdb": "tt9683478"
+    },
+    "uuid": "0d01855f-bea3-44b3-8e23-3fabc0705658",
+    "created_at": "2020-08-23T14:17:00Z",
+    "title": "The Half Of It",
+    "year": 2020,
+    "watched_at": "2021-07-25T16:15:44Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 336006,
+      "imdb": "tt11934846"
+    },
+    "uuid": "0c829817-6ca5-48d1-9a9f-c4265889df19",
+    "created_at": "2022-04-25T18:14:19Z",
+    "title": "Badhaai Do",
+    "year": 2022,
+    "watched_at": "2022-04-25T18:14:29Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 181,
+      "imdb": "tt0417741"
+    },
+    "uuid": "0c7c7acc-d9c2-41b2-a855-42cf8c91a9e9",
+    "created_at": "2020-08-23T14:34:58Z",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "watched_at": "2020-08-23T14:35:46Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 3157,
+      "imdb": "tt0381681"
+    },
+    "uuid": "0c2f0abc-642b-4aad-bdc6-b2d2c43a3441",
+    "created_at": "2020-08-25T14:46:42Z",
+    "title": "Before Sunset",
+    "year": 2005,
+    "watched_at": "2020-08-25T14:46:47Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 148865,
+      "imdb": "tt9389998"
+    },
+    "uuid": "0b7f5d26-b94c-4e86-afc9-55af75a5862d",
+    "created_at": "2022-06-04T16:39:15Z",
+    "title": "Pushpa: The Rise",
+    "year": 2021,
+    "watched_at": "2022-06-04T16:39:15Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 357083,
+      "imdb": "tt30253473"
+    },
+    "uuid": "0b056a34-716a-44f8-9615-4b9eccbf1bac",
+    "created_at": "2025-10-02T14:52:50Z",
+    "title": "Materialists",
+    "year": 2025,
+    "watched_at": "2025-10-02T14:52:50Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 148,
+      "imdb": "tt4154796"
+    },
+    "uuid": "08c1f0a2-581f-476c-bbd8-643a7426635f",
+    "created_at": "2020-08-23T14:16:49Z",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "watched_at": "2020-08-23T14:17:43Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 3440,
+      "imdb": "tt0866439"
+    },
+    "uuid": "07e4d648-d396-44c2-ab20-c85053cba8e2",
+    "created_at": "2025-07-12T19:01:02Z",
+    "title": "Made of Honor",
+    "year": 2008,
+    "watched_at": "2025-07-12T19:01:02Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 1327,
+      "imdb": "tt1407050"
+    },
+    "uuid": "0777b22d-47bd-40b8-978c-d5ea984f0ec9",
+    "created_at": "2020-08-28T16:38:33Z",
+    "title": "American Pie Presents: The Book of Love",
+    "year": 2009,
+    "watched_at": "2020-08-28T16:38:44Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 342585,
+      "imdb": "tt15732324"
+    },
+    "uuid": "06df0578-e18d-478f-a0a0-1dd097044205",
+    "created_at": "2025-06-27T15:13:07Z",
+    "title": "OMG 2",
+    "year": 2023,
+    "watched_at": "2025-06-27T15:13:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 141405,
+      "imdb": "tt8983164"
+    },
+    "uuid": "065f9a62-4259-49b8-b284-7e9bdc625bb8",
+    "created_at": "2020-12-20T12:02:35Z",
+    "title": "Leap",
+    "year": 2020,
+    "watched_at": "2021-07-25T16:26:22Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 6792,
+      "imdb": "tt6139732"
+    },
+    "uuid": "06403db9-013b-4884-8ea8-93a189d169e7",
+    "created_at": "2022-09-07T17:21:39Z",
+    "title": "Aladdin",
+    "year": 2019,
+    "watched_at": "2022-09-07T17:21:45Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 337336,
+      "imdb": "tt13449624"
+    },
+    "uuid": "061ee82e-a679-4a9e-8e46-530bab1a4aeb",
+    "created_at": "2022-08-10T16:56:08Z",
+    "title": "Jug Jugg Jeeyo",
+    "year": 2022,
+    "watched_at": "2022-08-10T16:56:08Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 338600,
+      "imdb": "tt14042066"
+    },
+    "uuid": "061d029d-c94f-4776-935b-5917bd3dd64f",
+    "created_at": "2022-10-31T09:22:35Z",
+    "title": "Dobaaraa",
+    "year": 2022,
+    "watched_at": "2022-10-31T09:22:35Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 39824,
+      "imdb": "tt1013752"
+    },
+    "uuid": "05c91651-7a02-452f-b328-3a3fc9e28de8",
+    "created_at": "2020-08-23T14:16:41Z",
+    "title": "Fast & Furious",
+    "year": 2009,
+    "watched_at": "2020-08-23T14:17:41Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 131141,
+      "imdb": "tt10648342"
+    },
+    "uuid": "05807f03-e989-47e3-8494-7964df0a7f12",
+    "created_at": "2022-09-14T16:58:19Z",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "watched_at": "2022-09-14T16:58:19Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 74,
+      "imdb": "tt0167260"
+    },
+    "uuid": "041dd5fb-baa2-4a7d-a017-d004b605f700",
+    "created_at": "2020-08-24T06:02:57Z",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "watched_at": "2020-08-24T06:03:04Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 164,
+      "imdb": "tt1951265"
+    },
+    "uuid": "0396d2d6-5f2b-4fee-9fb3-135792ef09c6",
+    "created_at": "2020-08-25T06:18:32Z",
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "year": 2014,
+    "watched_at": "2020-08-25T06:18:42Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 337875,
+      "imdb": "tt11663228"
+    },
+    "uuid": "029c91b3-284f-438a-a393-646a3d280c73",
+    "created_at": "2023-10-09T14:07:17Z",
+    "title": "Jailer",
+    "year": 2023,
+    "watched_at": "2023-10-09T14:07:18Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 1
+  },
+  {
+    "id": {
+      "tvdb": 16612,
+      "imdb": "tt1517268"
+    },
+    "uuid": "0247115f-7654-4e6d-a108-23fd55bf6232",
+    "created_at": "2023-08-01T14:24:45Z",
+    "title": "Barbie",
+    "year": 2023,
+    "watched_at": "2023-08-01T14:24:48Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 2043,
+      "imdb": "tt1142988"
+    },
+    "uuid": "01e8778a-b550-435c-aeaa-5a3ff0cc1083",
+    "created_at": "2020-08-23T14:16:37Z",
+    "title": "The Ugly Truth",
+    "year": 2009,
+    "watched_at": "2021-07-25T16:16:07Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 15778,
+      "imdb": "tt1877830"
+    },
+    "uuid": "01d4581e-5764-4597-aad9-46fadc47ae62",
+    "created_at": "2022-05-02T06:34:54Z",
+    "title": "The Batman",
+    "year": 2022,
+    "watched_at": "2022-05-02T06:34:55Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "id": {
+      "tvdb": 13347,
+      "imdb": "tt0242519"
+    },
+    "uuid": "0146c845-5ee1-4745-90e0-540068d67688",
+    "created_at": "2024-02-20T17:27:26Z",
+    "title": "Hera Pheri",
+    "year": 2000,
+    "watched_at": "2024-04-20T16:25:51Z",
+    "is_watched": true,
+    "is_favorite": false,
+    "rewatch_count": 2
+  },
+  {
+    "id": {
+      "tvdb": 34587,
+      "imdb": "tt2621000"
+    },
+    "uuid": "0146a63d-894b-439c-9f7f-949061b15e50",
+    "created_at": "2025-12-23T18:23:36Z",
+    "title": "Jolly LLB",
+    "year": 2013,
+    "watched_at": "2025-12-23T18:23:41Z",
+    "is_watched": true,
+    "is_favorite": true,
+    "rewatch_count": 0
+  },
+  {
+    "uuid": "a7f3c842-9b15-4e2d-b8a1-5f6e9d3c4e7a",
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "region": "usa",
+    "country": null,
+    "genre": "Sci-Fi & Fantasy",
+    "franchise": null,
+    "isFavorite": true,
+    "isWatched": true,
+    "imdbId": "tt12042730"
+  }
+]

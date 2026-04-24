@@ -1,0 +1,1853 @@
+[
+  {
+    "id": "f26c1c01-781e-471c-8fb7-a228ef9830a4",
+    "name": "Anime's ",
+    "description": "All Watched",
+    "is_public": true,
+    "created_at": "2020-08-23T12:26:50Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 79824,
+        "name": "Naruto Shippuden",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 78857,
+        "name": "Naruto",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 278157,
+        "name": "Haikyu!!",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 259640,
+        "name": "Sword Art Online",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 283947,
+        "name": "Assassination Classroom",
+        "custom_order": 4
+      },
+      {
+        "type": "series",
+        "tvdb_id": 267440,
+        "name": "Attack on Titan",
+        "custom_order": 5
+      },
+      {
+        "type": "series",
+        "tvdb_id": 74796,
+        "name": "Bleach",
+        "custom_order": 6
+      },
+      {
+        "type": "series",
+        "tvdb_id": 329065,
+        "name": "Castlevania",
+        "custom_order": 7
+      },
+      {
+        "type": "series",
+        "tvdb_id": 348545,
+        "name": "Demon Slayer: Kimetsu no Yaiba",
+        "custom_order": 8
+      },
+      {
+        "type": "series",
+        "tvdb_id": 79481,
+        "name": "Death Note",
+        "custom_order": 9
+      },
+      {
+        "type": "series",
+        "tvdb_id": 303071,
+        "name": "Erased",
+        "custom_order": 10
+      },
+      {
+        "type": "series",
+        "tvdb_id": 289909,
+        "name": "Food Wars!",
+        "custom_order": 11
+      },
+      {
+        "type": "series",
+        "tvdb_id": 85249,
+        "name": "Fullmetal Alchemist: Brotherhood",
+        "custom_order": 12
+      },
+      {
+        "type": "series",
+        "tvdb_id": 75941,
+        "name": "Elfen Lied",
+        "custom_order": 13
+      },
+      {
+        "type": "series",
+        "tvdb_id": 303867,
+        "name": "KonoSuba – God’s blessing on this wonderful world!!",
+        "custom_order": 14
+      },
+      {
+        "type": "series",
+        "tvdb_id": 293088,
+        "name": "One-Punch Man",
+        "custom_order": 15
+      },
+      {
+        "type": "series",
+        "tvdb_id": 289679,
+        "name": "Charlotte (2015)",
+        "custom_order": 16
+      },
+      {
+        "type": "series",
+        "tvdb_id": 79525,
+        "name": "Code Geass: Lelouch of the Rebellion",
+        "custom_order": 17
+      },
+      {
+        "type": "series",
+        "tvdb_id": 244061,
+        "name": "Steins;Gate",
+        "custom_order": 18
+      },
+      {
+        "type": "series",
+        "tvdb_id": 283963,
+        "name": "Absolute Duo",
+        "custom_order": 19
+      },
+      {
+        "type": "series",
+        "tvdb_id": 79719,
+        "name": "The Familiar of Zero",
+        "custom_order": 20
+      },
+      {
+        "type": "series",
+        "tvdb_id": 262109,
+        "name": "Blast of Tempest",
+        "custom_order": 21
+      },
+      {
+        "type": "series",
+        "tvdb_id": 257765,
+        "name": "Kuroko's Basketball",
+        "custom_order": 22
+      },
+      {
+        "type": "movie",
+        "uuid": "9fd0d9d8-e76c-49ce-b4b9-44bbabdad1d4",
+        "name": "Kuroko's Basketball the Movie: Last Game",
+        "custom_order": 23
+      },
+      {
+        "type": "series",
+        "tvdb_id": 284755,
+        "name": "",
+        "custom_order": 24
+      },
+      {
+        "type": "series",
+        "tvdb_id": 252322,
+        "name": "Hunter x Hunter (2011)",
+        "custom_order": 25
+      },
+      {
+        "type": "series",
+        "tvdb_id": 289177,
+        "name": "Death Parade",
+        "custom_order": 26
+      },
+      {
+        "type": "movie",
+        "uuid": "3f0c0923-30b6-4d07-b371-12642a2d0da1",
+        "name": "The Last: Naruto the Movie",
+        "custom_order": 27
+      },
+      {
+        "type": "series",
+        "tvdb_id": 254653,
+        "name": "High School D×D",
+        "custom_order": 28
+      },
+      {
+        "type": "series",
+        "tvdb_id": 254661,
+        "name": "Daily Lives of High School Boys",
+        "custom_order": 29
+      },
+      {
+        "type": "series",
+        "tvdb_id": 305074,
+        "name": "My Hero Academia",
+        "custom_order": 30
+      },
+      {
+        "type": "series",
+        "tvdb_id": 262090,
+        "name": "Psycho-Pass",
+        "custom_order": 31
+      },
+      {
+        "type": "series",
+        "tvdb_id": 267441,
+        "name": "The Devil Is a Part-Timer!",
+        "custom_order": 32
+      },
+      {
+        "type": "movie",
+        "uuid": "1283ca83-4771-4355-9491-91553fe475cd",
+        "name": "A Silent Voice",
+        "custom_order": 33
+      },
+      {
+        "type": "movie",
+        "uuid": "11446b3a-e487-4e9f-8000-a9bed7a7aaac",
+        "name": "your name.",
+        "custom_order": 34
+      },
+      {
+        "type": "series",
+        "tvdb_id": 377543,
+        "name": "JUJUTSU KAISEN",
+        "custom_order": 35
+      },
+      {
+        "type": "series",
+        "tvdb_id": 393478,
+        "name": "Tokyo Revengers",
+        "custom_order": 36
+      },
+      {
+        "type": "series",
+        "tvdb_id": 278329,
+        "name": "The Irregular at Magic High School",
+        "custom_order": 37
+      },
+      {
+        "type": "series",
+        "tvdb_id": 402474,
+        "name": "Hell's Paradise",
+        "custom_order": 38
+      },
+      {
+        "type": "series",
+        "tvdb_id": 329822,
+        "name": "Classroom of the Elite",
+        "custom_order": 39
+      },
+      {
+        "type": "series",
+        "tvdb_id": 81797,
+        "name": "One Piece",
+        "custom_order": 40
+      }
+    ]
+  },
+  {
+    "id": "7b863262-b645-4c21-af81-1c0b8ff5cadc",
+    "name": "K-Drama's and Movies",
+    "description": "",
+    "is_public": true,
+    "created_at": "2020-08-23T14:03:23Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 311124,
+        "name": "Bring It On, Ghost",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 328768,
+        "name": "School 2017",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 294815,
+        "name": "Who Are You: School 2015",
+        "custom_order": 2
+      },
+      {
+        "type": "movie",
+        "uuid": "96e53d6d-0f77-452b-ad3b-cd321143a34d",
+        "name": "Parasite",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 361412,
+        "name": "Hotel Del Luna",
+        "custom_order": 4
+      },
+      {
+        "type": "series",
+        "tvdb_id": 153631,
+        "name": "Personal Taste",
+        "custom_order": 5
+      },
+      {
+        "type": "series",
+        "tvdb_id": 209671,
+        "name": "Secret Garden",
+        "custom_order": 6
+      },
+      {
+        "type": "series",
+        "tvdb_id": 391784,
+        "name": "Vincenzo",
+        "custom_order": 7
+      },
+      {
+        "type": "series",
+        "tvdb_id": 400319,
+        "name": "Hometown Cha-Cha-Cha",
+        "custom_order": 8
+      },
+      {
+        "type": "series",
+        "tvdb_id": 364989,
+        "name": "At Eighteen",
+        "custom_order": 9
+      },
+      {
+        "type": "series",
+        "tvdb_id": 363703,
+        "name": "When the Camellia Blooms",
+        "custom_order": 10
+      },
+      {
+        "type": "series",
+        "tvdb_id": 399085,
+        "name": "Ghost Doctor (2022)",
+        "custom_order": 11
+      },
+      {
+        "type": "series",
+        "tvdb_id": 223561,
+        "name": "Dream High",
+        "custom_order": 12
+      },
+      {
+        "type": "series",
+        "tvdb_id": 341271,
+        "name": "Welcome to Waikiki",
+        "custom_order": 13
+      },
+      {
+        "type": "series",
+        "tvdb_id": 428242,
+        "name": "Queenmaker",
+        "custom_order": 14
+      },
+      {
+        "type": "series",
+        "tvdb_id": 389855,
+        "name": "The Uncanny Counter",
+        "custom_order": 15
+      },
+      {
+        "type": "series",
+        "tvdb_id": 414037,
+        "name": "Love to Hate You",
+        "custom_order": 16
+      },
+      {
+        "type": "series",
+        "tvdb_id": 424542,
+        "name": "House of Ninjas",
+        "custom_order": 17
+      },
+      {
+        "type": "series",
+        "tvdb_id": 430589,
+        "name": "Welcome to Samdal-ri",
+        "custom_order": 18
+      },
+      {
+        "type": "series",
+        "tvdb_id": 454321,
+        "name": "Boyfriend on Demand",
+        "custom_order": 19
+      },
+      {
+        "type": "series",
+        "tvdb_id": 455057,
+        "name": "Phantom Lawyer",
+        "custom_order": 20
+      }
+    ]
+  },
+  {
+    "id": "72ea6636-6e38-443b-aea8-b370ac640d0f",
+    "name": "Chill Movies",
+    "description": "",
+    "is_public": false,
+    "created_at": "2020-11-20T09:52:25Z",
+    "items": [
+      {
+        "type": "movie",
+        "uuid": "f4ffba41-7a6e-429d-ac88-d6639c96a5d4",
+        "name": "17 Again",
+        "custom_order": 0
+      },
+      {
+        "type": "movie",
+        "uuid": "af852e25-6ad4-4488-a7e3-40d731c8fe1f",
+        "name": "Christmas Wedding Planner",
+        "custom_order": 1
+      },
+      {
+        "type": "movie",
+        "uuid": "3b21582d-39de-40a7-ac57-d72a5178f46f",
+        "name": "Clueless",
+        "custom_order": 2
+      },
+      {
+        "type": "movie",
+        "uuid": "b708d326-c009-43ca-b630-4743e033717b",
+        "name": "Coco",
+        "custom_order": 3
+      },
+      {
+        "type": "movie",
+        "uuid": "d2122b04-b6af-4a2e-8f06-012fffe069ad",
+        "name": "Crazy Rich Asians",
+        "custom_order": 4
+      },
+      {
+        "type": "movie",
+        "uuid": "3f3c122b-7951-4259-aeaa-7800d5be1000",
+        "name": "Ek Ladki Ko Dekha Toh Aisa Laga",
+        "custom_order": 5
+      },
+      {
+        "type": "movie",
+        "uuid": "6959f14e-2fb1-4a9d-884b-f5dc7a0d6116",
+        "name": "Falling Inn Love",
+        "custom_order": 6
+      },
+      {
+        "type": "movie",
+        "uuid": "88802e69-1264-4e0a-b29a-20ebde310d0f",
+        "name": "Friends with Benefits",
+        "custom_order": 7
+      },
+      {
+        "type": "movie",
+        "uuid": "94cc3461-2c28-4215-81b6-1f9667e8b4fc",
+        "name": "Get Smart",
+        "custom_order": 8
+      },
+      {
+        "type": "movie",
+        "uuid": "33ae19ea-67f3-4956-80bc-41ec7f647555",
+        "name": "Ghostbusters",
+        "custom_order": 9
+      },
+      {
+        "type": "movie",
+        "uuid": "b73936fb-4e59-4e5c-8a2c-abf301376ed8",
+        "name": "How to Train Your Dragon 2",
+        "custom_order": 10
+      },
+      {
+        "type": "movie",
+        "uuid": "1f0f3d13-b7e2-4842-b079-76d83b7e22d0",
+        "name": "How to Train Your Dragon",
+        "custom_order": 11
+      },
+      {
+        "type": "movie",
+        "uuid": "4cfff357-1a0c-4224-b974-70ea245b4bd1",
+        "name": "How to Train Your Dragon: The Hidden World",
+        "custom_order": 12
+      },
+      {
+        "type": "movie",
+        "uuid": "e86ad74f-3e3d-45cf-8c55-c5a5f8938748",
+        "name": "Incredibles 2",
+        "custom_order": 13
+      },
+      {
+        "type": "movie",
+        "uuid": "99bc51d0-d608-4280-8aea-a61ad53de286",
+        "name": "Jaane Tu... Ya Jaane Na",
+        "custom_order": 14
+      },
+      {
+        "type": "movie",
+        "uuid": "fefb036e-03c1-4f70-9da7-b38d680300fe",
+        "name": "Khoobsurat",
+        "custom_order": 15
+      },
+      {
+        "type": "movie",
+        "uuid": "124adee5-7ef6-4cf5-b5ef-108bcba3cc86",
+        "name": "Kingsman: The Secret Service",
+        "custom_order": 16
+      },
+      {
+        "type": "movie",
+        "uuid": "d04cbfa5-3e05-46b0-9bcd-37667e831bff",
+        "name": "Miss Congeniality",
+        "custom_order": 17
+      },
+      {
+        "type": "movie",
+        "uuid": "bfad58e1-b783-48cc-8ba4-c2cc00d29a1f",
+        "name": "Murder Mystery",
+        "custom_order": 18
+      },
+      {
+        "type": "movie",
+        "uuid": "28606409-f08c-4c8c-b29b-c27f65ea14be",
+        "name": "No Strings Attached",
+        "custom_order": 19
+      },
+      {
+        "type": "movie",
+        "uuid": "edfbff9f-4b84-4817-a6d5-a7df845a122d",
+        "name": "Ocean's Eleven",
+        "custom_order": 20
+      },
+      {
+        "type": "movie",
+        "uuid": "3c47bd10-a022-4831-852a-3bd9cacd5f52",
+        "name": "One for the Money",
+        "custom_order": 21
+      },
+      {
+        "type": "movie",
+        "uuid": "af85939d-765a-4919-b983-a0fd91cbe324",
+        "name": "Otherhood",
+        "custom_order": 22
+      },
+      {
+        "type": "movie",
+        "uuid": "1036214f-7a4e-4a1e-a751-188727a43370",
+        "name": "Set It Up",
+        "custom_order": 23
+      },
+      {
+        "type": "movie",
+        "uuid": "d84800fb-7949-4126-b4a8-0d13385ccf15",
+        "name": "Shaadi Mein Zaroor Aana",
+        "custom_order": 24
+      },
+      {
+        "type": "movie",
+        "uuid": "1ebec9df-d05b-4bdf-88f9-d2cc257acd98",
+        "name": "Spies in Disguise",
+        "custom_order": 25
+      },
+      {
+        "type": "movie",
+        "uuid": "ba5ff9dc-382d-4448-84d9-c1702c507a3c",
+        "name": "Status Update",
+        "custom_order": 26
+      },
+      {
+        "type": "movie",
+        "uuid": "d4238f49-a485-410d-829d-6c3d905efd76",
+        "name": "Tall Girl",
+        "custom_order": 27
+      },
+      {
+        "type": "movie",
+        "uuid": "0f45ca54-dc4f-42d5-a1cb-f98449a9d33d",
+        "name": "That Awkward Moment",
+        "custom_order": 28
+      },
+      {
+        "type": "movie",
+        "uuid": "a222df0b-1bec-4345-90bd-53a92cc88580",
+        "name": "The Interview",
+        "custom_order": 29
+      },
+      {
+        "type": "movie",
+        "uuid": "8bcd83b4-2692-4fd6-83dc-0135b507fba7",
+        "name": "The Kissing Booth",
+        "custom_order": 30
+      },
+      {
+        "type": "movie",
+        "uuid": "86dca86b-b9b9-460f-91cd-48d8513fd064",
+        "name": "The Kissing Booth 2",
+        "custom_order": 31
+      },
+      {
+        "type": "movie",
+        "uuid": "d87bee8e-bac6-438b-9238-0a36034b831a",
+        "name": "The Knight Before Christmas",
+        "custom_order": 32
+      },
+      {
+        "type": "movie",
+        "uuid": "aabf8114-4721-4b19-8b9b-2c061e68551e",
+        "name": "The Outcasts",
+        "custom_order": 33
+      },
+      {
+        "type": "movie",
+        "uuid": "262784d6-cb45-4413-98a1-04161ce2b0e7",
+        "name": "The Perfect Date",
+        "custom_order": 34
+      },
+      {
+        "type": "movie",
+        "uuid": "78b828be-c6a0-486e-91aa-3abeb299c9de",
+        "name": "The Princess Switch",
+        "custom_order": 35
+      },
+      {
+        "type": "movie",
+        "uuid": "abce8275-53cf-4572-88e5-a931d47c8246",
+        "name": "The Proposal",
+        "custom_order": 36
+      },
+      {
+        "type": "movie",
+        "uuid": "01e8778a-b550-435c-aeaa-5a3ff0cc1083",
+        "name": "The Ugly Truth",
+        "custom_order": 37
+      },
+      {
+        "type": "movie",
+        "uuid": "451497a1-3596-4cec-8fe1-ce457ec98946",
+        "name": "To All the Boys I've Loved Before",
+        "custom_order": 38
+      },
+      {
+        "type": "movie",
+        "uuid": "5eab7483-1e11-480e-8593-84a3926180c5",
+        "name": "To All the Boys: P.S. I Still Love You",
+        "custom_order": 39
+      },
+      {
+        "type": "movie",
+        "uuid": "32d270dc-d888-42b7-8598-691d9f69c203",
+        "name": "Two Weeks Notice",
+        "custom_order": 40
+      },
+      {
+        "type": "movie",
+        "uuid": "67ddf373-4df3-40af-8f16-65428a901ed5",
+        "name": "Wild Child",
+        "custom_order": 41
+      },
+      {
+        "type": "movie",
+        "uuid": "d5aed3af-8c4d-4e72-9e4e-5062feecfc95",
+        "name": "We're the Millers",
+        "custom_order": 42
+      },
+      {
+        "type": "movie",
+        "uuid": "a25c2f2e-03f1-4054-a38c-cc2775fb411d",
+        "name": "Work It",
+        "custom_order": 43
+      },
+      {
+        "type": "movie",
+        "uuid": "847c3d29-4f3a-496e-bc17-58524c74d85b",
+        "name": "Zindagi Na Milegi Dobara",
+        "custom_order": 44
+      },
+      {
+        "type": "movie",
+        "uuid": "ddff5475-56cd-444b-98e3-f4652038b273",
+        "name": "Back to the Future",
+        "custom_order": 45
+      },
+      {
+        "type": "movie",
+        "uuid": "69646a61-4b72-4d2c-b8f9-8bcd30490294",
+        "name": "Chhichhore",
+        "custom_order": 46
+      },
+      {
+        "type": "movie",
+        "uuid": "dc4fcd8d-19c9-417b-9fd0-ebdd66efe460",
+        "name": "Dilwale",
+        "custom_order": 47
+      },
+      {
+        "type": "movie",
+        "uuid": "b83c3ced-7395-40dd-87fc-b2390bb0f779",
+        "name": "Johnny English Reborn",
+        "custom_order": 48
+      },
+      {
+        "type": "movie",
+        "uuid": "db78bc92-c150-414c-98ab-dbcf44781243",
+        "name": "Stree",
+        "custom_order": 49
+      },
+      {
+        "type": "movie",
+        "uuid": "0d01855f-bea3-44b3-8e23-3fabc0705658",
+        "name": "The Half Of It",
+        "custom_order": 50
+      },
+      {
+        "type": "movie",
+        "uuid": "11446b3a-e487-4e9f-8000-a9bed7a7aaac",
+        "name": "your name.",
+        "custom_order": 51
+      },
+      {
+        "type": "movie",
+        "uuid": "0c2f0abc-642b-4aad-bdc6-b2d2c43a3441",
+        "name": "Before Sunset",
+        "custom_order": 52
+      },
+      {
+        "type": "movie",
+        "uuid": "b7535b82-3374-4814-849d-980d079acc94",
+        "name": "Before Sunrise",
+        "custom_order": 53
+      },
+      {
+        "type": "movie",
+        "uuid": "8c70bfee-a3a6-43f3-8a0e-00687524e537",
+        "name": "Before Midnight",
+        "custom_order": 54
+      },
+      {
+        "type": "movie",
+        "uuid": "de9f4f37-5794-434e-88db-f4ac6508ff01",
+        "name": "The Incredibles",
+        "custom_order": 55
+      },
+      {
+        "type": "movie",
+        "uuid": "29f4e554-11c9-457a-8466-b2cd957d7e9a",
+        "name": "Pokémon Detective Pikachu",
+        "custom_order": 56
+      },
+      {
+        "type": "movie",
+        "uuid": "eac106ed-93c5-479d-83cd-4e49ffe61fba",
+        "name": "Hasee Toh Phasee",
+        "custom_order": 57
+      },
+      {
+        "type": "movie",
+        "uuid": "1c01e072-71ac-4f26-853e-7c52b6634674",
+        "name": "The Bounty Hunter",
+        "custom_order": 58
+      },
+      {
+        "type": "movie",
+        "uuid": "578c78b0-6510-46ec-b741-3f685d4f53d8",
+        "name": "Jumanji: Welcome to the Jungle",
+        "custom_order": 59
+      },
+      {
+        "type": "movie",
+        "uuid": "967d1c9e-b546-4dbe-8cb7-43bc20092fb3",
+        "name": "Luka Chuppi",
+        "custom_order": 60
+      },
+      {
+        "type": "movie",
+        "uuid": "21ed5b4d-c852-472b-8754-d72cfbf4f91e",
+        "name": "Spy",
+        "custom_order": 61
+      },
+      {
+        "type": "movie",
+        "uuid": "22888672-e486-4473-b8f5-1d5669129bf5",
+        "name": "Shaft",
+        "custom_order": 62
+      },
+      {
+        "type": "movie",
+        "uuid": "d2dc6eb4-3bbf-4f77-8eb8-55d066692b23",
+        "name": "Johnny English",
+        "custom_order": 63
+      },
+      {
+        "type": "movie",
+        "uuid": "c67e0de4-e774-4c4a-b5d0-04cac8247d95",
+        "name": "The Big Sick",
+        "custom_order": 64
+      },
+      {
+        "type": "movie",
+        "uuid": "bea1cbb7-7237-4e4b-a56d-56be4a021aeb",
+        "name": "Dil Dhadakne Do",
+        "custom_order": 65
+      },
+      {
+        "type": "movie",
+        "uuid": "62ef0655-f373-4ceb-91b2-84442bb31009",
+        "name": "The DUFF",
+        "custom_order": 66
+      },
+      {
+        "type": "movie",
+        "uuid": "c93d598c-efca-49bd-87d7-451c476e30fa",
+        "name": "Chef",
+        "custom_order": 67
+      },
+      {
+        "type": "movie",
+        "uuid": "78a8bbfe-2ed8-4c2e-890e-e4d2d87716c5",
+        "name": "To All the Boys: Always and Forever",
+        "custom_order": 68
+      },
+      {
+        "type": "movie",
+        "uuid": "9b376d47-727a-4cf3-ba1f-ebe05a47c690",
+        "name": "Karwaan",
+        "custom_order": 69
+      },
+      {
+        "type": "movie",
+        "uuid": "6af489cd-a0c6-4a79-ad76-5b0c2aede3b0",
+        "name": "Bhoot Police",
+        "custom_order": 70
+      },
+      {
+        "type": "movie",
+        "uuid": "aaafe3da-d446-4677-afb2-09c81f31f505",
+        "name": "Back to the Future Part II",
+        "custom_order": 71
+      },
+      {
+        "type": "movie",
+        "uuid": "f1b9e2f2-25d9-4f48-a8e7-2643b14ab9ab",
+        "name": "Red Notice",
+        "custom_order": 72
+      },
+      {
+        "type": "movie",
+        "uuid": "a13a91ac-46e4-4926-a8ce-ea7dfba5ec87",
+        "name": "Mimi",
+        "custom_order": 73
+      },
+      {
+        "type": "movie",
+        "uuid": "cf2b9c19-59d2-47bf-9b98-91eadbe62e56",
+        "name": "Enola Holmes",
+        "custom_order": 74
+      },
+      {
+        "type": "movie",
+        "uuid": "da155430-4902-49e2-a70e-06d2881b315f",
+        "name": "Love per Square Foot",
+        "custom_order": 75
+      },
+      {
+        "type": "movie",
+        "uuid": "363056ae-6a5d-4be6-a044-2dc4b3b8561a",
+        "name": "R.I.P.D.",
+        "custom_order": 76
+      },
+      {
+        "type": "movie",
+        "uuid": "dbbf2660-05b6-46e0-8339-4d8c58e9374c",
+        "name": "Plan A Plan B",
+        "custom_order": 77
+      },
+      {
+        "type": "movie",
+        "uuid": "5a4698db-09ad-4cf3-a759-9e12e12b24e4",
+        "name": "Wedding Season",
+        "custom_order": 78
+      },
+      {
+        "type": "movie",
+        "uuid": "77d5a3cf-a9cf-4b6e-85b5-c4cecc4e4c68",
+        "name": "Murder Mystery 2",
+        "custom_order": 79
+      },
+      {
+        "type": "movie",
+        "uuid": "3272c42d-5df6-4b5a-b902-6b5e13660495",
+        "name": "Day Shift",
+        "custom_order": 80
+      },
+      {
+        "type": "movie",
+        "uuid": "955cb83b-64d6-4639-9f01-ddcb3dd5b7dc",
+        "name": "Tu Jhoothi Main Makkaar",
+        "custom_order": 81
+      },
+      {
+        "type": "movie",
+        "uuid": "0247115f-7654-4e6d-a108-23fd55bf6232",
+        "name": "Barbie",
+        "custom_order": 82
+      },
+      {
+        "type": "movie",
+        "uuid": "d28cdd76-7fe6-4232-b49b-4efbdd401012",
+        "name": "Christmas As Usual",
+        "custom_order": 83
+      },
+      {
+        "type": "movie",
+        "uuid": "c152a1e4-f3d5-41f3-962e-c2ce028f9395",
+        "name": "Student of the Year",
+        "custom_order": 84
+      },
+      {
+        "type": "movie",
+        "uuid": "bbfa4d7a-b31c-44bc-8ed0-88f28e60ec99",
+        "name": "Yeh Jawaani Hai Deewani",
+        "custom_order": 85
+      },
+      {
+        "type": "movie",
+        "uuid": "f2e30b1d-6110-4198-b1e8-5b966f43ead1",
+        "name": "Notting Hill",
+        "custom_order": 86
+      },
+      {
+        "type": "movie",
+        "uuid": "fc322fe8-6328-48aa-ba22-23629660a9e9",
+        "name": "The Other Guys",
+        "custom_order": 87
+      },
+      {
+        "type": "movie",
+        "uuid": "6d8b72ac-892c-4aad-a0e4-1fb2896ad888",
+        "name": "Just Like Heaven",
+        "custom_order": 88
+      },
+      {
+        "type": "movie",
+        "uuid": "543d372c-b035-4e9b-8d8c-bcf1f12baf3f",
+        "name": "Bhool Chuk Maaf",
+        "custom_order": 89
+      },
+      {
+        "type": "movie",
+        "uuid": "06df0578-e18d-478f-a0a0-1dd097044205",
+        "name": "OMG 2",
+        "custom_order": 90
+      },
+      {
+        "type": "movie",
+        "uuid": "919b3b54-3236-446c-b9df-f0265f8f3909",
+        "name": "Dhoom Dhaam",
+        "custom_order": 91
+      },
+      {
+        "type": "movie",
+        "uuid": "3c56a643-c1b8-433f-840f-b7598f5e20eb",
+        "name": "Kho Gaye Hum Kahan",
+        "custom_order": 92
+      },
+      {
+        "type": "movie",
+        "uuid": "9de6efbb-130e-4c35-a3bc-9cb1638dad2c",
+        "name": "Murder Mubarak",
+        "custom_order": 93
+      },
+      {
+        "type": "movie",
+        "uuid": "1f074ca7-084b-4cfa-8550-176dd4668274",
+        "name": "Kathal - A Jackfruit Mystery",
+        "custom_order": 94
+      },
+      {
+        "type": "movie",
+        "uuid": "07e4d648-d396-44c2-ab20-c85053cba8e2",
+        "name": "Made of Honor",
+        "custom_order": 95
+      },
+      {
+        "type": "movie",
+        "uuid": "e9daf318-4a3b-4940-95c1-29d6d3c91109",
+        "name": "Billu",
+        "custom_order": 96
+      },
+      {
+        "type": "movie",
+        "uuid": "c21bb2ce-eb82-4a92-9601-fa478dfd4372",
+        "name": "Qarib Qarib Singlle",
+        "custom_order": 97
+      },
+      {
+        "type": "movie",
+        "uuid": "e916e6f7-1467-41af-9d57-0d02f3e7c533",
+        "name": "Life in a... Metro",
+        "custom_order": 98
+      },
+      {
+        "type": "movie",
+        "uuid": "974fcd5c-26fd-4068-bbbd-437317265f58",
+        "name": "Spoiled Brats",
+        "custom_order": 99
+      },
+      {
+        "type": "movie",
+        "uuid": "0b056a34-716a-44f8-9615-4b9eccbf1bac",
+        "name": "Materialists",
+        "custom_order": 100
+      },
+      {
+        "type": "movie",
+        "uuid": "ed1ea12b-fc3a-4794-930c-93368ca04f7c",
+        "name": "Love, Divided",
+        "custom_order": 101
+      },
+      {
+        "type": "movie",
+        "uuid": "c6953138-302f-4daa-99e6-0cbe38bee80d",
+        "name": "Band Baaja Baaraat",
+        "custom_order": 102
+      },
+      {
+        "type": "movie",
+        "uuid": "0146a63d-894b-439c-9f7f-949061b15e50",
+        "name": "Jolly LLB",
+        "custom_order": 103
+      },
+      {
+        "type": "movie",
+        "uuid": "7b696e23-9e51-460f-aa4f-f4513c7fa86a",
+        "name": "Jolly LL.B 2",
+        "custom_order": 104
+      },
+      {
+        "type": "movie",
+        "uuid": "34184aa1-09b8-43e8-aa90-42769675e980",
+        "name": "Jolly LLB 3",
+        "custom_order": 105
+      },
+      {
+        "type": "movie",
+        "uuid": "4eb1eac0-4e3f-4f09-9407-7fdfe40db47d",
+        "name": "People We Meet on Vacation",
+        "custom_order": 106
+      },
+      {
+        "type": "movie",
+        "uuid": "ab60854c-c078-444c-a69e-e92d98b495a1",
+        "name": "Wake Up Dead Man: A Knives Out Mystery",
+        "custom_order": 107
+      },
+      {
+        "type": "movie",
+        "uuid": "7729c8d5-288f-4ab2-aea2-315e8327d16b",
+        "name": "Sunny Sanskari Ki Tulsi Kumari",
+        "custom_order": 108
+      },
+      {
+        "type": "movie",
+        "uuid": "338a063e-b366-4dbf-be18-83aa579f064d",
+        "name": "Madgaon Express",
+        "custom_order": 109
+      },
+      {
+        "type": "movie",
+        "uuid": "e602ecbf-bd13-48f7-9759-712bfb7eef71",
+        "name": "The Dictator",
+        "custom_order": 110
+      }
+    ]
+  },
+  {
+    "id": "a5da5c24-b6c5-402e-b054-72dd8048c999",
+    "name": "South Indian Movies",
+    "description": "",
+    "is_public": true,
+    "created_at": "2022-06-04T16:35:08Z",
+    "items": [
+      {
+        "type": "movie",
+        "uuid": "151911dc-6f0e-4ba3-85e8-6f45f540c63e",
+        "name": "Maari",
+        "custom_order": 0
+      },
+      {
+        "type": "movie",
+        "uuid": "b1b98105-d55f-49c7-afb2-4d57da6c174f",
+        "name": "Maari 2",
+        "custom_order": 1
+      },
+      {
+        "type": "movie",
+        "uuid": "6b9fab63-683b-410b-a773-17cc39368bb5",
+        "name": "V",
+        "custom_order": 2
+      },
+      {
+        "type": "movie",
+        "uuid": "6a31346c-a1fc-478c-a511-61bbe7e56386",
+        "name": "Yuvarathnaa",
+        "custom_order": 3
+      },
+      {
+        "type": "movie",
+        "uuid": "dc247658-40e7-4519-9216-2bbab219b5dd",
+        "name": "K.G.F: Chapter 1",
+        "custom_order": 4
+      },
+      {
+        "type": "movie",
+        "uuid": "5b655302-b0e4-413a-aa2e-3496056678e5",
+        "name": "RRR",
+        "custom_order": 5
+      },
+      {
+        "type": "movie",
+        "uuid": "0b7f5d26-b94c-4e86-afc9-55af75a5862d",
+        "name": "Pushpa: The Rise",
+        "custom_order": 6
+      },
+      {
+        "type": "movie",
+        "uuid": "539f3286-7666-42ef-816a-f6e69b37647b",
+        "name": "K.G.F: Chapter 2",
+        "custom_order": 7
+      },
+      {
+        "type": "movie",
+        "uuid": "85cb5237-40f4-4fa9-913c-9d6eded35db1",
+        "name": "Virupaksha",
+        "custom_order": 8
+      },
+      {
+        "type": "movie",
+        "uuid": "029c91b3-284f-438a-a393-646a3d280c73",
+        "name": "Jailer",
+        "custom_order": 9
+      },
+      {
+        "type": "movie",
+        "uuid": "89428eb1-497f-4433-b33a-78ac0ee71b81",
+        "name": "Chandramukhi 2",
+        "custom_order": 10
+      },
+      {
+        "type": "movie",
+        "uuid": "78c27d1a-dea2-45b2-be8f-5dfabea9b846",
+        "name": "Hanu-Man",
+        "custom_order": 11
+      },
+      {
+        "type": "movie",
+        "uuid": "2eb0dfb5-af8c-4b20-bd0d-4cb868151ac5",
+        "name": "Karthikeya",
+        "custom_order": 12
+      },
+      {
+        "type": "movie",
+        "uuid": "f17c7571-b884-4efe-91f3-997e62599211",
+        "name": "DSP",
+        "custom_order": 13
+      },
+      {
+        "type": "movie",
+        "uuid": "9bca1c63-4397-4831-8d2f-fad7fadc53e9",
+        "name": "Officer on Duty",
+        "custom_order": 14
+      },
+      {
+        "type": "movie",
+        "uuid": "8a0a707f-690b-4dd2-b120-ce9a5a54f680",
+        "name": "Saripodhaa Sanivaram",
+        "custom_order": 15
+      }
+    ]
+  },
+  {
+    "id": "b759b4c0-345f-4218-8b3b-85d3c32667e5",
+    "name": "American Sitcom's",
+    "description": "",
+    "is_public": true,
+    "created_at": "2024-02-20T14:09:00Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 95011,
+        "name": "Modern Family",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 79168,
+        "name": "Friends",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 75760,
+        "name": "How I Met Your Mother",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 95021,
+        "name": "The Middle",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 80379,
+        "name": "The Big Bang Theory",
+        "custom_order": 4
+      },
+      {
+        "type": "series",
+        "tvdb_id": 73787,
+        "name": "That '70s Show",
+        "custom_order": 5
+      },
+      {
+        "type": "series",
+        "tvdb_id": 269586,
+        "name": "Brooklyn Nine-Nine",
+        "custom_order": 6
+      },
+      {
+        "type": "series",
+        "tvdb_id": 73244,
+        "name": "The Office (US)",
+        "custom_order": 7
+      }
+    ]
+  },
+  {
+    "id": "9f2e7ec3-8de3-4832-af0a-dab0c2f43368",
+    "name": "DC Shows and Movies",
+    "description": "",
+    "is_public": true,
+    "created_at": "2024-02-20T14:14:38Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 257655,
+        "name": "Arrow",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 279121,
+        "name": "The Flash (2014)",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 341663,
+        "name": "Titans (2018)",
+        "custom_order": 2
+      },
+      {
+        "type": "movie",
+        "uuid": "e5c6f7fc-d9c3-4545-a781-8b1a2e33b34a",
+        "name": "Watchmen",
+        "custom_order": 3
+      },
+      {
+        "type": "movie",
+        "uuid": "70896469-17b7-4ec0-bbb5-2c4c03dd561b",
+        "name": "Suicide Squad",
+        "custom_order": 4
+      },
+      {
+        "type": "movie",
+        "uuid": "69d81cdc-d04a-4eaa-8cd8-fdaae4954260",
+        "name": "Shazam!",
+        "custom_order": 5
+      },
+      {
+        "type": "movie",
+        "uuid": "61a18174-11ff-453c-ae53-5beefa08be03",
+        "name": "Man of Steel",
+        "custom_order": 6
+      },
+      {
+        "type": "movie",
+        "uuid": "8b24570f-e6b1-4271-9f74-f6ea0bedb1eb",
+        "name": "Justice League",
+        "custom_order": 7
+      },
+      {
+        "type": "movie",
+        "uuid": "78a0d677-5e7e-423d-a0ab-b669754885f1",
+        "name": "Joker",
+        "custom_order": 8
+      },
+      {
+        "type": "movie",
+        "uuid": "aefb2fc2-75b2-4c73-8eaa-5729b794b025",
+        "name": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+        "custom_order": 9
+      },
+      {
+        "type": "movie",
+        "uuid": "3d914e7d-1718-45c3-ad42-689573bc0d38",
+        "name": "Batman v Superman: Dawn of Justice",
+        "custom_order": 10
+      },
+      {
+        "type": "movie",
+        "uuid": "bd2e6693-3d05-44eb-b8a8-68ff96b636cd",
+        "name": "Batman Begins",
+        "custom_order": 11
+      },
+      {
+        "type": "movie",
+        "uuid": "4c1a81fe-0aa6-4f55-9744-07221938275b",
+        "name": "Aquaman",
+        "custom_order": 12
+      },
+      {
+        "type": "movie",
+        "uuid": "b6e6e8d7-15f5-419e-8f5d-8c9d33c8320f",
+        "name": "The Dark Knight",
+        "custom_order": 13
+      },
+      {
+        "type": "movie",
+        "uuid": "d1bcb2ec-7a87-4686-9af1-44f4510fe80f",
+        "name": "The Dark Knight Rises",
+        "custom_order": 14
+      },
+      {
+        "type": "movie",
+        "uuid": "377b5958-f7f1-4436-bfb6-c5ac0d3900c4",
+        "name": "Wonder Woman",
+        "custom_order": 15
+      },
+      {
+        "type": "movie",
+        "uuid": "01d4581e-5764-4597-aad9-46fadc47ae62",
+        "name": "The Batman",
+        "custom_order": 16
+      },
+      {
+        "type": "movie",
+        "uuid": "87a5124e-3eca-43fe-8667-7bcab6ada01e",
+        "name": "Wonder Woman 1984",
+        "custom_order": 17
+      },
+      {
+        "type": "movie",
+        "uuid": "64107725-a8e3-40e2-8dde-6f71bd2d8498",
+        "name": "Black Adam",
+        "custom_order": 18
+      },
+      {
+        "type": "series",
+        "tvdb_id": 403170,
+        "name": "Batman: Caped Crusader",
+        "custom_order": 19
+      }
+    ]
+  },
+  {
+    "id": "0f69af17-17f6-4daa-90ed-ca70fd069f80",
+    "name": "Marvel Shows and Movies",
+    "description": "",
+    "is_public": true,
+    "created_at": "2024-02-20T14:38:21Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 331980,
+        "name": "Marvel's The Punisher",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 281662,
+        "name": "Marvel's Daredevil",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 320558,
+        "name": "Marvel's Inhumans",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 362392,
+        "name": "WandaVision",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 362496,
+        "name": "The Falcon and The Winter Soldier",
+        "custom_order": 4
+      },
+      {
+        "type": "series",
+        "tvdb_id": 367146,
+        "name": "Hawkeye (2021)",
+        "custom_order": 5
+      },
+      {
+        "type": "series",
+        "tvdb_id": 368611,
+        "name": "Moon Knight",
+        "custom_order": 6
+      },
+      {
+        "type": "series",
+        "tvdb_id": 362472,
+        "name": "Loki",
+        "custom_order": 7
+      },
+      {
+        "type": "series",
+        "tvdb_id": 367147,
+        "name": "What If…?",
+        "custom_order": 8
+      },
+      {
+        "type": "movie",
+        "uuid": "11992369-0507-45bb-8d41-2ad22e2604b7",
+        "name": "Captain Marvel",
+        "custom_order": 9
+      },
+      {
+        "type": "movie",
+        "uuid": "08c1f0a2-581f-476c-bbd8-643a7426635f",
+        "name": "Avengers: Endgame",
+        "custom_order": 10
+      },
+      {
+        "type": "movie",
+        "uuid": "1242f357-989f-47ed-8a3d-bb1c8b6aaf33",
+        "name": "The Avengers",
+        "custom_order": 11
+      },
+      {
+        "type": "movie",
+        "uuid": "bf63e3d9-ee2d-4b7d-8a33-bde06f364456",
+        "name": "Avengers: Infinity War",
+        "custom_order": 12
+      },
+      {
+        "type": "movie",
+        "uuid": "480032ef-e2f2-4d4a-804b-edb08e08ff79",
+        "name": "Avengers: Age of Ultron",
+        "custom_order": 13
+      },
+      {
+        "type": "movie",
+        "uuid": "19715abe-817e-424f-8caa-2d6f13165f2d",
+        "name": "Iron Man",
+        "custom_order": 14
+      },
+      {
+        "type": "movie",
+        "uuid": "df9d8522-d060-4277-b7c2-addceadf8fe3",
+        "name": "Iron Man 2",
+        "custom_order": 15
+      },
+      {
+        "type": "movie",
+        "uuid": "1d3702a3-2863-408a-bfd8-5c8d15b5e623",
+        "name": "Iron Man 3",
+        "custom_order": 16
+      },
+      {
+        "type": "movie",
+        "uuid": "3577ca1c-ee06-4e71-b380-5b98697c50cb",
+        "name": "Captain America: The Winter Soldier",
+        "custom_order": 17
+      },
+      {
+        "type": "movie",
+        "uuid": "b76dd8fe-8dfd-4a6a-b296-402dc39f077a",
+        "name": "Captain America: Civil War",
+        "custom_order": 18
+      },
+      {
+        "type": "movie",
+        "uuid": "d42b395b-4bba-4046-a682-d1c6a69fe663",
+        "name": "Captain America: The First Avenger",
+        "custom_order": 19
+      },
+      {
+        "type": "movie",
+        "uuid": "98cc1928-fa5e-4c00-a0e7-762d1f73a1fc",
+        "name": "Doctor Strange",
+        "custom_order": 20
+      },
+      {
+        "type": "movie",
+        "uuid": "1854e2b9-2c28-4999-aedc-4cb212c700f7",
+        "name": "Doctor Strange in the Multiverse of Madness",
+        "custom_order": 21
+      },
+      {
+        "type": "movie",
+        "uuid": "d3ff6d88-18ba-4c55-9d6e-e00b4d3f956e",
+        "name": "Spider-Man: Homecoming",
+        "custom_order": 22
+      },
+      {
+        "type": "movie",
+        "uuid": "f812aad9-24b9-42cf-8f31-2e5bd2f7a0f9",
+        "name": "Thor: Ragnarok",
+        "custom_order": 23
+      },
+      {
+        "type": "movie",
+        "uuid": "3e9efaa3-41f7-4380-9ed5-9541537b63aa",
+        "name": "Thor",
+        "custom_order": 24
+      },
+      {
+        "type": "movie",
+        "uuid": "9095e0da-6662-4820-a3a1-4e1fe52638f4",
+        "name": "Thor: The Dark World",
+        "custom_order": 25
+      },
+      {
+        "type": "movie",
+        "uuid": "05807f03-e989-47e3-8494-7964df0a7f12",
+        "name": "Thor: Love and Thunder",
+        "custom_order": 26
+      },
+      {
+        "type": "movie",
+        "uuid": "a3f59c5f-15ff-4990-804a-3a3d98c8d609",
+        "name": "Black Panther",
+        "custom_order": 27
+      },
+      {
+        "type": "movie",
+        "uuid": "717a64a7-8040-4c6b-88e2-3552e890fb54",
+        "name": "Guardians of the Galaxy",
+        "custom_order": 28
+      },
+      {
+        "type": "movie",
+        "uuid": "11bf414d-8d46-4ac0-81ff-06fb65451823",
+        "name": "Spider-Man: Into the Spider-Verse",
+        "custom_order": 29
+      },
+      {
+        "type": "movie",
+        "uuid": "cd4489c7-5da3-4fd7-b8a1-47ee17bf7fc7",
+        "name": "Shang-Chi and the Legend of the Ten Rings",
+        "custom_order": 30
+      },
+      {
+        "type": "movie",
+        "uuid": "ea2c6fa3-053f-4cc3-b34c-9bcf519b695f",
+        "name": "Spider-Man: Far From Home",
+        "custom_order": 31
+      },
+      {
+        "type": "movie",
+        "uuid": "de398a3d-5f4d-4121-85a8-047242dd846e",
+        "name": "Spider-Man",
+        "custom_order": 32
+      },
+      {
+        "type": "movie",
+        "uuid": "63bcc9d5-b150-456e-96e6-6ea9ab042bcc",
+        "name": "Spider-Man 2",
+        "custom_order": 33
+      },
+      {
+        "type": "movie",
+        "uuid": "758d716d-5a34-4c48-8a79-4fa2416e2a91",
+        "name": "Spider-Man: No Way Home",
+        "custom_order": 34
+      },
+      {
+        "type": "movie",
+        "uuid": "e9c52bae-c6e7-44ff-8041-0710df97fec3",
+        "name": "Ant-Man",
+        "custom_order": 35
+      },
+      {
+        "type": "movie",
+        "uuid": "3067f4f8-c34d-4a10-a869-6c08557e869c",
+        "name": "Deadpool",
+        "custom_order": 36
+      },
+      {
+        "type": "movie",
+        "uuid": "ecb0109c-f53c-4d94-95fe-910ef8dda64a",
+        "name": "Ant-Man and the Wasp: Quantumania",
+        "custom_order": 37
+      },
+      {
+        "type": "movie",
+        "uuid": "f865f8bd-661f-4b22-b342-5a81474f1dd9",
+        "name": "The Marvels",
+        "custom_order": 38
+      },
+      {
+        "type": "series",
+        "tvdb_id": 412431,
+        "name": "Echo",
+        "custom_order": 39
+      },
+      {
+        "type": "movie",
+        "uuid": "9d6cd3ef-452c-4f98-b7fe-29eaa2d64e47",
+        "name": "Captain America: Brave New World",
+        "custom_order": 40
+      },
+      {
+        "type": "movie",
+        "uuid": "b7c658cc-d561-4129-9b68-ddddc50547c7",
+        "name": "Deadpool & Wolverine",
+        "custom_order": 41
+      }
+    ]
+  },
+  {
+    "id": "b1dadd23-be45-457d-afab-941be855a965",
+    "name": "Marathi Movies",
+    "description": "watched ",
+    "is_public": true,
+    "created_at": "2024-03-09T10:02:43Z",
+    "items": [
+      {
+        "type": "movie",
+        "uuid": "b4a8718e-8606-4061-a2ee-e53a0f5edb14",
+        "name": "Ashi Hi Banwa Banwi",
+        "custom_order": 0
+      },
+      {
+        "type": "movie",
+        "uuid": "f7275605-a44c-48a9-8222-1ad75d99c810",
+        "name": "Deool Band",
+        "custom_order": 1
+      }
+    ]
+  },
+  {
+    "id": "ee70fe75-ea5f-40c2-a4e2-a62bcc9ad310",
+    "name": "Peak TV Shows | USA",
+    "description": "",
+    "is_public": true,
+    "created_at": "2026-04-23T18:14:56Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 81189,
+        "name": "Breaking Bad",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 121361,
+        "name": "Game of Thrones",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 355567,
+        "name": "The Boys",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 305288,
+        "name": "Stranger Things",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 397060,
+        "name": "Wednesday",
+        "custom_order": 4
+      },
+      {
+        "type": "series",
+        "tvdb_id": 387115,
+        "name": "The Queen's Gambit",
+        "custom_order": 5
+      },
+      {
+        "type": "series",
+        "tvdb_id": 82459,
+        "name": "The Mentalist",
+        "custom_order": 6
+      },
+      {
+        "type": "series",
+        "tvdb_id": 247808,
+        "name": "Suits",
+        "custom_order": 7
+      },
+      {
+        "type": "series",
+        "tvdb_id": 399909,
+        "name": "The Lincoln Lawyer",
+        "custom_order": 8
+      },
+      {
+        "type": "series",
+        "tvdb_id": 407281,
+        "name": "The Night Agent",
+        "custom_order": 9
+      },
+      {
+        "type": "series",
+        "tvdb_id": 370112,
+        "name": "Mare of Easttown",
+        "custom_order": 10
+      },
+      {
+        "type": "series",
+        "tvdb_id": 353764,
+        "name": "The Umbrella Academy",
+        "custom_order": 11
+      }
+    ]
+  },
+  {
+    "id": "333f0f74-1326-40f1-9d24-5a502bba50a8",
+    "name": "Peak TV Shows | British",
+    "description": "",
+    "is_public": true,
+    "created_at": "2026-04-23T18:34:14Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 270915,
+        "name": "Peaky Blinders",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 176941,
+        "name": "Sherlock",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 349310,
+        "name": "Bodyguard (2018)",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 290508,
+        "name": "The Night Manager",
+        "custom_order": 3
+      }
+    ]
+  },
+  {
+    "id": "fde4aa21-b200-4fdc-bd99-53b29a10dcd9",
+    "name": "Peak TV Shows | International",
+    "description": "",
+    "is_public": true,
+    "created_at": "2026-04-23T18:35:36Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 296550,
+        "name": "Glitch (2015)",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 393341,
+        "name": "Midnight at the Pera Palace",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 282670,
+        "name": "Narcos",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 353232,
+        "name": "Narcos: Mexico",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 334824,
+        "name": "Dark",
+        "custom_order": 4
+      }
+    ]
+  },
+  {
+    "id": "b65ef74e-b931-49ad-b54f-4cb292adbcb2",
+    "name": "Marvel  Greatest |  TV Shows",
+    "description": "",
+    "is_public": true,
+    "created_at": "2026-04-23T18:41:24Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 281662,
+        "name": "Marvel's Daredevil",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 362472,
+        "name": "Loki",
+        "custom_order": 1
+      },
+      {
+        "type": "series",
+        "tvdb_id": 368611,
+        "name": "Moon Knight",
+        "custom_order": 2
+      },
+      {
+        "type": "series",
+        "tvdb_id": 362392,
+        "name": "WandaVision",
+        "custom_order": 3
+      },
+      {
+        "type": "series",
+        "tvdb_id": 367146,
+        "name": "Hawkeye (2021)",
+        "custom_order": 4
+      }
+    ]
+  },
+  {
+    "id": "a301786e-2f84-4b5e-adb2-5375ebdb0851",
+    "name": "DC  Greatest | TV Shows",
+    "description": "",
+    "is_public": true,
+    "created_at": "2026-04-23T18:47:08Z",
+    "items": [
+      {
+        "type": "series",
+        "tvdb_id": 257655,
+        "name": "Arrow",
+        "custom_order": 0
+      },
+      {
+        "type": "series",
+        "tvdb_id": 279121,
+        "name": "The Flash (2014)",
+        "custom_order": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Film Ledger · Personal Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:     #1a1611;
+    --ink-2:   #2a241c;
+    --paper:   #f4ecdc;
+    --paper-2: #ebe1cc;
+    --cream:   #e9dfc6;
+    --rust:    #a8442a;
+    --rust-d:  #7d2f1c;
+    --gold:    #b8893a;
+    --muted:   #6b5f4e;
+    --line:    #c9bda3;
+    --heart:   #c0392b;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--paper); color: var(--ink); }
+  body {
+    font-family: 'Fraunces', Georgia, serif;
+    font-feature-settings: "ss01", "ss02", "liga", "kern";
+    line-height: 1.5;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 10% 0%, rgba(168,68,42,.04), transparent 45%),
+      radial-gradient(circle at 90% 100%, rgba(184,137,58,.05), transparent 45%);
+  }
+
+  /* Grain overlay */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: 1;
+    opacity: .35; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .05  0 0 0 .08 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* ── Layout ─────────────────────────────────────────────────── */
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 32px 120px;
+    position: relative; z-index: 2;
+  }
+
+  /* ── Masthead ───────────────────────────────────────────────── */
+  .masthead {
+    border-top: 3px double var(--ink);
+    border-bottom: 1px solid var(--ink);
+    padding: 18px 0 22px;
+    margin-bottom: 8px;
+    display: flex; align-items: baseline; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .mast-left { display: flex; align-items: baseline; gap: 14px; }
+  .mast-mark {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .3em; text-transform: uppercase;
+    color: var(--rust);
+    border: 1px solid var(--rust); padding: 3px 8px;
+  }
+  .mast-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted); letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .mast-edition {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted); letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+
+  h1.title {
+    font-weight: 800;
+    font-size: clamp(48px, 9vw, 108px);
+    letter-spacing: -.03em;
+    line-height: .9;
+    margin: 18px 0 6px;
+    font-variation-settings: "opsz" 120;
+  }
+  h1.title em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--rust);
+    font-variation-settings: "opsz" 120;
+  }
+  .subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--muted);
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 28px;
+  }
+
+  /* ── Stats strip ────────────────────────────────────────────── */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0;
+    margin-bottom: 40px;
+    border: 1px solid var(--ink);
+    background: rgba(255,255,255,.35);
+  }
+  .stat {
+    padding: 18px 20px;
+    border-right: 1px solid var(--line);
+    position: relative;
+  }
+  .stat:last-child { border-right: none; }
+  .stat-num {
+    font-size: 36px; font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.02em;
+    font-variation-settings: "opsz" 60;
+  }
+  .stat-num em { font-style: italic; color: var(--rust); font-weight: 400; }
+  .stat-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+
+  /* ── View switch (Region vs Genre) ─────────────────────────── */
+  .view-switch {
+    display: inline-flex;
+    margin-bottom: 6px;
+    border: 1px solid var(--ink);
+    background: rgba(255,255,255,.35);
+  }
+  .vs {
+    appearance: none; background: none; border: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .22em; text-transform: uppercase;
+    padding: 9px 18px;
+    cursor: pointer;
+    color: var(--muted);
+    border-right: 1px solid var(--ink);
+    transition: background .15s, color .15s;
+  }
+  .vs:last-child { border-right: none; }
+  .vs:hover { color: var(--ink); }
+  .vs.on {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  /* ── Tabs ───────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 16px;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 8px;
+  }
+  .tab {
+    appearance: none; background: none; border: none;
+    font-family: 'Fraunces', serif;
+    font-size: 17px; font-weight: 600;
+    color: var(--muted);
+    padding: 14px 0;
+    cursor: pointer;
+    position: relative;
+    letter-spacing: -.01em;
+    transition: color .2s;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    flex: 1 1 auto;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab.active {
+    color: var(--ink);
+    border-bottom-color: var(--rust);
+  }
+  .tab .count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    margin-left: 6px;
+    vertical-align: super;
+    font-weight: 400;
+  }
+  .tab.active .count { color: var(--rust); }
+
+  /* ── Filter bar ─────────────────────────────────────────────── */
+  .filterbar {
+    display: flex; gap: 12px; flex-wrap: wrap;
+    padding: 18px 0 22px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 28px;
+    align-items: center;
+  }
+  .search {
+    flex: 1; min-width: 220px;
+    position: relative;
+  }
+  .search input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--ink);
+    padding: 8px 0 8px 22px;
+    font-family: 'Fraunces', serif;
+    font-size: 16px;
+    color: var(--ink);
+    outline: none;
+  }
+  .search input::placeholder { color: var(--muted); font-style: italic; }
+  .search::before {
+    content: '⌕';
+    position: absolute; left: 0; top: 5px;
+    font-size: 18px; color: var(--muted);
+  }
+  .chip-group { display: flex; gap: 0; border: 1px solid var(--ink); }
+  .chip {
+    appearance: none; background: none; border: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+    padding: 8px 14px;
+    cursor: pointer;
+    color: var(--muted);
+    border-right: 1px solid var(--ink);
+    transition: background .15s, color .15s;
+  }
+  .chip:last-child { border-right: none; }
+  .chip:hover { color: var(--ink); }
+  .chip.on {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .results-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .meta-actions { display: flex; align-items: center; gap: 8px; }
+  .meta-sep { color: var(--line); }
+  .meta-btn {
+    appearance: none; background: none; border: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 0;
+    border-bottom: 1px solid transparent;
+    transition: color .15s, border-color .15s;
+  }
+  .meta-btn:hover { color: var(--rust); border-bottom-color: var(--rust); }
+
+  /* ── Decade heading ─────────────────────────────────────────── */
+  .decade {
+    display: flex; align-items: baseline; gap: 18px;
+    margin: 38px 0 14px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    cursor: pointer;
+    user-select: none;
+    transition: opacity .15s;
+  }
+  .decade:hover { opacity: .82; }
+  .decade:first-of-type { border-top: none; padding-top: 0; margin-top: 8px; }
+  .decade-chevron {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--muted);
+    font-size: 14px;
+    width: 14px;
+    display: inline-block;
+    transition: transform .2s;
+    align-self: center;
+  }
+  section.collapsed .decade-chevron { transform: rotate(-90deg); }
+  section.collapsed .films { display: none; }
+  section.collapsed .decade { margin-bottom: 0; }
+  .decade-label {
+    font-size: 44px; font-weight: 800;
+    letter-spacing: -.03em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 60;
+    line-height: .9;
+  }
+  .decade-label em { font-style: italic; font-weight: 400; color: var(--rust); }
+  .decade-count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .decade-rule { flex: 1; height: 1px; background: var(--line); align-self: center; }
+
+  /* ── Film listing ───────────────────────────────────────────── */
+  .films { list-style: none; }
+  .film {
+    display: grid;
+    grid-template-columns: 58px 1fr auto 28px;
+    gap: 16px;
+    align-items: baseline;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(201,189,163,.5);
+    transition: background .2s, padding-left .2s;
+  }
+  .film:hover {
+    background: rgba(255,255,255,.4);
+    padding-left: 8px;
+  }
+  .film-year {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; font-weight: 500;
+    color: var(--muted);
+    letter-spacing: .05em;
+  }
+  .film-title {
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.25;
+    letter-spacing: -.005em;
+  }
+  .film-title a {
+    color: inherit;
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0 1px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size .3s;
+  }
+  .film-title a:hover { background-size: 100% 1px; }
+  .film-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    display: flex; gap: 12px; align-items: center;
+    white-space: nowrap;
+  }
+  .film-meta .fav {
+    color: var(--heart);
+    font-size: 14px;
+    line-height: 1;
+  }
+  .film-meta .unwatched {
+    color: var(--rust);
+    font-style: italic;
+    font-family: 'Fraunces', serif;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 12px;
+  }
+  .film-meta .country {
+    padding: 2px 6px;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,.5);
+  }
+  .film-meta .tagchip {
+    padding: 2px 6px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    background: rgba(184,137,58,.06);
+  }
+  .film.unwatched-row .film-title { color: var(--muted); font-style: italic; }
+
+  /* ── Franchise card grid ──────────────────────────────────── */
+  .fr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .fr-card {
+    background: rgba(255,255,255,.45);
+    border: 1px solid var(--ink);
+    position: relative;
+    display: flex; flex-direction: column;
+    transition: transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s;
+  }
+  .fr-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 3px 4px 0 var(--ink);
+  }
+  .fr-card.open {
+    grid-column: 1 / -1;                 /* span full row when open */
+    background: rgba(255,255,255,.7);
+    box-shadow: 4px 6px 0 var(--ink);
+    transform: none;
+  }
+  .fr-card-head {
+    padding: 16px 18px;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    border-bottom: 1px solid transparent;
+    transition: border-color .18s;
+  }
+  .fr-card.open .fr-card-head {
+    border-bottom-color: var(--line);
+    background: rgba(26,22,17,.03);
+  }
+  .fr-top {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px;
+    gap: 10px;
+  }
+  .fr-count {
+    font-family: 'Fraunces', serif;
+    font-size: 34px;
+    font-weight: 800;
+    font-variation-settings: "opsz" 60;
+    color: var(--rust);
+    line-height: 1;
+    letter-spacing: -.02em;
+  }
+  .fr-card.open .fr-count { color: var(--rust-d); }
+  .fr-tags {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .fr-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: .16em; text-transform: uppercase;
+    padding: 3px 7px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    background: rgba(184,137,58,.06);
+    white-space: nowrap;
+  }
+  .fr-tag.fr-tag-alt {
+    border-color: var(--line);
+    color: var(--muted);
+    background: rgba(255,255,255,.5);
+  }
+  .fr-title {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -.015em;
+    color: var(--ink);
+    margin-bottom: 10px;
+    font-style: italic;
+  }
+  .fr-meta {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 10px; flex-wrap: wrap;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: .14em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .fr-years { color: var(--ink-2); font-weight: 500; }
+  .fr-stats { display: flex; gap: 0; }
+  .fr-stats .fr-fav { color: var(--heart); }
+  .fr-stats .fr-un  { color: var(--rust); text-transform: none; letter-spacing: 0; font-family: 'Fraunces', serif; font-style: italic; font-size: 11px; }
+
+  .fr-card::after {
+    /* expand affordance */
+    content: '+';
+    position: absolute;
+    top: 10px; right: 12px;
+    font-family: 'Fraunces', serif;
+    font-size: 22px; font-weight: 400;
+    color: var(--muted);
+    line-height: 1;
+    transition: transform .2s, color .15s;
+    pointer-events: none;
+  }
+  .fr-card:hover::after { color: var(--rust); }
+  .fr-card.open::after { content: '×'; color: var(--rust); }
+
+  .fr-films {
+    list-style: none;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .5s cubic-bezier(.2, 0, 0, 1);
+  }
+  .fr-card.open .fr-films {
+    /* Big enough to fit any franchise/genre (MCU has 30, Romance has 65). */
+    max-height: 5000px;
+    padding: 6px 0 12px;
+  }
+  .fr-film {
+    display: grid;
+    grid-template-columns: 52px 1fr 28px;
+    gap: 12px;
+    align-items: baseline;
+    padding: 8px 18px;
+    font-size: 15px;
+    border-bottom: 1px dotted rgba(201,189,163,.5);
+  }
+  .fr-film:last-child { border-bottom: none; }
+  .fr-year {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: .05em;
+  }
+  .fr-name a {
+    color: var(--ink);
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0 1px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size .3s;
+  }
+  .fr-name a:hover { background-size: 100% 1px; }
+  .fr-film.unwatched-row .fr-name { color: var(--muted); font-style: italic; }
+
+  /* ── Favorite button (inline toggle) ────────────────────────── */
+  .fav-btn {
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--line);
+    transition: color .15s, transform .15s;
+    align-self: center;
+    justify-self: center;
+  }
+  .fav-btn:hover {
+    color: var(--heart);
+    transform: scale(1.15);
+  }
+  .fav-btn.on {
+    color: var(--heart);
+  }
+  .fav-btn.on:hover {
+    color: var(--muted);
+    transform: scale(1.05);
+  }
+  .fav-btn:active { transform: scale(0.9); }
+  .fr-film .fav-btn { font-size: 16px; }
+
+  @media (max-width: 640px) {
+    .fr-grid { grid-template-columns: 1fr; }
+    .fr-card.open { grid-column: 1; }
+    .fr-count { font-size: 28px; }
+    .fr-title { font-size: 17px; }
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 80px;
+    padding-top: 22px;
+    border-top: 3px double var(--ink);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+  .footer-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .footer-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .footer-group-label {
+    color: var(--rust);
+    font-weight: 500;
+    margin-right: 4px;
+  }
+
+  .empty {
+    padding: 60px 0;
+    text-align: center;
+    color: var(--muted);
+    font-style: italic;
+    font-size: 18px;
+  }
+
+  /* ── Small screens ──────────────────────────────────────────── */
+  @media (max-width: 640px) {
+    .wrap { padding: 32px 20px 80px; }
+    .stat { padding: 14px 16px; }
+    .stat-num { font-size: 28px; }
+    .film { grid-template-columns: 48px 1fr; }
+    .film-meta { grid-column: 2; margin-top: 2px; }
+    .filterbar { gap: 10px; }
+    .tab { font-size: 15px; }
+    .tabs { gap: 2px 20px; }
+    .decade-label { font-size: 34px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="masthead">
+      <div class="mast-left">
+        <span class="mast-mark">No. 01</span>
+        <span class="mast-date" id="today"></span>
+      </div>
+      <span class="mast-edition">Personal Edition · Bengaluru</span>
+    </div>
+    <h1 class="title">The Film <em>Ledger</em></h1>
+    <div class="subtitle">A chronological archive of watched & unwatched motion pictures</div>
+
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="view-switch">
+    <button class="vs on" data-view="region">By Region</button>
+    <button class="vs"    data-view="genre">By Genre</button>
+    <button class="vs"    data-view="franchise">By Franchise</button>
+  </div>
+
+  <nav class="tabs" id="tabs"></nav>
+
+  <div class="filterbar">
+    <div class="search">
+      <input id="q" type="text" placeholder="Search by title…" autocomplete="off">
+    </div>
+    <div class="chip-group">
+      <button class="chip on" data-filter="all">All</button>
+      <button class="chip" data-filter="fav">♥ Favorites</button>
+      <button class="chip" data-filter="unwatched">Unwatched</button>
+    </div>
+  </div>
+
+  <div class="results-meta" id="meta">
+    <span id="meta-text"></span>
+    <span class="meta-actions">
+      <button class="meta-btn" id="expand-all">Expand all</button>
+      <span class="meta-sep">·</span>
+      <button class="meta-btn" id="collapse-all">Collapse all</button>
+    </span>
+  </div>
+
+  <main id="grid"></main>
+
+  <footer>
+    <span>Film Ledger · Tanmay Kulkarni</span>
+    <span class="footer-actions">
+      <span class="footer-group">
+        <span class="footer-group-label">Favorites:</span>
+        <button class="meta-btn" id="export-favs">Export</button>
+        <span class="meta-sep">·</span>
+        <button class="meta-btn" id="import-favs">Import</button>
+      </span>
+      <span class="footer-group">
+        <span class="footer-group-label">Full library:</span>
+        <button class="meta-btn" id="export-json">Export JSON</button>
+        <span class="meta-sep">·</span>
+        <button class="meta-btn" id="export-csv">Export CSV</button>
+        <span class="meta-sep">·</span>
+        <button class="meta-btn" id="import-json">Import</button>
+      </span>
+      <input type="file" id="import-file" accept="application/json,.json" style="display:none">
+      <input type="file" id="import-json-file" accept="application/json,text/csv,.json,.csv" style="display:none">
+    </span>
+  </footer>
+</div>
+
+<script>
+const MOVIES = [{"uuid": "ffd8f6c2-ca9a-443e-ac15-5d92e2c0a757", "title": "Rocky Aur Rani Kii Prem Kahaani", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt14993250", "genre": "Romance", "franchise": null}, {"uuid": "fefb036e-03c1-4f70-9da7-b38d680300fe", "title": "Khoobsurat", "year": 2014, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt3554418", "genre": "Romance", "franchise": null}, {"uuid": "fd860c16-7c1f-4574-bf7a-085149c2707e", "title": "Roohi", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt10098288", "genre": "Horror", "franchise": "Maddock Horror-Comedy Universe"}, {"uuid": "fc322fe8-6328-48aa-ba22-23629660a9e9", "title": "The Other Guys", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1386588", "genre": "Comedy", "franchise": null}, {"uuid": "fba77bbb-092b-4d99-a68a-af6a70f284e8", "title": "Harry Potter and the Goblet of Fire", "year": 2005, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0330373", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "f8bdc653-9ab8-4fa5-a02c-5623f5166485", "title": "The Hunger Games: Catching Fire", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1951264", "genre": "Sci-Fi & Fantasy", "franchise": "The Hunger Games"}, {"uuid": "f865f8bd-661f-4b22-b342-5a81474f1dd9", "title": "The Marvels", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10676048", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "f812aad9-24b9-42cf-8f31-2e5bd2f7a0f9", "title": "Thor: Ragnarok", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3501632", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "f8047e7f-9802-4e39-93ab-d29255c93ce4", "title": "Dhol", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0995035", "genre": "Comedy", "franchise": null}, {"uuid": "f4ffba41-7a6e-429d-ac88-d6639c96a5d4", "title": "17 Again", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0974661", "genre": "Romance", "franchise": null}, {"uuid": "f4de6517-da04-4977-a80d-778ec335c088", "title": "X2", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0290334", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "f2e30b1d-6110-4198-b1e8-5b966f43ead1", "title": "Notting Hill", "year": 1999, "bucket": "uk", "country": null, "fav": true, "watched": true, "imdb": "tt0125439", "genre": "Romance", "franchise": null}, {"uuid": "f1b9e2f2-25d9-4f48-a8e7-2643b14ab9ab", "title": "Red Notice", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7991608", "genre": "Action & Adventure", "franchise": null}, {"uuid": "f02af9ab-6eda-45df-8e52-2b22325c9028", "title": "Raajneeti", "year": 2010, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1291465", "genre": "Drama", "franchise": null}, {"uuid": "f00f5dda-cebe-496e-b43b-3dbcb2953dee", "title": "Harry Potter and the Deathly Hallows: Part 1", "year": 2010, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0926084", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "ef913269-e63e-4569-a68e-4edc68b1da2b", "title": "The Fast and the Furious", "year": 2001, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0232500", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "edfbff9f-4b84-4817-a6d5-a7df845a122d", "title": "Ocean's Eleven", "year": 2002, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0240772", "genre": "Thriller & Mystery", "franchise": "Ocean's"}, {"uuid": "ed1ea12b-fc3a-4794-930c-93368ca04f7c", "title": "Love, Divided", "year": 2024, "bucket": "intl", "country": "Spain", "fav": false, "watched": true, "imdb": "tt20198716", "genre": "Romance", "franchise": null}, {"uuid": "ecb0109c-f53c-4d94-95fe-910ef8dda64a", "title": "Ant-Man and the Wasp: Quantumania", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10954600", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "ec7e56de-b756-4691-908c-e5f994ec6a8b", "title": "Ford v Ferrari", "year": 2019, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1950186", "genre": "Biography", "franchise": null}, {"uuid": "eac106ed-93c5-479d-83cd-4e49ffe61fba", "title": "Hasee Toh Phasee", "year": 2014, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt3173910", "genre": "Romance", "franchise": null}, {"uuid": "ea2c6fa3-053f-4cc3-b34c-9bcf519b695f", "title": "Spider-Man: Far From Home", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt6320628", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "e9daf318-4a3b-4940-95c1-29d6d3c91109", "title": "Billu", "year": 2009, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt1230448", "genre": "Comedy", "franchise": null}, {"uuid": "e9c52bae-c6e7-44ff-8041-0710df97fec3", "title": "Ant-Man", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0478970", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "e916e6f7-1467-41af-9d57-0d02f3e7c533", "title": "Life in a... Metro", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0800956", "genre": "Romance", "franchise": null}, {"uuid": "e8c644b4-0dca-4d2e-bcb1-df2741e886e9", "title": "Bhool Bhulaiyaa", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0995031", "genre": "Horror", "franchise": "Bhool Bhulaiyaa"}, {"uuid": "e86ad74f-3e3d-45cf-8c55-c5a5f8938748", "title": "Incredibles 2", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3606756", "genre": "Animation", "franchise": "The Incredibles"}, {"uuid": "e602ecbf-bd13-48f7-9759-712bfb7eef71", "title": "The Dictator", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1645170", "genre": "Comedy", "franchise": null}, {"uuid": "e5c6f7fc-d9c3-4545-a781-8b1a2e33b34a", "title": "Watchmen", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0409459", "genre": "Superhero", "franchise": null}, {"uuid": "e5a83156-862b-45e0-8ad7-7b79aef378c9", "title": "American Pie 2", "year": 2001, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0252866", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "e3f974df-71dd-4f89-b596-59c436aeb5c6", "title": "Gangs of Wasseypur - Part 2", "year": 2012, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "", "genre": "Drama", "franchise": "Gangs of Wasseypur"}, {"uuid": "e06f8236-cedc-47d4-a99f-56467b02ca13", "title": "The Old Guard 2", "year": 2025, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt14961624", "genre": "Action & Adventure", "franchise": "The Old Guard"}, {"uuid": "dfe92d1c-0125-4f6d-a9d3-35443b5a9aac", "title": "Harry Potter and the Prisoner of Azkaban", "year": 2004, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0304141", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "df9d8522-d060-4277-b7c2-addceadf8fe3", "title": "Iron Man 2", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1228705", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "df80904b-de62-4dac-a256-8f852f5452bc", "title": "Sector 36", "year": 2024, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt21626774", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "de9f4f37-5794-434e-88db-f4ac6508ff01", "title": "The Incredibles", "year": 2004, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0317705", "genre": "Animation", "franchise": "The Incredibles"}, {"uuid": "de398a3d-5f4d-4121-85a8-047242dd846e", "title": "Spider-Man", "year": 2002, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0145487", "genre": "Superhero", "franchise": "Spider-Man (Raimi & Spider-Verse)"}, {"uuid": "ddff5475-56cd-444b-98e3-f4652038b273", "title": "Back to the Future", "year": 1985, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0088763", "genre": "Sci-Fi & Fantasy", "franchise": "Back to the Future"}, {"uuid": "dda310f0-063e-4d5e-bc1a-c82787114284", "title": "Shabaash Mithu", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt6265050", "genre": "Biography", "franchise": null}, {"uuid": "dc4fcd8d-19c9-417b-9fd0-ebdd66efe460", "title": "Dilwale", "year": 2015, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt4535650", "genre": "Romance", "franchise": null}, {"uuid": "dbbf2660-05b6-46e0-8339-4d8c58e9374c", "title": "Plan A Plan B", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt15238986", "genre": "Romance", "franchise": null}, {"uuid": "db78bc92-c150-414c-98ab-dbcf44781243", "title": "Stree", "year": 2018, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt8108202", "genre": "Horror", "franchise": "Maddock Horror-Comedy Universe"}, {"uuid": "db47a0c3-04ff-4b07-88a6-d2b523017528", "title": "Zanjeer", "year": 2013, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt2357489", "genre": "Action & Adventure", "franchise": null}, {"uuid": "da155430-4902-49e2-a70e-06d2881b315f", "title": "Love per Square Foot", "year": 2018, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt7853242", "genre": "Romance", "franchise": null}, {"uuid": "d9e9c695-f578-48db-a1b1-f0ffd2a041da", "title": "Kuch Kuch Hota Hai", "year": 1998, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0172684", "genre": "Romance", "franchise": null}, {"uuid": "d87bee8e-bac6-438b-9238-0a36034b831a", "title": "The Knight Before Christmas", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10060094", "genre": "Romance", "franchise": null}, {"uuid": "d84800fb-7949-4126-b4a8-0d13385ccf15", "title": "Shaadi Mein Zaroor Aana", "year": 2017, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt7469726", "genre": "Romance", "franchise": null}, {"uuid": "d7d086cc-73e0-4bad-a7ab-5b073cb2c107", "title": "Memento", "year": 2001, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0209144", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "d6423a20-d8dd-4521-8fd4-050713a7e9a3", "title": "Star Wars: The Last Jedi", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2527336", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "d5aed3af-8c4d-4e72-9e4e-5062feecfc95", "title": "We're the Millers", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1723121", "genre": "Comedy", "franchise": null}, {"uuid": "d55e956e-20f4-4d9f-9bb2-186d2e999cd2", "title": "Return of the Jedi", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0086190", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "d42b395b-4bba-4046-a682-d1c6a69fe663", "title": "Captain America: The First Avenger", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0458339", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "d4238f49-a485-410d-829d-6c3d905efd76", "title": "Tall Girl", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9252508", "genre": "Romance", "franchise": null}, {"uuid": "d3ff6d88-18ba-4c55-9d6e-e00b4d3f956e", "title": "Spider-Man: Homecoming", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2250912", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "d356ed86-effc-4d59-a145-727ae1b23546", "title": "Star Wars: The Force Awakens", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2488496", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "d2dc6eb4-3bbf-4f77-8eb8-55d066692b23", "title": "Johnny English", "year": 2003, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0274166", "genre": "Comedy", "franchise": "Johnny English"}, {"uuid": "d28cdd76-7fe6-4232-b49b-4efbdd401012", "title": "Christmas As Usual", "year": 2023, "bucket": "intl", "country": "Norway", "fav": false, "watched": true, "imdb": "tt23790418", "genre": "Romance", "franchise": null}, {"uuid": "d230afda-20d5-411b-9785-d0c9435dc9b2", "title": "Mission: Impossible", "year": 1996, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0117060", "genre": "Action & Adventure", "franchise": "Mission: Impossible"}, {"uuid": "d2122b04-b6af-4a2e-8f06-012fffe069ad", "title": "Crazy Rich Asians", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3104988", "genre": "Romance", "franchise": null}, {"uuid": "d1bcb2ec-7a87-4686-9af1-44f4510fe80f", "title": "The Dark Knight Rises", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1345836", "genre": "Superhero", "franchise": "Batman (Nolan & Reeves)"}, {"uuid": "d04cbfa5-3e05-46b0-9bcd-37667e831bff", "title": "Miss Congeniality", "year": 2000, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0212346", "genre": "Comedy", "franchise": null}, {"uuid": "cf2b9c19-59d2-47bf-9b98-91eadbe62e56", "title": "Enola Holmes", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7846844", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "ce626032-5db2-4570-919d-6b6aeaa95f8c", "title": "Fight Club", "year": 1999, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0137523", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "cd4489c7-5da3-4fd7-b8a1-47ee17bf7fc7", "title": "Shang-Chi and the Legend of the Ten Rings", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9376612", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "c9b6f06e-563d-4096-a024-2b0a3dad3f31", "title": "Bhool Bhulaiyaa 2", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt6455162", "genre": "Horror", "franchise": "Bhool Bhulaiyaa"}, {"uuid": "c93d598c-efca-49bd-87d7-451c476e30fa", "title": "Chef", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2883512", "genre": "Comedy", "franchise": null}, {"uuid": "c6953138-302f-4daa-99e6-0cbe38bee80d", "title": "Band Baaja Baaraat", "year": 2010, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1610452", "genre": "Romance", "franchise": null}, {"uuid": "c67e0de4-e774-4c4a-b5d0-04cac8247d95", "title": "The Big Sick", "year": 2017, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt5462602", "genre": "Comedy", "franchise": null}, {"uuid": "c608a8e3-b926-40a9-ac39-b99d30033014", "title": "Darlings", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt14152140", "genre": "Drama", "franchise": null}, {"uuid": "c5278a9a-77c8-483f-9806-93559e3902e7", "title": "Knives Out", "year": 2019, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt8946378", "genre": "Thriller & Mystery", "franchise": "Knives Out"}, {"uuid": "c21bb2ce-eb82-4a92-9601-fa478dfd4372", "title": "Qarib Qarib Singlle", "year": 2017, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt7399470", "genre": "Romance", "franchise": null}, {"uuid": "c152a1e4-f3d5-41f3-962e-c2ce028f9395", "title": "Student of the Year", "year": 2012, "bucket": "bollywood", "country": null, "fav": false, "watched": false, "imdb": "tt2172071", "genre": "Drama", "franchise": null}, {"uuid": "c01a57ff-4129-46cd-82b6-fbde48e76231", "title": "Chup Chup Ke", "year": 2006, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0464160", "genre": "Comedy", "franchise": null}, {"uuid": "bfae97c0-c0dc-41ac-81e5-beff98ede825", "title": "Thamma", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt28102562", "genre": "Horror", "franchise": "Maddock Horror-Comedy Universe"}, {"uuid": "bfad58e1-b783-48cc-8ba4-c2cc00d29a1f", "title": "Murder Mystery", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1618434", "genre": "Thriller & Mystery", "franchise": "Murder Mystery"}, {"uuid": "bf63e3d9-ee2d-4b7d-8a33-bde06f364456", "title": "Avengers: Infinity War", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4154756", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "bf4968d7-4c48-4759-b0db-0eda33119ed0", "title": "Predestination", "year": 2014, "bucket": "intl", "country": "Australia", "fav": false, "watched": true, "imdb": "tt2397535", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "bea1cbb7-7237-4e4b-a56d-56be4a021aeb", "title": "Dil Dhadakne Do", "year": 2015, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt4110568", "genre": "Drama", "franchise": null}, {"uuid": "be9788f3-e713-4c67-a528-6bb578bd011e", "title": "The Hunger Games: Mockingjay - Part 2", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1951266", "genre": "Sci-Fi & Fantasy", "franchise": "The Hunger Games"}, {"uuid": "bdfb1c0d-d17a-45c4-a710-805817e5417f", "title": "Andaz Apna Apna", "year": 1994, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0109117", "genre": "Comedy", "franchise": null}, {"uuid": "bd2e6693-3d05-44eb-b8a8-68ff96b636cd", "title": "Batman Begins", "year": 2005, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0372784", "genre": "Superhero", "franchise": "Batman (Nolan & Reeves)"}, {"uuid": "bc5eb84f-6e5d-45b0-97c1-96bf401dd59f", "title": "Avatar", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0499549", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "bc180014-4bd3-40a1-bd0f-01fb8fa79dc0", "title": "Transformers", "year": 2007, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0418279", "genre": "Sci-Fi & Fantasy", "franchise": "Transformers"}, {"uuid": "bc1542c4-e72f-4dd4-bb80-2d89bd6c6199", "title": "Interstellar", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0816692", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "bbfa4d7a-b31c-44bc-8ed0-88f28e60ec99", "title": "Yeh Jawaani Hai Deewani", "year": 2013, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt2178470", "genre": "Romance", "franchise": null}, {"uuid": "bb4d8f9c-3c10-4798-92b2-48d242630470", "title": "2 Fast 2 Furious", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0322259", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "ba5ff9dc-382d-4448-84d9-c1702c507a3c", "title": "Status Update", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt5692390", "genre": "Romance", "franchise": null}, {"uuid": "ba29aa63-6b30-41c0-88b4-aeccbf5a5a0c", "title": "Zodiac", "year": 2007, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0443706", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "b9c71d4f-1a86-466f-909b-0cbddb5cd172", "title": "Andhadhun", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8108198", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "b9c21e84-1fec-435a-a597-537cdb316c80", "title": "Ladies vs Ricky Bahl", "year": 2011, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1954598", "genre": "Romance", "franchise": null}, {"uuid": "b83c3ced-7395-40dd-87fc-b2390bb0f779", "title": "Johnny English Reborn", "year": 2011, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt1634122", "genre": "Comedy", "franchise": "Johnny English"}, {"uuid": "b8221f64-2c05-4ceb-b16a-18389afc08c5", "title": "Chennai Express", "year": 2013, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt2112124", "genre": "Romance", "franchise": null}, {"uuid": "b7fa700c-f101-48fd-b890-9e3ebf0ecf00", "title": "Transformers: Revenge of the Fallen", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1055369", "genre": "Sci-Fi & Fantasy", "franchise": "Transformers"}, {"uuid": "b7eee4da-bf77-415d-9e3d-ec6ee93e0411", "title": "Newton", "year": 2017, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt6484982", "genre": "Drama", "franchise": null}, {"uuid": "b7c658cc-d561-4129-9b68-ddddc50547c7", "title": "Deadpool & Wolverine", "year": 2024, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt6263850", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "b7c2098d-e182-4ffb-942c-8a81b1c2bf0b", "title": "The Fast and the Furious: Tokyo Drift", "year": 2006, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0463985", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "b76dd8fe-8dfd-4a6a-b296-402dc39f077a", "title": "Captain America: Civil War", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3498820", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "b7535b82-3374-4814-849d-980d079acc94", "title": "Before Sunrise", "year": 1995, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0112471", "genre": "Romance", "franchise": "Before Trilogy"}, {"uuid": "b73936fb-4e59-4e5c-8a2c-abf301376ed8", "title": "How to Train Your Dragon 2", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1646971", "genre": "Animation", "franchise": "How to Train Your Dragon"}, {"uuid": "b708d326-c009-43ca-b630-4743e033717b", "title": "Coco", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2380307", "genre": "Animation", "franchise": null}, {"uuid": "b6e6e8d7-15f5-419e-8f5d-8c9d33c8320f", "title": "The Dark Knight", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0468569", "genre": "Superhero", "franchise": "Batman (Nolan & Reeves)"}, {"uuid": "b6480723-c7ce-4cd7-b889-5b21d0dfe741", "title": "The Lord of the Rings: The Two Towers", "year": 2002, "bucket": "intl", "country": "New Zealand", "fav": false, "watched": true, "imdb": "tt0167261", "genre": "Sci-Fi & Fantasy", "franchise": "The Lord of the Rings"}, {"uuid": "b3f57d1d-2a69-440e-8259-c869e072ed0f", "title": "X-Men: Days of Future Past", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1877832", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "b3a9e44b-70b6-4754-929e-d1affdfbdca1", "title": "American Pie Presents: Beta House", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0974959", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "b33c5d1d-fbe3-43f4-ac2a-d0df9f34119e", "title": "Home Team", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt14592064", "genre": "Comedy", "franchise": null}, {"uuid": "b32c8392-93c0-4306-90c1-0c36f554fdc0", "title": "Transformers: Dark of the Moon", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1399103", "genre": "Sci-Fi & Fantasy", "franchise": "Transformers"}, {"uuid": "b20244d3-c51a-4634-9e59-a026117a2339", "title": "The Babysitter", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4225622", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "af85939d-765a-4919-b983-a0fd91cbe324", "title": "Otherhood", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4180560", "genre": "Comedy", "franchise": null}, {"uuid": "af852e25-6ad4-4488-a7e3-40d731c8fe1f", "title": "Christmas Wedding Planner", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7074092", "genre": "Romance", "franchise": null}, {"uuid": "aefb2fc2-75b2-4c73-8eaa-5729b794b025", "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7713068", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "ae7e147b-abc1-4285-9181-3f8fbb1c030b", "title": "Ocean's Twelve", "year": 2004, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0349903", "genre": "Thriller & Mystery", "franchise": "Ocean's"}, {"uuid": "ac2f2b25-caec-49be-aff6-e5d0baca3d50", "title": "John Wick: Chapter 3 - Parabellum", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt6146586", "genre": "Action & Adventure", "franchise": "John Wick"}, {"uuid": "abce8275-53cf-4572-88e5-a931d47c8246", "title": "The Proposal", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1041829", "genre": "Romance", "franchise": null}, {"uuid": "ab60854c-c078-444c-a69e-e92d98b495a1", "title": "Wake Up Dead Man: A Knives Out Mystery", "year": 2025, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt14364480", "genre": "Thriller & Mystery", "franchise": "Knives Out"}, {"uuid": "aabf8114-4721-4b19-8b9b-2c061e68551e", "title": "The Outcasts", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2597760", "genre": "Romance", "franchise": null}, {"uuid": "aaafe3da-d446-4677-afb2-09c81f31f505", "title": "Back to the Future Part II", "year": 1989, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0096874", "genre": "Sci-Fi & Fantasy", "franchise": "Back to the Future"}, {"uuid": "a86a35fc-6c9e-459b-b54b-6160b0c9cb9c", "title": "Mickey 17", "year": 2025, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt12299608", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "a3f59c5f-15ff-4990-804a-3a3d98c8d609", "title": "Black Panther", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1825683", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "a3eb5217-89a9-4a5c-b699-7aadbae1865c", "title": "Star Wars: Episode III – Revenge of the Sith", "year": 2005, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0121766", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "a25c2f2e-03f1-4054-a38c-cc2775fb411d", "title": "Work It", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10276470", "genre": "Comedy", "franchise": null}, {"uuid": "a222df0b-1bec-4345-90bd-53a92cc88580", "title": "The Interview", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2788710", "genre": "Comedy", "franchise": null}, {"uuid": "a16efd36-b5a1-4924-9f40-7eb5220acd68", "title": "Jab We Met", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1093370", "genre": "Romance", "franchise": null}, {"uuid": "a14a6d73-43ab-4df5-91cb-70e688d8ce29", "title": "Chandigarh Kare Aashiqui", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt12861850", "genre": "Romance", "franchise": null}, {"uuid": "a13a91ac-46e4-4926-a8ce-ea7dfba5ec87", "title": "Mimi", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt10895576", "genre": "Comedy", "franchise": null}, {"uuid": "9fd0d9d8-e76c-49ce-b4b9-44bbabdad1d4", "title": "Kuroko's Basketball the Movie: Last Game", "year": 2017, "bucket": "intl", "country": "Japan", "fav": false, "watched": true, "imdb": "tt6728390", "genre": "Animation", "franchise": null}, {"uuid": "9de6efbb-130e-4c35-a3bc-9cb1638dad2c", "title": "Murder Mubarak", "year": 2024, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt27028399", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "9d6cd3ef-452c-4f98-b7fe-29eaa2d64e47", "title": "Captain America: Brave New World", "year": 2025, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt14513804", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "9cf3a4da-12c1-4373-a9f4-aa19ac9c8bae", "title": "OMG: Oh My God!", "year": 2012, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt2283748", "genre": "Comedy", "franchise": "OMG"}, {"uuid": "9b376d47-727a-4cf3-ba1f-ebe05a47c690", "title": "Karwaan", "year": 2018, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt7919680", "genre": "Drama", "franchise": null}, {"uuid": "9adb5ec5-a5c7-4cc8-8b10-b69f8944bfbf", "title": "Oppenheimer", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt15398776", "genre": "Biography", "franchise": null}, {"uuid": "9a2d933d-eaef-45b4-bec1-bb5c18a2455f", "title": "Karan Arjun", "year": 1995, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0113526", "genre": "Action & Adventure", "franchise": null}, {"uuid": "99bc51d0-d608-4280-8aea-a61ad53de286", "title": "Jaane Tu... Ya Jaane Na", "year": 2008, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt0473367", "genre": "Romance", "franchise": null}, {"uuid": "98cc1928-fa5e-4c00-a0e7-762d1f73a1fc", "title": "Doctor Strange", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1211837", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "985b2cb5-c42c-410b-a762-c56df299710a", "title": "Star Wars: The Rise of Skywalker", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2527338", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "978899c4-5194-4568-b922-0bd2874c4c1a", "title": "The Matrix", "year": 1999, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0133093", "genre": "Sci-Fi & Fantasy", "franchise": "The Matrix"}, {"uuid": "977609e6-b293-486e-a61a-95f57e2886c7", "title": "Phir Hera Pheri", "year": 2006, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0419058", "genre": "Comedy", "franchise": "Hera Pheri"}, {"uuid": "975aca7a-33e3-4817-8822-6f66761229bb", "title": "Catch Me If You Can", "year": 2002, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0264464", "genre": "Biography", "franchise": null}, {"uuid": "974fcd5c-26fd-4068-bbbd-437317265f58", "title": "Spoiled Brats", "year": 2022, "bucket": "intl", "country": "France", "fav": false, "watched": true, "imdb": "tt13079150", "genre": "Comedy", "franchise": null}, {"uuid": "96e53d6d-0f77-452b-ad3b-cd321143a34d", "title": "Parasite", "year": 2019, "bucket": "intl", "country": "South Korea", "fav": false, "watched": true, "imdb": "tt6751668", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "967d1c9e-b546-4dbe-8cb7-43bc20092fb3", "title": "Luka Chuppi", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8908002", "genre": "Romance", "franchise": null}, {"uuid": "95bc823e-4707-445a-8cdb-fffc7c113977", "title": "The Matrix Reloaded", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0234215", "genre": "Sci-Fi & Fantasy", "franchise": "The Matrix"}, {"uuid": "95a7769e-b057-4ff7-b89e-3673e32aa947", "title": "Dhamaal", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0845448", "genre": "Comedy", "franchise": null}, {"uuid": "955cb83b-64d6-4639-9f01-ddcb3dd5b7dc", "title": "Tu Jhoothi Main Makkaar", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8672856", "genre": "Romance", "franchise": null}, {"uuid": "94cc3461-2c28-4215-81b6-1f9667e8b4fc", "title": "Get Smart", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0425061", "genre": "Action & Adventure", "franchise": null}, {"uuid": "9329597a-693d-4df9-8855-f524e347fd92", "title": "Star Wars", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0076759", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "924676e2-345c-4d87-b3e7-854258d0c348", "title": "Donnie Brasco", "year": 1997, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0119008", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "919b3b54-3236-446c-b9df-f0265f8f3909", "title": "Dhoom Dhaam", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt21194868", "genre": "Romance", "franchise": null}, {"uuid": "9095e0da-6662-4820-a3a1-4e1fe52638f4", "title": "Thor: The Dark World", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1981115", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "8fc65596-1cfd-4fe1-a263-370f2c426f81", "title": "Star Wars: Episode II – Attack of the Clones", "year": 2002, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0121765", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "8ef1f7d3-bc6a-4f65-ab2f-63e3db8c4366", "title": "83", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt7518786", "genre": "Biography", "franchise": null}, {"uuid": "8ef12c09-c030-4ccf-ba3e-ed313393a427", "title": "Dune: Part One", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1160419", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "8c70bfee-a3a6-43f3-8a0e-00687524e537", "title": "Before Midnight", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2209418", "genre": "Romance", "franchise": "Before Trilogy"}, {"uuid": "8bcd83b4-2692-4fd6-83dc-0135b507fba7", "title": "The Kissing Booth", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3799232", "genre": "Romance", "franchise": "The Kissing Booth"}, {"uuid": "8b9f98b4-5ad6-4aed-b2d5-82f478dcd822", "title": "Pirates of the Caribbean: Dead Man's Chest", "year": 2006, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0383574", "genre": "Sci-Fi & Fantasy", "franchise": "Pirates of the Caribbean"}, {"uuid": "8b24570f-e6b1-4271-9f74-f6ea0bedb1eb", "title": "Justice League", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0974015", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "8acdf7f7-88d1-4e10-92d5-296f7b64c50e", "title": "Harry Potter and the Order of the Phoenix", "year": 2007, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0373889", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "88802e69-1264-4e0a-b29a-20ebde310d0f", "title": "Friends with Benefits", "year": 2011, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1632708", "genre": "Romance", "franchise": null}, {"uuid": "87a5124e-3eca-43fe-8667-7bcab6ada01e", "title": "Wonder Woman 1984", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": false, "imdb": "tt7126948", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "8727b86b-59cd-437b-89a7-40d2003155df", "title": "Star Wars: Episode I – The Phantom Menace", "year": 1999, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0120915", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "86dca86b-b9b9-460f-91cd-48d8513fd064", "title": "The Kissing Booth 2", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9784456", "genre": "Romance", "franchise": "The Kissing Booth"}, {"uuid": "847c3d29-4f3a-496e-bc17-58524c74d85b", "title": "Zindagi Na Milegi Dobara", "year": 2011, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt1562872", "genre": "Romance", "franchise": null}, {"uuid": "82de17ed-77f3-4a22-8914-7c9a2aab0662", "title": "American Pie Presents: The Naked Mile", "year": 2006, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0808146", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "80ab0e9b-e4e4-4daa-9095-af16828b7c98", "title": "Dhurandhar", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt33014583", "genre": "Action & Adventure", "franchise": null}, {"uuid": "80046deb-52c5-4d4f-9c8f-cd09d23ff31d", "title": "Rang De Basanti", "year": 2006, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0405508", "genre": "Drama", "franchise": null}, {"uuid": "7e43368d-eb1c-4e03-8ecf-86c598245419", "title": "The Imitation Game", "year": 2015, "bucket": "uk", "country": null, "fav": true, "watched": true, "imdb": "tt2084970", "genre": "Biography", "franchise": null}, {"uuid": "7b696e23-9e51-460f-aa4f-f4513c7fa86a", "title": "Jolly LL.B 2", "year": 2017, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt5982852", "genre": "Comedy", "franchise": "Jolly LLB"}, {"uuid": "78dbfee8-7090-441d-aa95-fe3b3257e593", "title": "Moneyball", "year": 2011, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1210166", "genre": "Biography", "franchise": null}, {"uuid": "78b828be-c6a0-486e-91aa-3abeb299c9de", "title": "The Princess Switch", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt8954732", "genre": "Romance", "franchise": null}, {"uuid": "78a8bbfe-2ed8-4c2e-890e-e4d2d87716c5", "title": "To All the Boys: Always and Forever", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10676012", "genre": "Romance", "franchise": "To All the Boys"}, {"uuid": "78a0d677-5e7e-423d-a0ab-b669754885f1", "title": "Joker", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7286456", "genre": "Superhero", "franchise": null}, {"uuid": "77d5a3cf-a9cf-4b6e-85b5-c4cecc4e4c68", "title": "Murder Mystery 2", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt15255288", "genre": "Thriller & Mystery", "franchise": "Murder Mystery"}, {"uuid": "778b789e-6e80-4c03-8588-e2c633b72a12", "title": "3 Idiots", "year": 2009, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1187043", "genre": "Drama", "franchise": null}, {"uuid": "7729c8d5-288f-4ab2-aea2-315e8327d16b", "title": "Sunny Sanskari Ki Tulsi Kumari", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt30742355", "genre": "Romance", "franchise": null}, {"uuid": "758d716d-5a34-4c48-8a79-4fa2416e2a91", "title": "Spider-Man: No Way Home", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10872600", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "7509b172-6138-4aec-bdd8-b3e081cc310a", "title": "X-Men", "year": 2000, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0120903", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "74f75ba9-560c-417e-8be2-a375a051cb4c", "title": "X-Men Origins: Wolverine", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0458525", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "735bce3b-0e4f-4cc6-a691-98a2354925cc", "title": "The Matrix Revolutions", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0242653", "genre": "Sci-Fi & Fantasy", "franchise": "The Matrix"}, {"uuid": "731287e3-af26-4f0f-aa34-89c2fe3da7cf", "title": "American Reunion", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1605630", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "7273b5c9-2833-4296-b4f8-04ff734a1b12", "title": "Ocean's Thirteen", "year": 2007, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0496806", "genre": "Thriller & Mystery", "franchise": "Ocean's"}, {"uuid": "717a64a7-8040-4c6b-88e2-3552e890fb54", "title": "Guardians of the Galaxy", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2015381", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "70896469-17b7-4ec0-bbb5-2c4c03dd561b", "title": "Suicide Squad", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1386697", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "700cd366-7816-498e-8279-f6a2af48e601", "title": "The Big Short", "year": 2016, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1596363", "genre": "Biography", "franchise": null}, {"uuid": "6d8b72ac-892c-4aad-a0e4-1fb2896ad888", "title": "Just Like Heaven", "year": 2005, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0425123", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "6d46fe13-36f4-4b60-86ce-40c909ba59f8", "title": "Good Will Hunting", "year": 1997, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0119217", "genre": "Drama", "franchise": null}, {"uuid": "6af489cd-a0c6-4a79-ad76-5b0c2aede3b0", "title": "Bhoot Police", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt10083640", "genre": "Horror", "franchise": null}, {"uuid": "69d81cdc-d04a-4eaa-8cd8-fdaae4954260", "title": "Shazam!", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0448115", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "69646a61-4b72-4d2c-b8f9-8bcd30490294", "title": "Chhichhore", "year": 2019, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt9052870", "genre": "Drama", "franchise": null}, {"uuid": "6959f14e-2fb1-4a9d-884b-f5dc7a0d6116", "title": "Falling Inn Love", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9860728", "genre": "Romance", "franchise": null}, {"uuid": "67ddf373-4df3-40af-8f16-65428a901ed5", "title": "Wild Child", "year": 2008, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt1024255", "genre": "Romance", "franchise": null}, {"uuid": "64b482af-1fdf-4d0f-91ce-fb93d630b043", "title": "Munjya", "year": 2024, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt27995594", "genre": "Horror", "franchise": "Maddock Horror-Comedy Universe"}, {"uuid": "64107725-a8e3-40e2-8dde-6f71bd2d8498", "title": "Black Adam", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt6443346", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "63bcc9d5-b150-456e-96e6-6ea9ab042bcc", "title": "Spider-Man 2", "year": 2004, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0316654", "genre": "Superhero", "franchise": "Spider-Man (Raimi & Spider-Verse)"}, {"uuid": "62ef0655-f373-4ceb-91b2-84442bb31009", "title": "The DUFF", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1666801", "genre": "Romance", "franchise": null}, {"uuid": "622dc8a7-48fb-444b-98ed-6c7c831dbe6c", "title": "Shutter Island", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1130884", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "61de1523-485d-4d41-869e-c0985757fe8e", "title": "The Map of Tiny Perfect Things", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt11080108", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "61a18174-11ff-453c-ae53-5beefa08be03", "title": "Man of Steel", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0770828", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "608d135e-95da-4ac7-8608-f067a12e592a", "title": "Uri: The Surgical Strike", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8291224", "genre": "Action & Adventure", "franchise": null}, {"uuid": "608aed57-d635-459e-b194-c35e5ebeba73", "title": "X-Men: First Class", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1270798", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "6039b24b-786f-4682-a4f9-4cb1f685b466", "title": "The Hunger Games", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1392170", "genre": "Sci-Fi & Fantasy", "franchise": "The Hunger Games"}, {"uuid": "5fb520fe-0f39-45fa-bb69-f893dda40b97", "title": "Bhediya", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt14099334", "genre": "Horror", "franchise": "Maddock Horror-Comedy Universe"}, {"uuid": "5eab7483-1e11-480e-8593-84a3926180c5", "title": "To All the Boys: P.S. I Still Love You", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9354842", "genre": "Romance", "franchise": "To All the Boys"}, {"uuid": "5e836eeb-9254-4a3b-addd-71bc366669e4", "title": "Pirates of the Caribbean: At World's End", "year": 2007, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0449088", "genre": "Sci-Fi & Fantasy", "franchise": "Pirates of the Caribbean"}, {"uuid": "5e14cbcf-c9b3-4f82-b6df-9f68cdc0beb6", "title": "Black Widow", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3480822", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "5a4698db-09ad-4cf3-a759-9e12e12b24e4", "title": "Wedding Season", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt11426572", "genre": "Romance", "franchise": null}, {"uuid": "5a432bdc-e493-410b-bee8-af93095c6fcf", "title": "Harry Potter and the Chamber of Secrets", "year": 2002, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0295297", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "59fd566b-508a-47ac-915d-82446e5ee07c", "title": "Jaat", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt32223398", "genre": "Action & Adventure", "franchise": null}, {"uuid": "5936b9cc-214d-46c9-85c7-df168742a364", "title": "Dark Shadows", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1077368", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "578c78b0-6510-46ec-b741-3f685d4f53d8", "title": "Jumanji: Welcome to the Jungle", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2283362", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "5473ee4e-f9e9-4fd0-bfb4-05f463451ef9", "title": "Pirates of the Caribbean: On Stranger Tides", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1298650", "genre": "Sci-Fi & Fantasy", "franchise": "Pirates of the Caribbean"}, {"uuid": "543d372c-b035-4e9b-8d8c-bcf1f12baf3f", "title": "Bhool Chuk Maaf", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt32058735", "genre": "Horror", "franchise": null}, {"uuid": "542b708e-be1e-47f1-b485-5db3b8244b1a", "title": "American Pie", "year": 2000, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0163651", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "53e652f0-5260-4e87-ba0b-51d2e6c7fc51", "title": "X-Men: The Last Stand", "year": 2006, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0376994", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "53c454c7-7f92-4451-b194-d08f7ecd3ba7", "title": "The Royal Treatment", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt13989030", "genre": "Romance", "franchise": null}, {"uuid": "527adc31-6d16-4526-b122-50257353867a", "title": "Mission: Impossible III", "year": 2006, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0317919", "genre": "Action & Adventure", "franchise": "Mission: Impossible"}, {"uuid": "5259e72a-10b4-4f7d-b44a-ba7d8aab7fb6", "title": "Jobs", "year": 2013, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt2357129", "genre": "Biography", "franchise": null}, {"uuid": "521c984c-7666-4cb3-a3f7-a782f1db30cd", "title": "The Old Guard", "year": 2020, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7556122", "genre": "Action & Adventure", "franchise": "The Old Guard"}, {"uuid": "5170f78f-b0df-487e-9402-e2ce9dce04ca", "title": "The Empire Strikes Back", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0080684", "genre": "Sci-Fi & Fantasy", "franchise": "Star Wars"}, {"uuid": "4f878d32-be02-436c-8a65-bb7c748449fd", "title": "Murder on the Orient Express", "year": 2017, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt3402236", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "4eb1eac0-4e3f-4f09-9407-7fdfe40db47d", "title": "People We Meet on Vacation", "year": 2026, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt22740896", "genre": "Romance", "franchise": null}, {"uuid": "4de1d9fb-ea32-4cd0-80f2-06ebcd6f5373", "title": "The Judge", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1872194", "genre": "Drama", "franchise": null}, {"uuid": "4d5840e5-3d60-46ff-b9c9-d66a259d008e", "title": "Sooryavanshi", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt9531772", "genre": "Action & Adventure", "franchise": null}, {"uuid": "4d308c5f-8e6a-4892-8a43-deb6c14dfd95", "title": "Bhagam Bhag", "year": 2006, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0805184", "genre": "Comedy", "franchise": null}, {"uuid": "4cfff357-1a0c-4224-b974-70ea245b4bd1", "title": "How to Train Your Dragon: The Hidden World", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2386490", "genre": "Animation", "franchise": "How to Train Your Dragon"}, {"uuid": "4c1a81fe-0aa6-4f55-9744-07221938275b", "title": "Aquaman", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1477834", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "4aabf649-673d-4453-a6bb-73ad212e8037", "title": "Bullet Train", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt12593682", "genre": "Action & Adventure", "franchise": null}, {"uuid": "4929b925-6c6d-4bad-979a-b53e4ecfa486", "title": "Mission: Impossible – Rogue Nation", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2381249", "genre": "Action & Adventure", "franchise": "Mission: Impossible"}, {"uuid": "48bf77c3-9ecb-4c12-acaf-7d1830b116a6", "title": "John Wick", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2911666", "genre": "Action & Adventure", "franchise": "John Wick"}, {"uuid": "48a8940e-89b4-4895-bc67-b38a77c4c35e", "title": "Welcome", "year": 2007, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0488798", "genre": "Comedy", "franchise": null}, {"uuid": "484ed7c2-b6cd-48e8-a65b-1fb8d8ad8792", "title": "Dead Poets Society", "year": 1989, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0097165", "genre": "Drama", "franchise": null}, {"uuid": "480032ef-e2f2-4d4a-804b-edb08e08ff79", "title": "Avengers: Age of Ultron", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2395427", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "451497a1-3596-4cec-8fe1-ce457ec98946", "title": "To All the Boys I've Loved Before", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3846674", "genre": "Romance", "franchise": "To All the Boys"}, {"uuid": "45092a82-4f87-4a1c-a6a7-a55ae3b781d5", "title": "American Wedding", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0328828", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "4437a973-7e87-47d6-8fff-dffc80666e36", "title": "Prassthanam", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8706884", "genre": "Drama", "franchise": null}, {"uuid": "43a49c9f-9bc5-4e18-98b5-a93b8dca2d3f", "title": "Don't Look Up", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt11286314", "genre": "Comedy", "franchise": null}, {"uuid": "4146ef56-e632-412a-a26d-214df7e44fb3", "title": "Animal", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt13751694", "genre": "Action & Adventure", "franchise": null}, {"uuid": "40d1c6cb-a2eb-4a98-937e-18bb9bcc321d", "title": "Sherlock: The Abominable Bride", "year": 2016, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "3f3c122b-7951-4259-aeaa-7800d5be1000", "title": "Ek Ladki Ko Dekha Toh Aisa Laga", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8108164", "genre": "Romance", "franchise": null}, {"uuid": "3f3601ce-80dc-4569-80b3-16027a061c4b", "title": "Mission: Impossible – Ghost Protocol", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1229238", "genre": "Action & Adventure", "franchise": "Mission: Impossible"}, {"uuid": "3f0c0923-30b6-4d07-b371-12642a2d0da1", "title": "The Last: Naruto the Movie", "year": 2024, "bucket": "intl", "country": "Japan", "fav": false, "watched": true, "imdb": "tt3717532", "genre": "Animation", "franchise": null}, {"uuid": "3e9efaa3-41f7-4380-9ed5-9541537b63aa", "title": "Thor", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0800369", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "3d9af89d-c6bf-4f3a-b91e-e5587302b6ef", "title": "Zack Snyder's Justice League", "year": 2021, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt12361974", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "3d914e7d-1718-45c3-ad42-689573bc0d38", "title": "Batman v Superman: Dawn of Justice", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2975590", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "3c56a643-c1b8-433f-840f-b7598f5e20eb", "title": "Kho Gaye Hum Kahan", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt15434074", "genre": "Romance", "franchise": null}, {"uuid": "3c47bd10-a022-4831-852a-3bd9cacd5f52", "title": "One for the Money", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1598828", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "3c33c23f-74a7-4c63-ad72-66b433029138", "title": "Article 370", "year": 2024, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt30970235", "genre": "Drama", "franchise": null}, {"uuid": "3b21582d-39de-40a7-ac57-d72a5178f46f", "title": "Clueless", "year": 1995, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0112697", "genre": "Romance", "franchise": null}, {"uuid": "398a37af-09b6-4abb-8901-6279ece8e66e", "title": "The Lord of the Rings: The Fellowship of the Ring", "year": 2001, "bucket": "intl", "country": "New Zealand", "fav": false, "watched": true, "imdb": "tt0120737", "genre": "Sci-Fi & Fantasy", "franchise": "The Lord of the Rings"}, {"uuid": "38dbb85c-10a1-44d1-a244-26abd9c7dc5a", "title": "Kabhi Khushi Kabhie Gham...", "year": 2001, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0248126", "genre": "Drama", "franchise": null}, {"uuid": "385e8413-a9b8-4438-930c-a9a0c7794f67", "title": "The Wolverine", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1430132", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "381679b4-d115-4a89-b634-8627c02a9bf9", "title": "Hum Do Hamare Do", "year": 2021, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt11816092", "genre": "Comedy", "franchise": null}, {"uuid": "377b5958-f7f1-4436-bfb6-c5ac0d3900c4", "title": "Wonder Woman", "year": 2017, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt0451279", "genre": "Superhero", "franchise": "DC Extended Universe"}, {"uuid": "374d1536-7456-4d59-b4f2-2eb114202b87", "title": "Gangs of Wasseypur - Part 1", "year": 2012, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt1954470", "genre": "Drama", "franchise": "Gangs of Wasseypur"}, {"uuid": "36fe4361-a182-4992-a439-5bfa03124ddc", "title": "Mission: Impossible – Fallout", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4912910", "genre": "Action & Adventure", "franchise": "Mission: Impossible"}, {"uuid": "367e1269-4e8e-4e79-80a0-5246091803cf", "title": "Eternals", "year": 2021, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9032400", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "363056ae-6a5d-4be6-a044-2dc4b3b8561a", "title": "R.I.P.D.", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0790736", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "3618edc8-9076-479b-a54d-2ff4bccb68b4", "title": "Article 15", "year": 2019, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt10324144", "genre": "Drama", "franchise": null}, {"uuid": "3577ca1c-ee06-4e71-b380-5b98697c50cb", "title": "Captain America: The Winter Soldier", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1843866", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "34184aa1-09b8-43e8-aa90-42769675e980", "title": "Jolly LLB 3", "year": 2025, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt27996020", "genre": "Comedy", "franchise": "Jolly LLB"}, {"uuid": "33ae19ea-67f3-4956-80bc-41ec7f647555", "title": "Ghostbusters", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1289401", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "3399b307-eb8c-4f55-a47b-2c87c429542e", "title": "Fantastic Beasts and Where to Find Them", "year": 2016, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt3183660", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "338a063e-b366-4dbf-be18-83aa579f064d", "title": "Madgaon Express", "year": 2024, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt26745657", "genre": "Comedy", "franchise": null}, {"uuid": "334fe87e-d90c-4d54-a2dc-0e51a57850a0", "title": "Three Of Us", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt23804378", "genre": "Drama", "franchise": null}, {"uuid": "32d270dc-d888-42b7-8598-691d9f69c203", "title": "Two Weeks Notice", "year": 2002, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0313737", "genre": "Romance", "franchise": null}, {"uuid": "32c33d19-2236-47be-81ae-33d8d0f62bbb", "title": "Constantine", "year": 2005, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0360486", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "3272c42d-5df6-4b5a-b902-6b5e13660495", "title": "Day Shift", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt13314558", "genre": "Action & Adventure", "franchise": null}, {"uuid": "3191c53d-8276-4a3a-8200-7b282f8c2af8", "title": "Dangal", "year": 2016, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt5074352", "genre": "Biography", "franchise": null}, {"uuid": "312e7663-630a-4390-bc3a-eafa541bb888", "title": "Class of '83", "year": 2020, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt10230422", "genre": "Drama", "franchise": null}, {"uuid": "30ecc384-0bd3-48bd-8f95-07d661ce6c38", "title": "Twilight", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1099212", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "3067f4f8-c34d-4a10-a869-6c08557e869c", "title": "Deadpool", "year": 2016, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1431045", "genre": "Superhero", "franchise": "X-Men (Fox)"}, {"uuid": "2e737e74-71fe-432e-92e3-4ad067c891c8", "title": "American Pie Presents: Band Camp", "year": 2005, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0436058", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "2c41a188-b550-44be-bb6b-c0d1c9604744", "title": "Harry Potter and the Deathly Hallows: Part 2", "year": 2011, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt1201607", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "2b5e8976-9b03-4294-9583-1d5ef72452fc", "title": "John Wick: Chapter 2", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4425200", "genre": "Action & Adventure", "franchise": "John Wick"}, {"uuid": "2a960614-b23f-429a-b2f6-1967ccce5ec8", "title": "Lust Stories 2", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt27989067", "genre": "Drama", "franchise": null}, {"uuid": "2a266221-5fd8-469d-9bd9-e980f4028abc", "title": "Pride & Prejudice", "year": 2005, "bucket": "uk", "country": null, "fav": false, "watched": false, "imdb": "tt0414387", "genre": "Romance", "franchise": null}, {"uuid": "29f4e554-11c9-457a-8466-b2cd957d7e9a", "title": "Pokémon Detective Pikachu", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt5884052", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "28606409-f08c-4c8c-b29b-c27f65ea14be", "title": "No Strings Attached", "year": 2011, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1411238", "genre": "Romance", "franchise": null}, {"uuid": "27fa3d0c-a2cb-47f7-b23e-dda689eaeca5", "title": "Furious 7", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2820852", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "262784d6-cb45-4413-98a1-04161ce2b0e7", "title": "The Perfect Date", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt8201170", "genre": "Romance", "franchise": null}, {"uuid": "23cbb3d9-91e5-4f0c-9d23-db249edc7ba3", "title": "One Day", "year": 2011, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt1563738", "genre": "Romance", "franchise": null}, {"uuid": "22e5ea55-f522-415a-a870-66b3b4d3c4ae", "title": "Pirates of the Caribbean: Dead Men Tell No Tales", "year": 2017, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1790809", "genre": "Sci-Fi & Fantasy", "franchise": "Pirates of the Caribbean"}, {"uuid": "22888672-e486-4473-b8f5-1d5669129bf5", "title": "Shaft", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4463894", "genre": "Action & Adventure", "franchise": null}, {"uuid": "21ed5b4d-c852-472b-8754-d72cfbf4f91e", "title": "Spy", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt3079380", "genre": "Action & Adventure", "franchise": null}, {"uuid": "205d1feb-4b9b-4777-b5d1-6bd8445154f2", "title": "Dil Chahta Hai", "year": 2001, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0292490", "genre": "Drama", "franchise": null}, {"uuid": "1f0f3d13-b7e2-4842-b079-76d83b7e22d0", "title": "How to Train Your Dragon", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0892769", "genre": "Animation", "franchise": "How to Train Your Dragon"}, {"uuid": "1f074ca7-084b-4cfa-8550-176dd4668274", "title": "Kathal - A Jackfruit Mystery", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt18413766", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "1ebec9df-d05b-4bdf-88f9-d2cc257acd98", "title": "Spies in Disguise", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt5814534", "genre": "Animation", "franchise": null}, {"uuid": "1dea4512-dc40-478f-967e-4268b9cd150e", "title": "Pirates of the Caribbean: The Curse of the Black Pearl", "year": 2003, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0325980", "genre": "Sci-Fi & Fantasy", "franchise": "Pirates of the Caribbean"}, {"uuid": "1d3702a3-2863-408a-bfd8-5c8d15b5e623", "title": "Iron Man 3", "year": 2013, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1300854", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "1ce36979-7044-447c-894d-bbc2bad766fa", "title": "50 First Dates", "year": 2004, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0343660", "genre": "Romance", "franchise": null}, {"uuid": "1cc095b8-64b8-4709-9122-512d5e65ecb6", "title": "The Wolf of Wall Street", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0993846", "genre": "Biography", "franchise": null}, {"uuid": "1c01e072-71ac-4f26-853e-7c52b6634674", "title": "The Bounty Hunter", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1038919", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "1be8d227-5d39-4561-8dfa-7520b8c51d0f", "title": "Inception", "year": 2010, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1375666", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "1b797503-88d1-49f0-825a-70915c42cf5e", "title": "Transformers: Age of Extinction", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2109248", "genre": "Sci-Fi & Fantasy", "franchise": "Transformers"}, {"uuid": "1b521cc2-2d48-46c9-871d-ddfc99545504", "title": "Fast Five", "year": 2011, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1596343", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "19715abe-817e-424f-8caa-2d6f13165f2d", "title": "Iron Man", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0371746", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "195c53f3-f8ea-415b-b024-1acc3754d5b3", "title": "Satyameva Jayate", "year": 2018, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt8202612", "genre": "Action & Adventure", "franchise": null}, {"uuid": "1854e2b9-2c28-4999-aedc-4cb212c700f7", "title": "Doctor Strange in the Multiverse of Madness", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt9419884", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "14f33354-bc8d-498c-88c7-942e6d0bddee", "title": "Harry Potter and the Philosopher's Stone", "year": 2001, "bucket": "uk", "country": null, "fav": true, "watched": true, "imdb": "tt0241527", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "14c59b32-6c90-4617-b940-617358c6b6d6", "title": "2012", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1190080", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "1283ca83-4771-4355-9491-91553fe475cd", "title": "A Silent Voice", "year": 2017, "bucket": "intl", "country": "Japan", "fav": false, "watched": true, "imdb": "tt5323662", "genre": "Animation", "franchise": null}, {"uuid": "124adee5-7ef6-4cf5-b5ef-108bcba3cc86", "title": "Kingsman: The Secret Service", "year": 2015, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt2802144", "genre": "Action & Adventure", "franchise": null}, {"uuid": "1242f357-989f-47ed-8a3d-bb1c8b6aaf33", "title": "The Avengers", "year": 2012, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0848228", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "11bf414d-8d46-4ac0-81ff-06fb65451823", "title": "Spider-Man: Into the Spider-Verse", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4633694", "genre": "Superhero", "franchise": "Spider-Man (Raimi & Spider-Verse)"}, {"uuid": "11992369-0507-45bb-8d41-2ad22e2604b7", "title": "Captain Marvel", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4154664", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "11446b3a-e487-4e9f-8000-a9bed7a7aaac", "title": "your name.", "year": 2016, "bucket": "intl", "country": "Japan", "fav": true, "watched": true, "imdb": "tt5311514", "genre": "Animation", "franchise": null}, {"uuid": "1036214f-7a4e-4a1e-a751-188727a43370", "title": "Set It Up", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt5304992", "genre": "Romance", "franchise": null}, {"uuid": "0f45ca54-dc4f-42d5-a1cb-f98449a9d33d", "title": "That Awkward Moment", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1800246", "genre": "Romance", "franchise": null}, {"uuid": "0d60c737-7e36-4f17-97f0-84d8fcaea78a", "title": "A Simple Favor", "year": 2018, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt7040874", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "0d01855f-bea3-44b3-8e23-3fabc0705658", "title": "The Half Of It", "year": 2020, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt9683478", "genre": "Romance", "franchise": null}, {"uuid": "0c829817-6ca5-48d1-9a9f-c4265889df19", "title": "Badhaai Do", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt11934846", "genre": "Comedy", "franchise": null}, {"uuid": "0c7c7acc-d9c2-41b2-a855-42cf8c91a9e9", "title": "Harry Potter and the Half-Blood Prince", "year": 2009, "bucket": "uk", "country": null, "fav": false, "watched": true, "imdb": "tt0417741", "genre": "Sci-Fi & Fantasy", "franchise": "Wizarding World"}, {"uuid": "0c2f0abc-642b-4aad-bdc6-b2d2c43a3441", "title": "Before Sunset", "year": 2005, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0381681", "genre": "Romance", "franchise": "Before Trilogy"}, {"uuid": "0b056a34-716a-44f8-9615-4b9eccbf1bac", "title": "Materialists", "year": 2025, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt30253473", "genre": "Romance", "franchise": null}, {"uuid": "08c1f0a2-581f-476c-bbd8-643a7426635f", "title": "Avengers: Endgame", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt4154796", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "07e4d648-d396-44c2-ab20-c85053cba8e2", "title": "Made of Honor", "year": 2008, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt0866439", "genre": "Romance", "franchise": null}, {"uuid": "0777b22d-47bd-40b8-978c-d5ea984f0ec9", "title": "American Pie Presents: The Book of Love", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1407050", "genre": "Comedy", "franchise": "American Pie"}, {"uuid": "06df0578-e18d-478f-a0a0-1dd097044205", "title": "OMG 2", "year": 2023, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt15732324", "genre": "Comedy", "franchise": "OMG"}, {"uuid": "065f9a62-4259-49b8-b284-7e9bdc625bb8", "title": "Leap", "year": 2020, "bucket": "intl", "country": "China", "fav": false, "watched": true, "imdb": "tt8983164", "genre": "Animation", "franchise": null}, {"uuid": "06403db9-013b-4884-8ea8-93a189d169e7", "title": "Aladdin", "year": 2019, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt6139732", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "061ee82e-a679-4a9e-8e46-530bab1a4aeb", "title": "Jug Jugg Jeeyo", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt13449624", "genre": "Comedy", "franchise": null}, {"uuid": "061d029d-c94f-4776-935b-5917bd3dd64f", "title": "Dobaaraa", "year": 2022, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt14042066", "genre": "Thriller & Mystery", "franchise": null}, {"uuid": "05c91651-7a02-452f-b328-3a3fc9e28de8", "title": "Fast & Furious", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1013752", "genre": "Action & Adventure", "franchise": "Fast & Furious"}, {"uuid": "05807f03-e989-47e3-8494-7964df0a7f12", "title": "Thor: Love and Thunder", "year": 2022, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt10648342", "genre": "Superhero", "franchise": "Marvel Cinematic Universe"}, {"uuid": "041dd5fb-baa2-4a7d-a017-d004b605f700", "title": "The Lord of the Rings: The Return of the King", "year": 2003, "bucket": "intl", "country": "New Zealand", "fav": false, "watched": true, "imdb": "tt0167260", "genre": "Sci-Fi & Fantasy", "franchise": "The Lord of the Rings"}, {"uuid": "0396d2d6-5f2b-4fee-9fb3-135792ef09c6", "title": "The Hunger Games: Mockingjay - Part 1", "year": 2014, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1951265", "genre": "Sci-Fi & Fantasy", "franchise": "The Hunger Games"}, {"uuid": "0247115f-7654-4e6d-a108-23fd55bf6232", "title": "Barbie", "year": 2023, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1517268", "genre": "Comedy", "franchise": null}, {"uuid": "01e8778a-b550-435c-aeaa-5a3ff0cc1083", "title": "The Ugly Truth", "year": 2009, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt1142988", "genre": "Romance", "franchise": null}, {"uuid": "01d4581e-5764-4597-aad9-46fadc47ae62", "title": "The Batman", "year": 2022, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt1877830", "genre": "Superhero", "franchise": "Batman (Nolan & Reeves)"}, {"uuid": "0146c845-5ee1-4745-90e0-540068d67688", "title": "Hera Pheri", "year": 2000, "bucket": "bollywood", "country": null, "fav": false, "watched": true, "imdb": "tt0242519", "genre": "Comedy", "franchise": "Hera Pheri"}, {"uuid": "0146a63d-894b-439c-9f7f-949061b15e50", "title": "Jolly LLB", "year": 2013, "bucket": "bollywood", "country": null, "fav": true, "watched": true, "imdb": "tt2621000", "genre": "Comedy", "franchise": "Jolly LLB"}, {"uuid": "a7f3c842-9b15-4e2d-b8a1-5f6e9d3c4e7a", "title": "Project Hail Mary", "year": 2026, "bucket": "usa", "country": null, "fav": true, "watched": true, "imdb": "tt12042730", "genre": "Sci-Fi & Fantasy", "franchise": null}, {"uuid": "b3e8f571-2a9c-4d6b-9e74-1c8a5f4b7d92", "title": "Superman", "year": 2025, "bucket": "usa", "country": null, "fav": false, "watched": true, "imdb": "tt5950044", "genre": "Superhero", "franchise": "DC Universe"}];
+
+// ── Persistent local state ─────────────────────────────────────
+// We store two kinds of user state in localStorage, both keyed so they
+// survive page reloads and are portable via export/import:
+//   1. favOverrides  : uuid → bool, per-film favorite overrides
+//   2. userAddedFilms: array of full film objects the user added that
+//                       aren't in the baked-in library.
+const FAV_KEY = 'film-ledger-fav-overrides-v1';
+const ADDED_KEY = 'film-ledger-user-added-v1';
+
+function safeLoad(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch { return fallback; }
+}
+function safeSave(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+}
+
+const favOverrides = safeLoad(FAV_KEY, {});
+const userAddedFilms = safeLoad(ADDED_KEY, []);
+
+// Merge user-added films into MOVIES (skip any whose uuid already exists).
+(() => {
+  const existing = new Set(MOVIES.map(m => m.uuid));
+  for (const f of userAddedFilms) {
+    if (f && f.uuid && !existing.has(f.uuid)) {
+      MOVIES.push(f);
+      existing.add(f.uuid);
+    }
+  }
+})();
+
+// Apply fav overrides on top.
+for (const m of MOVIES) {
+  if (m.uuid && Object.prototype.hasOwnProperty.call(favOverrides, m.uuid)) {
+    m.fav = !!favOverrides[m.uuid];
+  }
+}
+
+function saveFavOverrides(obj) { safeSave(FAV_KEY, obj); }
+function saveUserAdded()       { safeSave(ADDED_KEY, userAddedFilms); }
+
+function toggleFavorite(uuid) {
+  const m = MOVIES.find(x => x.uuid === uuid);
+  if (!m) return;
+  m.fav = !m.fav;
+  favOverrides[uuid] = m.fav;
+  saveFavOverrides(favOverrides);
+}
+
+const REGIONS = [
+  { id: 'all',       label: 'All',               match: () => true },
+  { id: 'usa',       label: 'Hollywood (USA)',   match: m => m.bucket === 'usa' },
+  { id: 'bollywood', label: 'Bollywood',         match: m => m.bucket === 'bollywood' },
+  { id: 'uk',        label: 'British Cinema',    match: m => m.bucket === 'uk' },
+  { id: 'intl',      label: 'International',     match: m => m.bucket === 'intl' },
+];
+
+// Genre view: one "All Genres" tab that shows a card grid, like franchises.
+const GENRES = [
+  { id: 'all', label: 'All Genres', match: () => true },
+];
+
+// Franchise view: just two tabs — all franchise cards, or standalone films.
+const FRANCHISES = [
+  { id: 'all',  label: 'All Franchises', match: m => !!m.franchise },
+  { id: 'solo', label: 'Standalone',     match: m => !m.franchise },
+];
+
+let viewMode = 'region';         // 'region' | 'genre' | 'franchise'
+let activeRegion = 'all';
+let activeGenre  = 'all';
+let activeFranchise = 'all';
+let activeFilter = 'all';
+let query = '';
+
+// ── masthead date ─────────────────────────────────────────────
+const now = new Date();
+document.getElementById('today').textContent = now.toLocaleDateString('en-GB', {
+  weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+});
+
+// ── stats ─────────────────────────────────────────────────────
+function renderStats() {
+  const total = MOVIES.length;
+  const watched = MOVIES.filter(m => m.watched).length;
+  const favs = MOVIES.filter(m => m.fav).length;
+  const unwatched = total - watched;
+  const el = document.getElementById('stats');
+  el.innerHTML = `
+    <div class="stat"><div class="stat-num">${total}</div><div class="stat-label">Films Cataloged</div></div>
+    <div class="stat"><div class="stat-num">${watched}</div><div class="stat-label">Watched</div></div>
+    <div class="stat"><div class="stat-num"><em>${favs}</em></div><div class="stat-label">Favorites</div></div>
+    <div class="stat"><div class="stat-num">${unwatched}</div><div class="stat-label">Unwatched</div></div>
+  `;
+}
+
+// ── tabs ──────────────────────────────────────────────────────
+function currentTabSet() {
+  if (viewMode === 'region')    return REGIONS;
+  if (viewMode === 'genre')     return GENRES;
+  return FRANCHISES;
+}
+function currentActive() {
+  if (viewMode === 'region')    return activeRegion;
+  if (viewMode === 'genre')     return activeGenre;
+  return activeFranchise;
+}
+function setActive(id) {
+  if (viewMode === 'region')    { activeRegion = id; return; }
+  if (viewMode === 'genre')     { activeGenre = id; return; }
+  activeFranchise = id;
+}
+
+function renderTabs() {
+  const set = currentTabSet();
+  const active = currentActive();
+  const el = document.getElementById('tabs');
+  if (set.length <= 1) {
+    el.innerHTML = '';
+    el.style.display = 'none';
+    return;
+  }
+  el.style.display = '';
+  el.innerHTML = set.map(b => {
+    const n = MOVIES.filter(b.match).length;
+    return `<button class="tab ${b.id===active?'active':''}" data-id="${b.id}">${b.label}<span class="count">${n}</span></button>`;
+  }).join('');
+  el.querySelectorAll('.tab').forEach(t => {
+    t.addEventListener('click', () => { setActive(t.dataset.id); renderTabs(); renderList(); });
+  });
+}
+
+// ── list ──────────────────────────────────────────────────────
+function currentFilter() {
+  const set = currentTabSet();
+  return set.find(b => b.id === currentActive()) || set[0];
+}
+
+function passesFilter(m) {
+  if (activeFilter === 'fav' && !m.fav) return false;
+  if (activeFilter === 'unwatched' && m.watched) return false;
+  if (query && !m.title.toLowerCase().includes(query)) return false;
+  return true;
+}
+
+function renderList() {
+  const filter = currentFilter();
+  const items = MOVIES.filter(filter.match).filter(passesFilter);
+
+  const modeLabel = viewMode === 'region' ? 'Region' : (viewMode === 'genre' ? 'Genre' : 'Franchise');
+  document.getElementById('meta-text').textContent =
+    `Showing ${items.length} ${items.length === 1 ? 'film' : 'films'}` +
+    (filter.id !== 'all' ? ` · ${modeLabel}: ${filter.label}` : (viewMode === 'franchise' ? ` · ${modeLabel}: All` : '')) +
+    (query ? ` · matching "${query}"` : '');
+
+  const grid = document.getElementById('grid');
+  if (items.length === 0) {
+    grid.innerHTML = `<div class="empty">No films match the current filter.</div>`;
+    return;
+  }
+
+  // Card-grid views: By Franchise → All, and By Genre → All
+  const showFranchiseCards = (viewMode === 'franchise' && activeFranchise === 'all');
+  const showGenreCards     = (viewMode === 'genre'     && activeGenre === 'all');
+  if (showFranchiseCards || showGenreCards) {
+    const groupKey = showFranchiseCards ? 'franchise' : 'genre';
+    const groups = {};
+    for (const m of items) {
+      const k = m[groupKey];
+      if (!k) continue;
+      (groups[k] ||= []).push(m);
+    }
+
+    // Total counts across all MOVIES (not filtered) — keeps ordering stable
+    const totals = {};
+    for (const m of MOVIES) {
+      const k = m[groupKey];
+      if (k) totals[k] = (totals[k] || 0) + 1;
+    }
+    const ordered = Object.keys(groups).sort((a, b) => totals[b] - totals[a] || a.localeCompare(b));
+
+    grid.innerHTML = `<div class="fr-grid">` + ordered.map(key => {
+      const list = groups[key].slice().sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+      const favs = list.filter(m => m.fav).length;
+      const unwatched = list.filter(m => !m.watched).length;
+      const yearSpan = list[0].year === list[list.length-1].year
+        ? list[0].year
+        : `${list[0].year}–${list[list.length-1].year}`;
+
+      // Secondary tags differ by view
+      let tag1 = '', tag2 = '';
+      if (showFranchiseCards) {
+        const gc = {};
+        for (const m of list) if (m.genre) gc[m.genre] = (gc[m.genre] || 0) + 1;
+        const topGenre = Object.keys(gc).sort((a, b) => gc[b] - gc[a])[0] || '';
+        const rc = {};
+        for (const m of list) rc[m.bucket] = (rc[m.bucket] || 0) + 1;
+        const topRegion = Object.keys(rc).sort((a, b) => rc[b] - rc[a])[0];
+        const regionLabel = {usa:'USA', uk:'UK', bollywood:'Bollywood', intl:'Intl'}[topRegion] || '';
+        if (topGenre) tag1 = `<span class="fr-tag">${escapeHtml(topGenre)}</span>`;
+        if (regionLabel) tag2 = `<span class="fr-tag fr-tag-alt">${regionLabel}</span>`;
+      } else {
+        // Genre card: show top region and whether franchise-heavy
+        const rc = {};
+        for (const m of list) rc[m.bucket] = (rc[m.bucket] || 0) + 1;
+        const topRegion = Object.keys(rc).sort((a, b) => rc[b] - rc[a])[0];
+        const regionLabel = {usa:'USA', uk:'UK', bollywood:'Bollywood', intl:'Intl'}[topRegion] || '';
+        const inFranchise = list.filter(m => m.franchise).length;
+        if (regionLabel) tag1 = `<span class="fr-tag">${regionLabel}</span>`;
+        if (inFranchise) tag2 = `<span class="fr-tag fr-tag-alt">${inFranchise} series</span>`;
+      }
+
+      const statBits = [];
+      if (favs) statBits.push(`<span class="fr-fav">♥ ${favs}</span>`);
+      if (unwatched) statBits.push(`<span class="fr-un">${unwatched} unwatched</span>`);
+
+      return `
+        <article class="fr-card">
+          <header class="fr-card-head">
+            <div class="fr-top">
+              <span class="fr-count">${list.length}</span>
+              <span class="fr-tags">${tag1}${tag2}</span>
+            </div>
+            <h3 class="fr-title">${escapeHtml(key)}</h3>
+            <div class="fr-meta">
+              <span class="fr-years">${yearSpan}</span>
+              ${statBits.length ? `<span class="fr-stats">${statBits.join(' · ')}</span>` : ''}
+            </div>
+          </header>
+          <ul class="fr-films">
+            ${list.map(m => {
+              const linkTitle = m.imdb
+                ? `<a href="https://www.imdb.com/title/${m.imdb}" target="_blank" rel="noopener">${escapeHtml(m.title)}</a>`
+                : escapeHtml(m.title);
+              return `
+                <li class="fr-film ${m.watched ? '' : 'unwatched-row'}">
+                  <span class="fr-year">${m.year}</span>
+                  <span class="fr-name">${linkTitle}</span>
+                  <button class="fav-btn ${m.fav ? 'on' : ''}" data-uuid="${m.uuid}" title="Toggle favorite" aria-label="Toggle favorite">${m.fav ? '♥' : '♡'}</button>
+                </li>
+              `;
+            }).join('')}
+          </ul>
+        </article>
+      `;
+    }).join('') + `</div>`;
+    attachCardToggles();
+    return;
+  }
+
+  // All other views: group by decade
+  items.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+  const byDecade = {};
+  for (const m of items) {
+    const d = Math.floor(m.year / 10) * 10;
+    (byDecade[d] ||= []).push(m);
+  }
+  const decades = Object.keys(byDecade).sort((a, b) => +a - +b);
+  grid.innerHTML = decades.map(d => {
+    const list = byDecade[d];
+    return `
+      <section>
+        <div class="decade">
+          <span class="decade-chevron">▾</span>
+          <span class="decade-label"><em>${d}</em>s</span>
+          <span class="decade-rule"></span>
+          <span class="decade-count">${list.length} ${list.length === 1 ? 'film' : 'films'}</span>
+        </div>
+        <ul class="films">
+          ${list.map(filmRow).join('')}
+        </ul>
+      </section>
+    `;
+  }).join('');
+  attachToggles();
+}
+
+function attachToggles() {
+  document.querySelectorAll('#grid section .decade').forEach(h => {
+    h.addEventListener('click', () => {
+      h.parentElement.classList.toggle('collapsed');
+    });
+  });
+}
+
+function attachCardToggles() {
+  document.querySelectorAll('#grid .fr-card .fr-card-head').forEach(h => {
+    h.addEventListener('click', () => {
+      h.parentElement.classList.toggle('open');
+    });
+  });
+}
+
+function filmRow(m) {
+  const title = m.imdb
+    ? `<a href="https://www.imdb.com/title/${m.imdb}" target="_blank" rel="noopener">${escapeHtml(m.title)}</a>`
+    : escapeHtml(m.title);
+  const bits = [];
+  // Contextual tag depending on view mode
+  if (viewMode === 'region' && m.genre) {
+    bits.push(`<span class="tagchip">${escapeHtml(m.genre)}</span>`);
+  } else if (viewMode === 'genre') {
+    const regionLabel = {usa:'USA', uk:'UK', bollywood:'Bollywood', intl:'Intl'}[m.bucket] || '';
+    if (regionLabel) bits.push(`<span class="tagchip">${regionLabel}</span>`);
+  } else if (viewMode === 'franchise' && m.genre) {
+    // In franchise view, filmRow is only called for specific franchise tabs
+    // and the Standalone tab — the "All" tab uses the card grid instead.
+    bits.push(`<span class="tagchip">${escapeHtml(m.genre)}</span>`);
+  }
+  if (m.country) bits.push(`<span class="country">${m.country}</span>`);
+  if (!m.watched) bits.push(`<span class="unwatched">unwatched</span>`);
+  return `
+    <li class="film ${m.watched ? '' : 'unwatched-row'}">
+      <span class="film-year">${m.year}</span>
+      <span class="film-title">${title}</span>
+      <span class="film-meta">${bits.join(' ')}</span>
+      <button class="fav-btn ${m.fav ? 'on' : ''}" data-uuid="${m.uuid}" title="Toggle favorite" aria-label="Toggle favorite">${m.fav ? '♥' : '♡'}</button>
+    </li>
+  `;
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+// ── wire up view switch ───────────────────────────────────────
+document.querySelectorAll('.vs').forEach(v => {
+  v.addEventListener('click', () => {
+    document.querySelectorAll('.vs').forEach(x => x.classList.remove('on'));
+    v.classList.add('on');
+    viewMode = v.dataset.view;
+    renderTabs();
+    renderList();
+  });
+});
+
+// ── wire up filters ───────────────────────────────────────────
+document.querySelectorAll('.chip').forEach(c => {
+  c.addEventListener('click', () => {
+    document.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
+    c.classList.add('on');
+    activeFilter = c.dataset.filter;
+    renderList();
+  });
+});
+document.getElementById('q').addEventListener('input', e => {
+  query = e.target.value.toLowerCase().trim();
+  renderList();
+});
+
+// Delegated favorite toggle — works for both decade rows and card film rows
+document.getElementById('grid').addEventListener('click', e => {
+  const btn = e.target.closest('.fav-btn');
+  if (!btn) return;
+  e.stopPropagation();                // don't collapse the card
+  e.preventDefault();
+  const uuid = btn.dataset.uuid;
+  toggleFavorite(uuid);
+  const nowFav = btn.classList.toggle('on');
+  btn.textContent = nowFav ? '♥' : '♡';
+  // Refresh stats and, if the Favorites filter is active, the list
+  renderStats();
+  if (activeFilter === 'fav') renderList();
+  // Card headers show fav counts — refresh them if we're in a card view.
+  if ((viewMode === 'franchise' && activeFranchise === 'all') ||
+      (viewMode === 'genre' && activeGenre === 'all')) {
+    updateCardStats();
+  }
+});
+
+// Lightweight card stat refresh without re-rendering film lists
+// (so open cards stay open).
+function updateCardStats() {
+  const groupKey = viewMode === 'franchise' ? 'franchise' : 'genre';
+  document.querySelectorAll('#grid .fr-card').forEach(card => {
+    const titleEl = card.querySelector('.fr-title');
+    if (!titleEl) return;
+    const key = titleEl.textContent;
+    const list = MOVIES.filter(m => m[groupKey] === key);
+    const favs = list.filter(m => m.fav).length;
+    const unwatched = list.filter(m => !m.watched).length;
+    const statBits = [];
+    if (favs) statBits.push(`<span class="fr-fav">♥ ${favs}</span>`);
+    if (unwatched) statBits.push(`<span class="fr-un">${unwatched} unwatched</span>`);
+    const statsEl = card.querySelector('.fr-stats');
+    if (statsEl) statsEl.innerHTML = statBits.join(' · ');
+    else if (statBits.length) {
+      const meta = card.querySelector('.fr-meta');
+      if (meta) meta.insertAdjacentHTML('beforeend', `<span class="fr-stats">${statBits.join(' · ')}</span>`);
+    }
+  });
+}
+
+document.getElementById('expand-all').addEventListener('click', () => {
+  document.querySelectorAll('#grid section').forEach(s => s.classList.remove('collapsed'));
+  document.querySelectorAll('#grid .fr-card').forEach(s => s.classList.add('open'));
+});
+document.getElementById('collapse-all').addEventListener('click', () => {
+  document.querySelectorAll('#grid section').forEach(s => s.classList.add('collapsed'));
+  document.querySelectorAll('#grid .fr-card').forEach(s => s.classList.remove('open'));
+});
+
+// ── Export / Import favorites ─────────────────────────────────
+document.getElementById('export-favs').addEventListener('click', () => {
+  // Export the effective favorites as an uuid→title map, so the file is
+  // both human-readable and robust if the library shape changes later.
+  const favs = MOVIES.filter(m => m.fav).map(m => ({
+    uuid: m.uuid, title: m.title, year: m.year,
+  }));
+  const payload = {
+    exportedAt: new Date().toISOString(),
+    count: favs.length,
+    favorites: favs,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `film-ledger-favorites-${new Date().toISOString().slice(0,10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+
+document.getElementById('import-favs').addEventListener('click', () => {
+  document.getElementById('import-file').click();
+});
+document.getElementById('import-file').addEventListener('change', async e => {
+  const file = e.target.files && e.target.files[0];
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const data = JSON.parse(text);
+    const list = Array.isArray(data) ? data : (data.favorites || []);
+    if (!Array.isArray(list)) throw new Error('No favorites array found');
+
+    // Build a set of favorited uuids from the import
+    const importedUuids = new Set();
+    for (const entry of list) {
+      const u = typeof entry === 'string' ? entry : entry && entry.uuid;
+      if (u) importedUuids.add(u);
+    }
+
+    // Apply: every film in the library becomes favorited iff in the set.
+    // This fully replaces prior local state, which is usually what people want
+    // when they import a curated list.
+    const confirmMsg = `Import ${importedUuids.size} favorite(s)? This will replace your current favorites in this browser.`;
+    if (!confirm(confirmMsg)) { e.target.value = ''; return; }
+
+    for (const m of MOVIES) {
+      m.fav = importedUuids.has(m.uuid);
+      favOverrides[m.uuid] = m.fav;
+    }
+    saveFavOverrides(favOverrides);
+    renderStats();
+    renderList();
+  } catch (err) {
+    alert('Could not import favorites: ' + err.message);
+  } finally {
+    e.target.value = '';
+  }
+});
+
+// ── Full data export / import ─────────────────────────────────
+function downloadBlob(content, mime, filename) {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+document.getElementById('export-json').addEventListener('click', () => {
+  const payload = {
+    exportedAt: new Date().toISOString(),
+    source: 'Film Ledger — Tanmay Kulkarni',
+    count: MOVIES.length,
+    films: MOVIES.map(m => ({
+      uuid: m.uuid,
+      title: m.title,
+      year: m.year,
+      region: m.bucket,              // usa | uk | bollywood | intl
+      country: m.country || null,
+      genre: m.genre || null,
+      franchise: m.franchise || null,
+      isFavorite: !!m.fav,
+      isWatched: !!m.watched,
+      imdbId: m.imdb || null,
+    })),
+  };
+  const stamp = new Date().toISOString().slice(0,10);
+  downloadBlob(JSON.stringify(payload, null, 2), 'application/json', `film-ledger-${stamp}.json`);
+});
+
+document.getElementById('export-csv').addEventListener('click', () => {
+  const headers = ['uuid','title','year','region','country','genre','franchise','isFavorite','isWatched','imdbId'];
+  const csvEscape = v => {
+    if (v === null || v === undefined) return '';
+    const s = String(v);
+    // Quote if contains comma, quote, or newline; double-up any inner quotes
+    return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  };
+  const regionName = { usa: 'Hollywood (USA)', uk: 'British Cinema (UK)', bollywood: 'Bollywood', intl: 'International' };
+  const rows = MOVIES.map(m => [
+    m.uuid,
+    m.title,
+    m.year,
+    regionName[m.bucket] || m.bucket,
+    m.country || '',
+    m.genre || '',
+    m.franchise || '',
+    m.fav ? 'true' : 'false',
+    m.watched ? 'true' : 'false',
+    m.imdb || '',
+  ].map(csvEscape).join(','));
+  // BOM so Excel opens UTF-8 cleanly
+  const csv = '\ufeff' + headers.join(',') + '\r\n' + rows.join('\r\n') + '\r\n';
+  const stamp = new Date().toISOString().slice(0,10);
+  downloadBlob(csv, 'text/csv;charset=utf-8', `film-ledger-${stamp}.csv`);
+});
+
+document.getElementById('import-json').addEventListener('click', () => {
+  document.getElementById('import-json-file').click();
+});
+document.getElementById('import-json-file').addEventListener('change', async e => {
+  const file = e.target.files && e.target.files[0];
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const list = parseImportFile(file.name, text);
+    if (!Array.isArray(list) || list.length === 0) throw new Error('No films found in file');
+
+    // Detect whether this is a full-data export or a favorites-only file.
+    const firstKeys = Object.keys(list[0] || {});
+    const isFullExport = firstKeys.includes('isFavorite') || firstKeys.includes('isWatched') ||
+                         firstKeys.includes('region') || firstKeys.includes('genre');
+
+    if (!isFullExport) {
+      // Favorites-only file: ask once, then replace favorite state.
+      const favSet = new Set();
+      for (const entry of list) {
+        const u = typeof entry === 'string' ? entry : entry && entry.uuid;
+        if (u) favSet.add(u);
+      }
+      if (!confirm(`Import ${favSet.size} favorite(s)? Existing favorites will be replaced.`)) {
+        e.target.value = ''; return;
+      }
+      for (const m of MOVIES) {
+        m.fav = favSet.has(m.uuid);
+        favOverrides[m.uuid] = m.fav;
+      }
+      saveFavOverrides(favOverrides);
+      renderStats(); renderList();
+      return;
+    }
+
+    // Full-data import: ask for Merge vs Replace.
+    // confirm() only supports yes/no, so we phrase it as "merge = OK, replace = Cancel"
+    // then follow up with a second prompt for replace confirmation.
+    const mergeChoice = confirm(
+      `Import ${list.length} film(s) from file.\n\n` +
+      `• OK = MERGE (recommended): add any new films, apply favorite hearts from the file ` +
+      `in addition to your current ones. Nothing is un-favorited.\n\n` +
+      `• Cancel = switch to REPLACE mode (exact match to file).`
+    );
+
+    let mode;
+    if (mergeChoice) {
+      mode = 'merge';
+    } else {
+      if (!confirm('REPLACE mode: your current favorites will be overwritten to exactly match the imported file. New films in the file will be added. Continue?')) {
+        e.target.value = ''; return;
+      }
+      mode = 'replace';
+    }
+
+    const result = applyFullImport(list, mode);
+
+    saveFavOverrides(favOverrides);
+    saveUserAdded();
+    renderStats();
+    renderTabs();
+    renderList();
+
+    const parts = [];
+    if (result.added)    parts.push(`${result.added} new film${result.added===1?'':'s'} added`);
+    if (result.favOn)    parts.push(`${result.favOn} favorite${result.favOn===1?'':'s'} set`);
+    if (result.favOff)   parts.push(`${result.favOff} favorite${result.favOff===1?'':'s'} cleared`);
+    if (result.unchanged) parts.push(`${result.unchanged} unchanged`);
+    alert(`Import complete (${mode}).\n` + (parts.length ? parts.join(', ') + '.' : 'No changes.'));
+  } catch (err) {
+    alert('Could not import data: ' + err.message);
+  } finally {
+    e.target.value = '';
+  }
+});
+
+// Accept .json (full or favorites), or .csv (full-data format).
+function parseImportFile(filename, text) {
+  const lower = (filename || '').toLowerCase();
+  if (lower.endsWith('.csv')) return parseCsv(text);
+  const data = JSON.parse(text);
+  return Array.isArray(data) ? data : (data.films || data.favorites || []);
+}
+
+// Minimal CSV parser that handles quoted fields with embedded commas, quotes
+// (escaped as "") and newlines. Assumes the first row is a header.
+function parseCsv(text) {
+  // Strip BOM
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const rows = [];
+  let row = [];
+  let field = '';
+  let inQuotes = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inQuotes) {
+      if (c === '"') {
+        if (text[i+1] === '"') { field += '"'; i++; }
+        else { inQuotes = false; }
+      } else { field += c; }
+    } else {
+      if (c === '"') { inQuotes = true; }
+      else if (c === ',') { row.push(field); field = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i+1] === '\n') i++;
+        row.push(field); field = '';
+        if (row.length > 1 || row[0] !== '') rows.push(row);
+        row = [];
+      } else { field += c; }
+    }
+  }
+  if (field.length || row.length) { row.push(field); rows.push(row); }
+  if (rows.length < 2) return [];
+  const headers = rows[0].map(h => h.trim());
+  const toBool = v => /^(true|yes|1)$/i.test(String(v).trim());
+  return rows.slice(1).filter(r => r.some(v => v !== '')).map(r => {
+    const obj = {};
+    headers.forEach((h, idx) => { obj[h] = r[idx] !== undefined ? r[idx] : ''; });
+    // Normalize types to match JSON shape
+    if ('year' in obj) obj.year = parseInt(obj.year, 10) || obj.year;
+    if ('isFavorite' in obj) obj.isFavorite = toBool(obj.isFavorite);
+    if ('isWatched' in obj)  obj.isWatched  = toBool(obj.isWatched);
+    // Region back to internal slug if CSV used the pretty label
+    if ('region' in obj) obj.region = regionSlug(obj.region);
+    return obj;
+  });
+}
+
+function regionSlug(val) {
+  const s = String(val || '').toLowerCase();
+  if (s.includes('usa') || s.includes('hollywood')) return 'usa';
+  if (s.includes('british') || s === 'uk' || s.includes('united kingdom')) return 'uk';
+  if (s.includes('bollywood') || s.includes('hindi')) return 'bollywood';
+  if (s.includes('international') || s === 'intl') return 'intl';
+  return s || 'usa';
+}
+
+// Apply an imported list of full-shape film records.
+// Returns { added, favOn, favOff, unchanged }.
+function applyFullImport(list, mode) {
+  const byUuid = new Map();
+  for (const f of list) if (f && f.uuid) byUuid.set(f.uuid, f);
+
+  let added = 0, favOn = 0, favOff = 0, unchanged = 0;
+
+  // 1. For every existing film, sync favorite per mode.
+  for (const m of MOVIES) {
+    const src = byUuid.get(m.uuid);
+    if (!src) {
+      if (mode === 'replace' && m.fav) {
+        // Replace mode: films absent from the file shouldn't stay favorited.
+        m.fav = false;
+        favOverrides[m.uuid] = false;
+        favOff++;
+      }
+      continue;
+    }
+    const wantFav = !!src.isFavorite;
+    if (mode === 'merge') {
+      if (wantFav && !m.fav) { m.fav = true; favOverrides[m.uuid] = true; favOn++; }
+      else { unchanged++; }
+    } else { // replace
+      if (wantFav !== m.fav) {
+        m.fav = wantFav;
+        favOverrides[m.uuid] = wantFav;
+        if (wantFav) favOn++; else favOff++;
+      } else { unchanged++; }
+    }
+  }
+
+  // 2. Add any new films not in MOVIES.
+  const existing = new Set(MOVIES.map(m => m.uuid));
+  for (const [uuid, src] of byUuid) {
+    if (existing.has(uuid)) continue;
+    const newFilm = coerceImportedFilm(src);
+    if (!newFilm) continue;
+    MOVIES.push(newFilm);
+    userAddedFilms.push(newFilm);
+    if (newFilm.fav) favOverrides[uuid] = true;
+    added++;
+  }
+
+  return { added, favOn, favOff, unchanged };
+}
+
+// Convert an imported film object into the internal MOVIES shape.
+function coerceImportedFilm(src) {
+  if (!src || !src.uuid || !src.title) return null;
+  return {
+    uuid: src.uuid,
+    title: String(src.title),
+    year: parseInt(src.year, 10) || 0,
+    bucket: regionSlug(src.region || src.bucket || 'usa'),
+    country: src.country || null,
+    genre: src.genre || null,
+    franchise: src.franchise || null,
+    fav: !!(src.isFavorite ?? src.fav),
+    watched: src.isWatched === undefined ? (src.watched !== false) : !!src.isWatched,
+    imdb: src.imdbId || src.imdb || null,
+  };
+}
+
+// ── boot ──────────────────────────────────────────────────────
+renderStats();
+renderTabs();
+renderList();
+</script>
+</body>
+</html>
