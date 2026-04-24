@@ -664,6 +664,8 @@
         <button class="meta-btn" id="export-favs">Export</button>
         <span class="meta-sep">·</span>
         <button class="meta-btn" id="import-favs">Import</button>
+        <span class="meta-sep">·</span>
+        <button class="meta-btn" id="reset-favs">Reset</button>
       </span>
       <span class="footer-group">
         <span class="footer-group-label">Full library:</span>
@@ -701,8 +703,35 @@ function safeSave(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
 }
 
-const favOverrides = safeLoad(FAV_KEY, {});
+let favOverrides = safeLoad(FAV_KEY, {});
 const userAddedFilms = safeLoad(ADDED_KEY, []);
+
+// One-time sanitization: older builds could persist bogus overrides
+// (e.g. everything flipped to true) that made every film look favorited.
+// On first load after this patch, audit existing overrides and wipe them
+// if they look suspicious, then mark sanitization as done so this only
+// runs once per browser.
+const SANITIZE_KEY = 'film-ledger-fav-sanitized-v1';
+(() => {
+  if (localStorage.getItem(SANITIZE_KEY)) return;
+  try {
+    const vals = Object.values(favOverrides);
+    const total = vals.length;
+    // Heuristic: if a user has overrides on 80%+ of the library, OR 95%+ of
+    // their overrides are all `true`, something's gone wrong (real usage
+    // patterns have a small, mixed set of overrides).
+    const trueCount = vals.filter(Boolean).length;
+    const libSize = MOVIES.length || 1;
+    const looksBogus =
+      (total >= libSize * 0.8) ||
+      (total >= 30 && trueCount / total >= 0.95);
+    if (looksBogus) {
+      favOverrides = {};
+      safeSave(FAV_KEY, favOverrides);
+    }
+  } catch {}
+  localStorage.setItem(SANITIZE_KEY, '1');
+})();
 
 // Merge user-added films into MOVIES (skip any whose uuid already exists).
 (() => {
@@ -714,6 +743,14 @@ const userAddedFilms = safeLoad(ADDED_KEY, []);
     }
   }
 })();
+
+// Snapshot the baked-in default favorite values (plus any user-added films'
+// declared fav) BEFORE overrides are applied. This lets "Reset" restore the
+// library to its pristine state without needing a page reload.
+const DEFAULT_FAVS = {};
+for (const m of MOVIES) {
+  if (m.uuid) DEFAULT_FAVS[m.uuid] = !!m.fav;
+}
 
 // Apply fav overrides on top.
 for (const m of MOVIES) {
@@ -1146,6 +1183,33 @@ document.getElementById('import-file').addEventListener('change', async e => {
   } finally {
     e.target.value = '';
   }
+});
+
+// Reset favorites to the baked-in defaults. Wipes all user toggles and
+// any imported favorite state, but leaves user-added films alone.
+document.getElementById('reset-favs').addEventListener('click', () => {
+  if (!confirm(
+    'Reset favorites to defaults?\n\n' +
+    'This will clear all your favorite toggles in this browser and restore ' +
+    'the original set of favorites that ships with the page. ' +
+    'User-added films are not affected.'
+  )) return;
+
+  // Clear persisted overrides.
+  for (const k of Object.keys(favOverrides)) delete favOverrides[k];
+  saveFavOverrides(favOverrides);
+
+  // Restore each film's fav flag to its default.
+  for (const m of MOVIES) {
+    if (m.uuid && Object.prototype.hasOwnProperty.call(DEFAULT_FAVS, m.uuid)) {
+      m.fav = DEFAULT_FAVS[m.uuid];
+    } else {
+      // User-added films without a baked default: leave as-is.
+    }
+  }
+
+  renderStats();
+  renderList();
 });
 
 // ── Full data export / import ─────────────────────────────────
