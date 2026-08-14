@@ -1,0 +1,236 @@
+# Hollywood Movies (USA)
+
+**Total:** 215 movies · **Favorites:** 21 · **Unwatched:** 1
+
+_Sorted by release year (oldest first)._
+
+
+## 1980s
+
+- Back to the Future (1985) ♥ · rewatched 1×
+- Back to the Future Part II (1989) ♥
+- Dead Poets Society (1989)
+
+## 1990s
+
+- Before Sunrise (1995)
+- Clueless (1995)
+- Mission: Impossible (1996)
+- Donnie Brasco (1997)
+- Good Will Hunting (1997)
+- Fight Club (1999)
+- Star Wars: Episode I – The Phantom Menace (1999) · rewatched 2×
+- The Matrix (1999)
+
+## 2000s
+
+- American Pie (2000)
+- Miss Congeniality (2000)
+- X-Men (2000)
+- American Pie 2 (2001)
+- Memento (2001)
+- The Fast and the Furious (2001)
+- Catch Me If You Can (2002) ♥
+- Ocean's Eleven (2002)
+- Spider-Man (2002)
+- Star Wars: Episode II – Attack of the Clones (2002) · rewatched 2×
+- Two Weeks Notice (2002)
+- 2 Fast 2 Furious (2003)
+- American Wedding (2003)
+- Pirates of the Caribbean: The Curse of the Black Pearl (2003)
+- The Matrix Reloaded (2003)
+- The Matrix Revolutions (2003)
+- X2 (2003)
+- 50 First Dates (2004)
+- Ocean's Twelve (2004)
+- Spider-Man 2 (2004)
+- The Incredibles (2004)
+- American Pie Presents: Band Camp (2005)
+- Batman Begins (2005) · rewatched 1×
+- Before Sunset (2005)
+- Constantine (2005)
+- Just Like Heaven (2005) ♥
+- Star Wars: Episode III – Revenge of the Sith (2005) ♥ · rewatched 2×
+- American Pie Presents: The Naked Mile (2006)
+- Mission: Impossible III (2006)
+- Pirates of the Caribbean: Dead Man's Chest (2006)
+- The Fast and the Furious: Tokyo Drift (2006)
+- X-Men: The Last Stand (2006)
+- Ocean's Thirteen (2007)
+- Pirates of the Caribbean: At World's End (2007)
+- Transformers (2007)
+- Zodiac (2007)
+- American Pie Presents: Beta House (2008)
+- Get Smart (2008)
+- Iron Man (2008)
+- Made of Honor (2008)
+- The Dark Knight (2008) · rewatched 1×
+- Twilight (2008)
+- 17 Again (2009)
+- 2012 (2009)
+- American Pie Presents: The Book of Love (2009)
+- Avatar (2009)
+- Fast & Furious (2009)
+- The Proposal (2009)
+- The Ugly Truth (2009)
+- Transformers: Revenge of the Fallen (2009)
+- Watchmen (2009)
+- X-Men Origins: Wolverine (2009)
+
+## 2010s
+
+- How to Train Your Dragon (2010)
+- Inception (2010)
+- Iron Man 2 (2010)
+- Shutter Island (2010)
+- The Bounty Hunter (2010)
+- The Other Guys (2010)
+- Captain America: The First Avenger (2011) · rewatched 1×
+- Fast Five (2011)
+- Friends with Benefits (2011) ♥
+- Moneyball (2011) ♥
+- No Strings Attached (2011) ♥ · rewatched 2×
+- Pirates of the Caribbean: On Stranger Tides (2011)
+- Thor (2011)
+- Transformers: Dark of the Moon (2011)
+- X-Men: First Class (2011)
+- American Reunion (2012)
+- Dark Shadows (2012)
+- Mission: Impossible – Ghost Protocol (2012)
+- One for the Money (2012)
+- The Avengers (2012)
+- The Dark Knight Rises (2012) · rewatched 1×
+- The Dictator (2012)
+- The Hunger Games (2012)
+- Before Midnight (2013)
+- Iron Man 3 (2013)
+- Jobs (2013) ♥
+- Man of Steel (2013) · rewatched 2×
+- R.I.P.D. (2013)
+- The Hunger Games: Catching Fire (2013)
+- The Wolverine (2013)
+- Thor: The Dark World (2013)
+- We're the Millers (2013)
+- Captain America: The Winter Soldier (2014)
+- Chef (2014)
+- Guardians of the Galaxy (2014)
+- How to Train Your Dragon 2 (2014)
+- Interstellar (2014)
+- John Wick (2014) · rewatched 1×
+- That Awkward Moment (2014)
+- The Hunger Games: Mockingjay - Part 1 (2014)
+- The Interview (2014)
+- The Judge (2014)
+- The Wolf of Wall Street (2014)
+- Transformers: Age of Extinction (2014)
+- X-Men: Days of Future Past (2014)
+- Ant-Man (2015)
+- Avengers: Age of Ultron (2015)
+- Furious 7 (2015)
+- Kingsman: The Secret Service (2015)
+- Mission: Impossible – Rogue Nation (2015)
+- Spy (2015)
+- Star Wars: The Force Awakens (2015)
+- The DUFF (2015)
+- The Hunger Games: Mockingjay - Part 2 (2015)
+- Batman v Superman: Dawn of Justice (2016) · rewatched 1×
+- Captain America: Civil War (2016)
+- Deadpool (2016) · rewatched 3×
+- Doctor Strange (2016)
+- Ghostbusters (2016)
+- Suicide Squad (2016) · rewatched 1×
+- The Big Short (2016) ♥
+- John Wick: Chapter 2 (2017)
+- Jumanji: Welcome to the Jungle (2017)
+- Justice League (2017)
+- Murder on the Orient Express (2017) ♥
+- Pirates of the Caribbean: Dead Men Tell No Tales (2017)
+- Spider-Man: Homecoming (2017)
+- Star Wars: The Last Jedi (2017)
+- The Babysitter (2017)
+- The Big Sick (2017) ♥
+- The Outcasts (2017)
+- Thor: Ragnarok (2017)
+- Wonder Woman (2017) ♥ · rewatched 2×
+- A Simple Favor (2018)
+- Aquaman (2018) · rewatched 1×
+- Avengers: Infinity War (2018)
+- Black Panther (2018)
+- Coco (2018)
+- Crazy Rich Asians (2018) · rewatched 1×
+- Incredibles 2 (2018)
+- Mission: Impossible – Fallout (2018)
+- Set It Up (2018)
+- Spider-Man: Into the Spider-Verse (2018)
+- Status Update (2018)
+- The Kissing Booth (2018)
+- The Princess Switch (2018)
+- To All the Boys I've Loved Before (2018)
+- Aladdin (2019)
+- Avengers: Endgame (2019)
+- Captain Marvel (2019)
+- Falling Inn Love (2019)
+- Ford v Ferrari (2019) ♥ · rewatched 1×
+- How to Train Your Dragon: The Hidden World (2019)
+- John Wick: Chapter 3 - Parabellum (2019)
+- Joker (2019)
+- Knives Out (2019) ♥
+- Murder Mystery (2019)
+- Otherhood (2019)
+- Pokémon Detective Pikachu (2019)
+- Shaft (2019)
+- Shazam! (2019)
+- Spider-Man: Far From Home (2019)
+- Spies in Disguise (2019)
+- Star Wars: The Rise of Skywalker (2019)
+- Tall Girl (2019)
+- The Knight Before Christmas (2019)
+- The Perfect Date (2019) · rewatched 1×
+
+## 2020s
+
+- Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020)
+- Enola Holmes (2020)
+- The Half Of It (2020) ♥
+- The Kissing Booth 2 (2020)
+- The Old Guard (2020)
+- To All the Boys: P.S. I Still Love You (2020)
+- Wonder Woman 1984 (2020) *(unwatched)*
+- Work It (2020)
+- Black Widow (2021)
+- Don't Look Up (2021)
+- Dune: Part One (2021)
+- Eternals (2021)
+- Red Notice (2021)
+- Return of the Jedi (2021)
+- Shang-Chi and the Legend of the Ten Rings (2021) · rewatched 1×
+- Spider-Man: No Way Home (2021)
+- The Empire Strikes Back (2021)
+- The Map of Tiny Perfect Things (2021)
+- To All the Boys: Always and Forever (2021)
+- Zack Snyder's Justice League (2021) ♥
+- Black Adam (2022)
+- Bullet Train (2022)
+- Day Shift (2022)
+- Doctor Strange in the Multiverse of Madness (2022)
+- Home Team (2022)
+- Star Wars (2022) · rewatched 2×
+- The Batman (2022) ♥
+- The Royal Treatment (2022)
+- Thor: Love and Thunder (2022)
+- Wedding Season (2022) · rewatched 1×
+- Ant-Man and the Wasp: Quantumania (2023)
+- Barbie (2023)
+- Christmas Wedding Planner (2023)
+- Murder Mystery 2 (2023)
+- Oppenheimer (2023)
+- The Marvels (2023)
+- Deadpool & Wolverine (2024) ♥
+- Captain America: Brave New World (2025)
+- Materialists (2025)
+- Mickey 17 (2025)
+- The Old Guard 2 (2025)
+- Superman (2025)
+- Wake Up Dead Man: A Knives Out Mystery (2025) ♥
+- People We Meet on Vacation (2026)
+- Project Hail Mary (2026) ♥
